@@ -23,9 +23,8 @@ r = await call('OPTIONS', 'https://site.test'); assert.equal(r.status, 204);
 r = await call('DELETE', 'https://site.test'); assert.equal(r.status, 405);
 r = await call('GET', 'https://site.test', env, '/autre'); assert.equal(r.status, 404);
 r = await call('GET', 'https://site.test', { DB }); assert.equal(r.status, 500);
-r = await call('GET', 'https://site.test', env, '/counter?k=visites'); assert.deepEqual(await r.json(), { total: 0, k: 'visites' });
+r = await call('GET', 'https://site.test', env, '/counter?k=simulations'); assert.deepEqual(await r.json(), { total: 3, k: 'simulations' });
 hits = 0;
-r = await call('POST', 'https://site.test', env, '/counter?k=visites'); assert.deepEqual(await r.json(), { total: 1, k: 'visites' });
-assert.equal(n(), 3); // les visites n'ont pas touché aux simulations
+r = await call('POST', 'https://site.test', env, '/counter?k=visites'); assert.equal(r.status, 400); assert.equal(n(), 3); // clé retirée en 1.59
 r = await call('GET', 'https://site.test', env, '/counter?k=autre'); assert.equal(r.status, 400);
 console.log('Tous les tests passent');

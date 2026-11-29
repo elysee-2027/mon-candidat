@@ -44,12 +44,13 @@ const ICON = {
 function load() {
   try { const r = localStorage.getItem(KEY); if (r) state = { ...state, ...JSON.parse(r) }; } catch { if (mem) state = mem; }
   if (!state.seed) { state.seed = (Math.random() * 2 ** 31) | 0; save(); }
+  if ('visit' in state) { delete state.visit; save(); } // marqueur de l'ancien compteur de visites (jusqu'à la 1.58)
 }
 // ordre aléatoire (fixe pendant une session) partout où l'ordre pourrait suggérer une préférence
 function rng(seed) { let a = seed >>> 0; return () => { a = (a + 0x6d2b79f5) >>> 0; let t = a; t = Math.imul(t ^ (t >>> 15), t | 1); t ^= t + Math.imul(t ^ (t >>> 7), t | 61); return ((t ^ (t >>> 14)) >>> 0) / 4294967296; }; }
 function shuffled(arr, salt = 0) { const r = rng(state.seed + salt), a = [...arr]; for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(r() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; }
 function save() { try { localStorage.setItem(KEY, JSON.stringify(state)); } catch { mem = state; } }
-function reset() { state = { answers: {}, counted: false, seed: (Math.random() * 2 ** 31) | 0, statsConsent: state.statsConsent, visit: state.visit }; save(); resSel = null; chipSort = 'alpha'; polesOpen = false; showLines = true; markSel = null; D.questions = orderQuestions(D.baseQuestions); }
+function reset() { state = { answers: {}, counted: false, seed: (Math.random() * 2 ** 31) | 0, statsConsent: state.statsConsent }; save(); resSel = null; chipSort = 'alpha'; polesOpen = false; showLines = true; markSel = null; D.questions = orderQuestions(D.baseQuestions); }
 
 // Ordre semi-aléatoire, propre à chaque appareil. Chaque série (« tour ») contient une question par axe
 // du graphe, dans un ordre tiré au sort, plus une question hors graphe tant qu'il en reste : les axes restent
@@ -140,32 +141,25 @@ const candCount = (cid) => new Set(D.positions.filter((p) => p.candidat === cid)
 const byId = (id) => D.candidats.find((c) => c.id === id);
 
 // ---------- compteur anonyme ----------
-async function counter(method, key = 'simulations') {
+async function counter(method) {
   if (!CFG.COUNTER_URL) return null;
   try {
-    const r = await fetch(CFG.COUNTER_URL + '?k=' + key, { method });
+    const r = await fetch(CFG.COUNTER_URL + '?k=simulations', { method });
     if (!r.ok) return null; // refus (origine, débit) ou panne : la réponse n'a pas de total
     const j = await r.json();
-    if (j.k !== undefined ? j.k !== key : key !== 'simulations') return null; // ancien service : il ne connaît que les simulations
+    if (j.k !== undefined && j.k !== 'simulations') return null;
     const n = Number(j.total);
     return Number.isFinite(n) ? n : null;
   } catch { return null; /* compteur facultatif */ }
 }
 const nfr = (n) => Number(n).toLocaleString('fr-FR');
-let visits = null, sims = null;
+let sims = null;
 async function showSimulations(method) { const n = await counter(method); if (n !== null) { sims = n; topInfo(); } }
 function topInfo() {
   const el = document.getElementById('topinfo'); if (!el || !D.version) return;
   const parts = [`Site mis à jour le ${frDate(D.version.date)}`];
-  if (visits !== null) parts.push(`${nfr(visits)} ${visits > 1 ? 'visites' : 'visite'}`);
   if (sims !== null) parts.push(`${nfr(sims)} ${sims > 1 ? 'simulations' : 'simulation'}`);
   el.innerHTML = parts.map((t) => `<span>${t}</span>`).join('');
-}
-async function countVisit(today) { // une visite par appareil et par jour ; le service ne reçoit aucun identifiant
-  visits = await counter('GET', 'visites'); topInfo(); // le GET sert aussi à vérifier que le service connaît les visites : un ancien service compterait une simulation
-  if (visits === null || state.visit === today) return;
-  state.visit = today; save();
-  const n = await counter('POST', 'visites'); if (n !== null) { visits = n; topInfo(); }
 }
 // Une simulation par parcours (« Recommencer » en ouvre un nouveau). Le marqueur garde l'adresse du service qui l'a comptée
 // et n'est posé qu'après un envoi accepté : un graphe vu sans compteur actif, ou un envoi refusé, sera compté au prochain affichage.
@@ -646,7 +640,7 @@ function viewLegal() {
     <li><b>Cookies et traceurs :</b> aucun. Ni mesure d'audience nominative, ni publicité, ni réseau social intégré. Les polices de caractères sont hébergées sur le site lui-même.</li>
     <li><b>Statistiques anonymes${CFG.STATS_URL ? '' : ' (non activées)'} :</b> uniquement si vous cochez la case prévue (désactivée par défaut, modifiable à tout moment ci-dessous). Le navigateur envoie alors, pour chaque question répondue, un simple incrément « question, réponse » : ni identifiant, ni ensemble de vos réponses, ni score de proximité avec les candidats. Une réponse sur quatre environ est remplacée au hasard avant l'envoi, si bien qu'aucune réponse reçue ne peut être tenue pour certaine, et qu'aucune n'est rattachée à une personne : le service ne conserve aucun identifiant qui permettrait de regrouper les réponses d'un même utilisateur. Ces totaux servent uniquement à améliorer les questions (questions incomprises, souvent passées, peu discriminantes) ; ils ne sont jamais publiés ni communiqués, et ne constituent pas un sondage.${consentBlock('legal')}</li>
     <li><b>Adresses IP :</b> le service qui reçoit les statistiques et les messages ne les enregistre pas et ne tient aucun journal de requêtes. Les requêtes transitent par Cloudflare, qui assure la liaison sécurisée avec le serveur de l'éditeur et voit donc l'adresse du visiteur le temps du transit, selon sa propre politique de confidentialité. Pour limiter les abus (envois en rafale), une empreinte salée de l'adresse est gardée en mémoire vive quelques minutes, jamais écrite sur disque, avec un sel renouvelé chaque jour.</li>
-    <li><b>Compteurs de simulations et de visites${CFG.COUNTER_URL ? '' : ' (non activés)'} :</b> ${CFG.COUNTER_URL ? 'ils n\'enregistrent que des nombres totaux, sans aucune réponse ni identifiant. Une visite est comptée au plus une fois par jour et par appareil, grâce à un marqueur (la date) conservé dans votre navigateur. Les requêtes transitent par Cloudflare, qui voit, comme tout hébergeur, l\'adresse IP de passage dans ses journaux techniques ; l\'outil ne la stocke pas.' : 's\'ils sont activés, ils n\'enregistrent que des nombres totaux, sans aucune réponse ni identifiant.'}</li>
+    <li><b>Compteur de simulations${CFG.COUNTER_URL ? '' : ' (non activé)'} :</b> ${CFG.COUNTER_URL ? 'il n\'enregistre qu\'un nombre total, sans aucune réponse ni identifiant. Les requêtes transitent par Cloudflare, qui voit, comme tout hébergeur, l\'adresse IP de passage dans ses journaux techniques ; l\'outil ne la stocke pas.' : 's\'il est activé, il n\'enregistre qu\'un nombre total, sans aucune réponse ni identifiant.'}</li>
     <li><b>Signalements :</b> ${CFG.CONTACT_URL ? '' : CFG.ISSUES_URL ? 'les signalements passent par les tickets publics GitHub : le texte est public et associé à votre compte GitHub (compte gratuit nécessaire). Ne mettez aucune donnée personnelle dans le texte. GitHub traite vos données selon sa propre politique de confidentialité ; le site lui-même ne reçoit rien. ' : 'aucun canal de contact n\'est activé pour le moment. '}</li>
     ${CFG.CONTACT_EMAIL ? `<li><b>Courriel :</b> si vous écrivez à l'adresse indiquée sur la page Contact, votre message et votre adresse sont reçus et conservés par le fournisseur de messagerie de l'éditeur, uniquement pour traiter votre demande, et supprimés une fois celle-ci traitée.</li>` : ''}
     ${CFG.CONTACT_URL ? `<li><b>Formulaire de contact :</b> le message, l'objet et, si vous la donnez, votre adresse électronique sont transmis au serveur de l'éditeur${CFG.CONTACT_SERVICE ? ' (' + esc(CFG.CONTACT_SERVICE) + ')' : ''}, uniquement pour traiter votre demande. Ils sont conservés au plus douze mois puis supprimés automatiquement. L'adresse électronique est facultative : sans elle, aucune réponse ne peut vous être apportée.</li>` : ''}
@@ -822,7 +816,6 @@ window.addEventListener('hashchange', route);
   document.getElementById('foot-version').textContent = `Version ${D.version.version}`;
   topInfo();
   showSimulations('GET');
-  countVisit(today);
   ready = true;
   route();
 })();

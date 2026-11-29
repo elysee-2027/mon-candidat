@@ -1,8 +1,13 @@
 {
- "version": "1.58",
- "date": "2026-11-28",
+ "version": "1.59",
+ "date": "2026-11-29",
  "statut": "Positions relues par l'éditeur le 28 novembre 2026",
  "historique": [
+  {
+   "version": "1.59",
+   "date": "2026-11-29",
+   "resume": "Compteur de visites retiré : le bandeau affiche seulement « Site mis à jour le … · N simulations », le site n'envoie plus rien pour les visites et efface la date qu'il gardait dans le navigateur. Mentions légales et Worker alignés (seule la clé simulations est acceptée)."
+  },
   {
    "version": "1.58",
    "date": "2026-11-28",

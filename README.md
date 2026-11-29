@@ -34,7 +34,7 @@ Le dossier `corpus/` n'est pas versionné.
 
 ## Compteurs
 
-`js/config.js` : renseigner `COUNTER_URL` avec un service qui répond `{"total": n, "k": clé}` en GET (`?k=simulations` ou `?k=visites`) et incrémente en POST. Vide, les compteurs sont masqués. Ils s'affichent dans le bandeau du haut avec la date de mise à jour. Aucune réponse n'est transmise. Une implémentation prête à déployer (Cloudflare Worker + D1) est dans `tools/cloudflare-counter/`.
+`js/config.js` : renseigner `COUNTER_URL` avec un service qui répond `{"total": n, "k": clé}` en GET (`?k=simulations`) et incrémente en POST. Vide, le compteur est masqué. Le nombre de simulations s'affiche dans le bandeau du haut avec la date de mise à jour. Aucune réponse n'est transmise. Une implémentation prête à déployer (Cloudflare Worker + D1) est dans `tools/cloudflare-counter/`.
 
 ## Interface de réponse
 

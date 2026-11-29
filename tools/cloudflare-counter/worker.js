@@ -1,6 +1,6 @@
 // Compteur global de simulations : Cloudflare Worker + base D1.
 // GET  -> {"total": n, "k": clé}   POST -> incrémente de 1 puis même réponse
-// Clés acceptées (?k=) : simulations (par défaut), visites.
+// Une seule clé : simulations (?k= facultatif ; toute autre clé est refusée).
 // Aucune donnée personnelle : un seul nombre est stocké, aucune adresse IP n'est écrite.
 // Variables : ALLOWED_ORIGIN (adresses du site séparées par des virgules, ex. https://elysee-2027.github.io).
 // Liaisons : DB (D1) ; LIMITER (facultative, limitation de débit native de Cloudflare).
@@ -21,7 +21,7 @@ export default {
     if (req.method !== 'GET' && req.method !== 'POST') return send({ error: 'méthode non autorisée' }, 405);
 
     const k = new URL(req.url).searchParams.get('k') || 'simulations';
-    if (k !== 'simulations' && k !== 'visites') return send({ error: 'clé inconnue' }, 400);
+    if (k !== 'simulations') return send({ error: 'clé inconnue' }, 400);
     if (req.method === 'POST') {
       if (!origins.includes(o)) return send({ error: 'origine non autorisée' }, 403);
       if (env.LIMITER) {
