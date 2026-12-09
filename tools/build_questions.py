@@ -17,7 +17,7 @@ new = [
     ("q22", "ecologie", 1, "Les zones à faibles émissions (ZFE) doivent être supprimées.", "Les ZFE limitent la circulation des véhicules les plus polluants dans certaines agglomérations."),
     ("q23", "europe", -1, "La France doit sortir du commandement intégré de l'OTAN.", "La France l'avait quitté en 1966 et y est revenue en 2009."),
     ("q24", "europe", 1, "La défense de la France doit être davantage organisée avec ses partenaires européens.", "Par exemple : achats d'armement communs, protection antimissile ou dissuasion nucléaire."),
-    ("q25", "immigration", -1, "Les travailleurs sans papiers doivent pouvoir être régularisés.", "Aujourd'hui, la régularisation relève d'une décision du préfet, au cas par cas."),
+    ("q25", "immigration", -1, "Les travailleurs sans papiers doivent être régularisés.", "Aujourd'hui, la régularisation relève d'une décision du préfet, au cas par cas."),
     ("q26", "immigration", 1, "Le droit du sol doit être supprimé ou restreint.", "Un enfant né en France de parents étrangers peut acquérir la nationalité française, sous conditions notamment de résidence."),
     ("q27", "securite", 1, "L'âge de la majorité pénale doit être abaissé à 16 ans.", "Les mineurs relèvent aujourd'hui d'un régime de justice spécifique jusqu'à 18 ans, avec une atténuation de peine possible dès 13 ans."),
     ("q28", "securite", 1, "Les aménagements et réductions de peine doivent être fortement limités.", "Ils permettent d'exécuter une peine autrement qu'en détention ou d'en réduire la durée."),
@@ -130,10 +130,20 @@ new = [
     ("q135", "social", 1, "La tarification à l'acte à l'hôpital doit être supprimée.", "Aujourd'hui, une grande partie du financement des hôpitaux dépend du nombre d'actes réalisés (tarification à l'activité, ou T2A)."),
     ("q136", "societe", 1, "Des groupes de niveau doivent être mis en place au collège.", "Les élèves seraient répartis selon leur niveau dans certaines matières. Introduits en 2024 dans le cadre du « choc des savoirs », ces groupes ont ensuite été revus."),
     ("q137", "institutions", -1, "Le ministre de la Justice doit pouvoir donner des instructions individuelles aux procureurs.", "Depuis 2013, la loi interdit au garde des Sceaux d'adresser des instructions dans des affaires individuelles ; il peut seulement fixer des orientations générales de politique pénale."),
+    ("q140", None, 1, "La police doit pouvoir utiliser la reconnaissance faciale sur les caméras de surveillance de l'espace public.", "La loi interdit aujourd'hui la reconnaissance faciale sur les caméras de vidéosurveillance de l'espace public, y compris celles dites algorithmiques."),
+    ("q139", None, -1, "Toutes les pensions de retraite doivent être revalorisées chaque année au moins au niveau de l'inflation.", "Le projet de budget de la Sécurité sociale pour 2027 prévoyait de geler les pensions supérieures à 1 260 € par mois. Le Sénat a supprimé cette mesure dans la nuit du 16 au 17 novembre 2026, par 329 voix contre 0."),
     ("q138", "social", 1, "Les maisons de retraite (EHPAD) privées à but lucratif doivent être supprimées ou reprises par le secteur public ou associatif.", "Les EHPAD sont gérés par le secteur public, le secteur associatif ou le secteur privé commercial, qui en gère environ un quart des places."),
 ]
 for i, a, s, e, c in new:
     Q.setdefault(i, {"id": i, "axe": a, "sens": s, "enonce": e, "contexte": c})
+
+# Reformulations décidées en relecture (data/relecture.json) : la liste `new` ne remplace pas une question déjà
+# présente dans data/questions.json, d'où cette table. Une reformulation change la comparabilité : incrémenter la version.
+REFORMULE = {
+    "q25": "Les travailleurs sans papiers doivent être régularisés.",  # relecture du 8 décembre 2026 (version 1.63)
+}
+for qid, e in REFORMULE.items():
+    Q[qid]["enonce"] = e
 
 # Version 1.1 : 9 axes. Défense séparée de l'Union européenne ; certaines questions passent hors graphe
 # (posées et comptées dans la proximité, mais sans effet sur le graphe).
@@ -144,7 +154,7 @@ HORS = {"q05": "Énergie", "q63": "Énergie", "q53": "Territoires et pouvoirs", 
         "q14": "Laïcité", "q99": "Laïcité", "q117": "Laïcité", "q98": "Laïcité",
         "q122": "Laïcité", "q123": "Laïcité", "q124": "Laïcité",
         "q133": "Territoires et pouvoirs", "q134": "Énergie", "q135": "Santé", "q136": "École", "q137": "Justice", "q138": "Santé",
-        "q125": "Actualité", "q126": "Actualité", "q127": "Actualité", "q128": "Actualité"}
+        "q125": "Actualité", "q126": "Actualité", "q127": "Actualité", "q128": "Actualité", "q139": "Actualité", "q140": "Actualité"}
 
 # Questions d'actualité : liées à un événement récent qui a fait réagir plusieurs candidats.
 # Elles sont retirées automatiquement après `jusqu_au` (les positions restent dans positions.json).
@@ -157,6 +167,10 @@ ACTU = {
              "source": {"titre": "Public Sénat, « Les parents doivent prendre leur responsabilité »", "url": "https://www.publicsenat.fr/actualites/politique/les-parents-doivent-prendre-leur-responsabilite-darmanin-souhaite-que-les-parents-payent-pour-les-degradations-des-lycees"}},
     "q128": {"depuis": "2026-10-02", "jusqu_au": "2026-12-15", "evenement": "Mouvement lycéen : manque de professeurs et de moyens dénoncé.",
              "source": {"titre": "Public Sénat, « Les parents doivent prendre leur responsabilité »", "url": "https://www.publicsenat.fr/actualites/politique/les-parents-doivent-prendre-leur-responsabilite-darmanin-souhaite-que-les-parents-payent-pour-les-degradations-des-lycees"}},
+    "q139": {"depuis": "2026-11-17", "jusqu_au": "2027-01-12", "evenement": "Budget de la Sécurité sociale 2027 : le Sénat refuse le gel des pensions supérieures à 1 260 € par mois.",
+             "source": {"titre": "Public Sénat, « Retraites : le Sénat vote l'indexation complète des pensions sur l'inflation en 2027 »", "url": "https://www.publicsenat.fr/actualites/politique/retraites-le-senat-vote-lindexation-complete-des-pensions-sur-linflation-en-2027"}},
+    "q140": {"depuis": "2026-12-04", "jusqu_au": "2027-01-29", "evenement": "Débat sur l'intelligence artificielle entre cinq candidats : désaccords sur la reconnaissance faciale.",
+             "source": {"titre": "Clubic, « Quelle IA souveraine veulent les candidats à la présidentielle ? »", "url": "https://www.clubic.com/actualite-642916-quelle-ia-souveraine-veulent-les-candidats-a-la-presidentielle.html"}},
 }
 for qid, meta in ACTU.items():
     Q[qid]["actualite"] = meta
@@ -170,7 +184,7 @@ for qid in CLIVANT:
 #  - établi : un candidat dont le programme complet n'en parle pas valide le statu quo (voir tools/gen.py et tools/silence_propositions.json) ;
 #    `statuquo` vaut -1 si l'affirmation demande un changement, +1 si elle défend l'existant.
 #  - actuel : se taire n'exprime aucun avis (aucune position n'est déduite).
-ACTUEL = {"q49", "q56", "q59", "q75", "q88", "q91", "q107", "q113", "q125", "q126", "q127", "q128", "q132", "q133", "q136"}
+ACTUEL = {"q49", "q56", "q59", "q75", "q88", "q91", "q107", "q113", "q125", "q126", "q127", "q128", "q132", "q133", "q136", "q139", "q140"}
 RULES = {r["question"]: r.get("score", -1) for r in json.load(open(root / "tools/silence_propositions.json", encoding="utf-8"))}
 RULES["q129"] = -1
 for qid in Q:
@@ -203,7 +217,7 @@ waves = [
     ["q109", "q110", "q111", "q112", "q113", "q114"],
     ["q115", "q116", "q117", "q118", "q119", "q120", "q121"],
     ["q122", "q123", "q124"],
-    ["q125", "q126", "q127", "q128"],
+    ["q125", "q126", "q127", "q128", "q139", "q140"],
     ["q129", "q130", "q131", "q132", "q133", "q134"],
     ["q135", "q136", "q137", "q138"],
 ]

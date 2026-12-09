@@ -1,0 +1,1460 @@
+[
+ {
+  "question": "q04",
+  "candidat": "lepen",
+  "score": 0,
+  "citation": "permettre aux entreprises d’augmenter les salaires de 10 % jusqu’à trois fois le SMIC, en les exonérant de l’augmentation des cotisations patronales pendant trois à cinq ans",
+  "niveau": "programme",
+  "source": {
+   "url": "https://rassemblementnational.fr/documents/202406-programme.pdf",
+   "consulte": "2026-11-16"
+  },
+  "note": "Autre voie : incitation aux hausses de salaires, sans montant de SMIC. Programme RN de 2024.",
+  "statut": "valide",
+  "motif": ""
+ },
+ {
+  "question": "q05",
+  "candidat": "mikolajczak",
+  "score": -1,
+  "citation": null,
+  "niveau": "silence",
+  "source": {
+   "url": "https://parti-equinoxe.fr/programme-2027/",
+   "consulte": "2026-11-16"
+  },
+  "recherche": {
+   "sujet": "",
+   "fichiers": 2,
+   "caracteres": 129363
+  },
+  "note": "Ne propose pas ce changement : aucune mention dans son programme complet. Ce n'est pas une position déclarée.",
+  "statut": "valide",
+  "motif": ""
+ },
+ {
+  "question": "q07",
+  "candidat": "mikolajczak",
+  "score": -1,
+  "citation": null,
+  "niveau": "silence",
+  "source": {
+   "url": "https://parti-equinoxe.fr/programme-2027/",
+   "consulte": "2026-11-16"
+  },
+  "recherche": {
+   "sujet": "",
+   "fichiers": 2,
+   "caracteres": 129363
+  },
+  "note": "Ne propose pas ce changement : aucune mention dans son programme complet. Ce n'est pas une position déclarée.",
+  "statut": "valide",
+  "motif": ""
+ },
+ {
+  "question": "q11",
+  "candidat": "mikolajczak",
+  "score": -1,
+  "citation": null,
+  "niveau": "silence",
+  "source": {
+   "url": "https://parti-equinoxe.fr/programme-2027/",
+   "consulte": "2026-11-16"
+  },
+  "recherche": {
+   "sujet": "",
+   "fichiers": 2,
+   "caracteres": 129363
+  },
+  "note": "Ne propose pas ce changement : aucune mention dans son programme complet. Ce n'est pas une position déclarée.",
+  "statut": "valide",
+  "motif": ""
+ },
+ {
+  "question": "q11",
+  "candidat": "retailleau",
+  "score": -1,
+  "citation": null,
+  "niveau": "silence",
+  "source": {
+   "url": "https://republicains.fr/nos-propositions/",
+   "consulte": "2026-11-16"
+  },
+  "recherche": {
+   "sujet": "",
+   "fichiers": 11,
+   "caracteres": 522050
+  },
+  "note": "Ne propose pas ce changement : aucune mention dans son programme complet. Ce n'est pas une position déclarée.",
+  "statut": "valide",
+  "motif": ""
+ },
+ {
+  "question": "q11",
+  "candidat": "roussel",
+  "score": -1,
+  "citation": null,
+  "niveau": "silence",
+  "source": {
+   "url": "https://assets.nationbuilder.com/pcf/pages/42499/attachments/original/1784128307/document_1095_CommunisteS_40e_Congre%CC%80s.pdf",
+   "consulte": "2026-11-16"
+  },
+  "recherche": {
+   "sujet": "",
+   "fichiers": 1,
+   "caracteres": 243911
+  },
+  "note": "Ne propose pas ce changement : aucune mention dans son programme complet. Ce n'est pas une position déclarée.",
+  "statut": "valide",
+  "motif": ""
+ },
+ {
+  "question": "q12",
+  "candidat": "mikolajczak",
+  "score": -1,
+  "citation": null,
+  "niveau": "silence",
+  "source": {
+   "url": "https://parti-equinoxe.fr/programme-2027/",
+   "consulte": "2026-11-16"
+  },
+  "recherche": {
+   "sujet": "",
+   "fichiers": 2,
+   "caracteres": 129363
+  },
+  "note": "Ne propose pas ce changement : aucune mention dans son programme complet. Ce n'est pas une position déclarée.",
+  "statut": "valide",
+  "motif": ""
+ },
+ {
+  "question": "q04",
+  "candidat": "mikolajczak",
+  "score": -1,
+  "citation": null,
+  "niveau": "silence",
+  "source": {
+   "url": "https://parti-equinoxe.fr/programme-2027/",
+   "consulte": "2026-11-16"
+  },
+  "recherche": {
+   "sujet": "le SMIC à 1 600 euros net",
+   "fichiers": 2,
+   "caracteres": 129363
+  },
+  "note": "Ne propose pas le SMIC à 1 600 euros net : aucune mention dans son programme complet. Ce n'est pas une position déclarée.",
+  "statut": "valide",
+  "motif": ""
+ },
+ {
+  "question": "q04",
+  "candidat": "philippot",
+  "score": -1,
+  "citation": null,
+  "niveau": "silence",
+  "source": {
+   "url": "https://les-patriotes.fr/wp-content/uploads/2026/09/Projet-pour-la-France-2026-v2.pdf",
+   "consulte": "2026-11-16"
+  },
+  "recherche": {
+   "sujet": "le SMIC à 1 600 euros net",
+   "fichiers": 2,
+   "caracteres": 82460
+  },
+  "note": "Ne propose pas le SMIC à 1 600 euros net : aucune mention dans son programme complet. Ce n'est pas une position déclarée.",
+  "statut": "valide",
+  "motif": ""
+ },
+ {
+  "question": "q129",
+  "candidat": "mikolajczak",
+  "score": -1,
+  "citation": null,
+  "niveau": "silence",
+  "source": {
+   "url": "https://parti-equinoxe.fr/programme-2027/",
+   "consulte": "2026-11-16"
+  },
+  "recherche": {
+   "sujet": "la sortie de l'Union européenne",
+   "fichiers": 2,
+   "caracteres": 129363
+  },
+  "note": "Ne propose pas la sortie de l'Union européenne : aucune mention dans son programme complet. Ce n'est pas une position déclarée.",
+  "statut": "valide",
+  "motif": "Programme retiré de la liste des programmes complets le 8 décembre 2026 (version 1.64) : programme synthétique, le silence sur un sujet n'y vaut pas position."
+ },
+ {
+  "question": "q13",
+  "candidat": "mikolajczak",
+  "score": -1,
+  "citation": null,
+  "niveau": "silence",
+  "source": {
+   "url": "https://parti-equinoxe.fr/programme-2027/",
+   "consulte": "2026-11-16"
+  },
+  "recherche": {
+   "sujet": "",
+   "fichiers": 2,
+   "caracteres": 129363
+  },
+  "note": "Ne propose pas ce changement : aucune mention dans son programme complet. Ce n'est pas une position déclarée.",
+  "statut": "valide",
+  "motif": "Programme retiré de la liste des programmes complets le 8 décembre 2026 (version 1.64) : programme synthétique, le silence sur un sujet n'y vaut pas position."
+ },
+ {
+  "question": "q14",
+  "candidat": "mikolajczak",
+  "score": -1,
+  "citation": null,
+  "niveau": "silence",
+  "source": {
+   "url": "https://parti-equinoxe.fr/programme-2027/",
+   "consulte": "2026-11-16"
+  },
+  "recherche": {
+   "sujet": "",
+   "fichiers": 2,
+   "caracteres": 129363
+  },
+  "note": "Ne propose pas ce changement : aucune mention dans son programme complet. Ce n'est pas une position déclarée.",
+  "statut": "valide",
+  "motif": "Programme retiré de la liste des programmes complets le 8 décembre 2026 (version 1.64) : programme synthétique, le silence sur un sujet n'y vaut pas position."
+ },
+ {
+  "question": "q19",
+  "candidat": "mikolajczak",
+  "score": -1,
+  "citation": null,
+  "niveau": "silence",
+  "source": {
+   "url": "https://parti-equinoxe.fr/programme-2027/",
+   "consulte": "2026-11-16"
+  },
+  "recherche": {
+   "sujet": "",
+   "fichiers": 2,
+   "caracteres": 129363
+  },
+  "note": "Ne propose pas ce changement : aucune mention dans son programme complet. Ce n'est pas une position déclarée.",
+  "statut": "valide",
+  "motif": "Programme retiré de la liste des programmes complets le 8 décembre 2026 (version 1.64) : programme synthétique, le silence sur un sujet n'y vaut pas position."
+ },
+ {
+  "question": "q22",
+  "candidat": "mikolajczak",
+  "score": -1,
+  "citation": null,
+  "niveau": "silence",
+  "source": {
+   "url": "https://parti-equinoxe.fr/programme-2027/",
+   "consulte": "2026-11-16"
+  },
+  "recherche": {
+   "sujet": "",
+   "fichiers": 2,
+   "caracteres": 129363
+  },
+  "note": "Ne propose pas ce changement : aucune mention dans son programme complet. Ce n'est pas une position déclarée.",
+  "statut": "valide",
+  "motif": "Programme retiré de la liste des programmes complets le 8 décembre 2026 (version 1.64) : programme synthétique, le silence sur un sujet n'y vaut pas position."
+ },
+ {
+  "question": "q27",
+  "candidat": "mikolajczak",
+  "score": -1,
+  "citation": null,
+  "niveau": "silence",
+  "source": {
+   "url": "https://parti-equinoxe.fr/programme-2027/",
+   "consulte": "2026-11-16"
+  },
+  "recherche": {
+   "sujet": "",
+   "fichiers": 2,
+   "caracteres": 129363
+  },
+  "note": "Ne propose pas ce changement : aucune mention dans son programme complet. Ce n'est pas une position déclarée.",
+  "statut": "valide",
+  "motif": "Programme retiré de la liste des programmes complets le 8 décembre 2026 (version 1.64) : programme synthétique, le silence sur un sujet n'y vaut pas position."
+ },
+ {
+  "question": "q28",
+  "candidat": "mikolajczak",
+  "score": -1,
+  "citation": null,
+  "niveau": "silence",
+  "source": {
+   "url": "https://parti-equinoxe.fr/programme-2027/",
+   "consulte": "2026-11-16"
+  },
+  "recherche": {
+   "sujet": "",
+   "fichiers": 2,
+   "caracteres": 129363
+  },
+  "note": "Ne propose pas ce changement : aucune mention dans son programme complet. Ce n'est pas une position déclarée.",
+  "statut": "valide",
+  "motif": "Programme retiré de la liste des programmes complets le 8 décembre 2026 (version 1.64) : programme synthétique, le silence sur un sujet n'y vaut pas position."
+ },
+ {
+  "question": "q29",
+  "candidat": "mikolajczak",
+  "score": -1,
+  "citation": null,
+  "niveau": "silence",
+  "source": {
+   "url": "https://parti-equinoxe.fr/programme-2027/",
+   "consulte": "2026-11-16"
+  },
+  "recherche": {
+   "sujet": "",
+   "fichiers": 2,
+   "caracteres": 129363
+  },
+  "note": "Ne propose pas ce changement : aucune mention dans son programme complet. Ce n'est pas une position déclarée.",
+  "statut": "valide",
+  "motif": "Programme retiré de la liste des programmes complets le 8 décembre 2026 (version 1.64) : programme synthétique, le silence sur un sujet n'y vaut pas position."
+ },
+ {
+  "question": "q32",
+  "candidat": "mikolajczak",
+  "score": -1,
+  "citation": null,
+  "niveau": "silence",
+  "source": {
+   "url": "https://parti-equinoxe.fr/programme-2027/",
+   "consulte": "2026-11-16"
+  },
+  "recherche": {
+   "sujet": "",
+   "fichiers": 2,
+   "caracteres": 129363
+  },
+  "note": "Ne propose pas ce changement : aucune mention dans son programme complet. Ce n'est pas une position déclarée.",
+  "statut": "valide",
+  "motif": "Programme retiré de la liste des programmes complets le 8 décembre 2026 (version 1.64) : programme synthétique, le silence sur un sujet n'y vaut pas position."
+ },
+ {
+  "question": "q33",
+  "candidat": "mikolajczak",
+  "score": -1,
+  "citation": null,
+  "niveau": "silence",
+  "source": {
+   "url": "https://parti-equinoxe.fr/programme-2027/",
+   "consulte": "2026-11-16"
+  },
+  "recherche": {
+   "sujet": "",
+   "fichiers": 2,
+   "caracteres": 129363
+  },
+  "note": "Ne propose pas ce changement : aucune mention dans son programme complet. Ce n'est pas une position déclarée.",
+  "statut": "valide",
+  "motif": "Programme retiré de la liste des programmes complets le 8 décembre 2026 (version 1.64) : programme synthétique, le silence sur un sujet n'y vaut pas position."
+ },
+ {
+  "question": "q35",
+  "candidat": "mikolajczak",
+  "score": -1,
+  "citation": null,
+  "niveau": "silence",
+  "source": {
+   "url": "https://parti-equinoxe.fr/programme-2027/",
+   "consulte": "2026-11-16"
+  },
+  "recherche": {
+   "sujet": "",
+   "fichiers": 2,
+   "caracteres": 129363
+  },
+  "note": "Ne propose pas ce changement : aucune mention dans son programme complet. Ce n'est pas une position déclarée.",
+  "statut": "valide",
+  "motif": "Programme retiré de la liste des programmes complets le 8 décembre 2026 (version 1.64) : programme synthétique, le silence sur un sujet n'y vaut pas position."
+ },
+ {
+  "question": "q38",
+  "candidat": "mikolajczak",
+  "score": -1,
+  "citation": null,
+  "niveau": "silence",
+  "source": {
+   "url": "https://parti-equinoxe.fr/programme-2027/",
+   "consulte": "2026-11-16"
+  },
+  "recherche": {
+   "sujet": "",
+   "fichiers": 2,
+   "caracteres": 129363
+  },
+  "note": "Ne propose pas ce changement : aucune mention dans son programme complet. Ce n'est pas une position déclarée.",
+  "statut": "valide",
+  "motif": "Programme retiré de la liste des programmes complets le 8 décembre 2026 (version 1.64) : programme synthétique, le silence sur un sujet n'y vaut pas position."
+ },
+ {
+  "question": "q42",
+  "candidat": "mikolajczak",
+  "score": -1,
+  "citation": null,
+  "niveau": "silence",
+  "source": {
+   "url": "https://parti-equinoxe.fr/programme-2027/",
+   "consulte": "2026-11-16"
+  },
+  "recherche": {
+   "sujet": "",
+   "fichiers": 2,
+   "caracteres": 129363
+  },
+  "note": "Ne propose pas ce changement : aucune mention dans son programme complet. Ce n'est pas une position déclarée.",
+  "statut": "valide",
+  "motif": "Programme retiré de la liste des programmes complets le 8 décembre 2026 (version 1.64) : programme synthétique, le silence sur un sujet n'y vaut pas position."
+ },
+ {
+  "question": "q43",
+  "candidat": "mikolajczak",
+  "score": -1,
+  "citation": null,
+  "niveau": "silence",
+  "source": {
+   "url": "https://parti-equinoxe.fr/programme-2027/",
+   "consulte": "2026-11-16"
+  },
+  "recherche": {
+   "sujet": "",
+   "fichiers": 2,
+   "caracteres": 129363
+  },
+  "note": "Ne propose pas ce changement : aucune mention dans son programme complet. Ce n'est pas une position déclarée.",
+  "statut": "valide",
+  "motif": "Programme retiré de la liste des programmes complets le 8 décembre 2026 (version 1.64) : programme synthétique, le silence sur un sujet n'y vaut pas position."
+ },
+ {
+  "question": "q44",
+  "candidat": "mikolajczak",
+  "score": -1,
+  "citation": null,
+  "niveau": "silence",
+  "source": {
+   "url": "https://parti-equinoxe.fr/programme-2027/",
+   "consulte": "2026-11-16"
+  },
+  "recherche": {
+   "sujet": "",
+   "fichiers": 2,
+   "caracteres": 129363
+  },
+  "note": "Ne propose pas ce changement : aucune mention dans son programme complet. Ce n'est pas une position déclarée.",
+  "statut": "valide",
+  "motif": "Programme retiré de la liste des programmes complets le 8 décembre 2026 (version 1.64) : programme synthétique, le silence sur un sujet n'y vaut pas position."
+ },
+ {
+  "question": "q48",
+  "candidat": "mikolajczak",
+  "score": -1,
+  "citation": null,
+  "niveau": "silence",
+  "source": {
+   "url": "https://parti-equinoxe.fr/programme-2027/",
+   "consulte": "2026-11-16"
+  },
+  "recherche": {
+   "sujet": "",
+   "fichiers": 2,
+   "caracteres": 129363
+  },
+  "note": "Ne propose pas ce changement : aucune mention dans son programme complet. Ce n'est pas une position déclarée.",
+  "statut": "valide",
+  "motif": "Programme retiré de la liste des programmes complets le 8 décembre 2026 (version 1.64) : programme synthétique, le silence sur un sujet n'y vaut pas position."
+ },
+ {
+  "question": "q50",
+  "candidat": "mikolajczak",
+  "score": -1,
+  "citation": null,
+  "niveau": "silence",
+  "source": {
+   "url": "https://parti-equinoxe.fr/programme-2027/",
+   "consulte": "2026-11-16"
+  },
+  "recherche": {
+   "sujet": "",
+   "fichiers": 2,
+   "caracteres": 129363
+  },
+  "note": "Ne propose pas ce changement : aucune mention dans son programme complet. Ce n'est pas une position déclarée.",
+  "statut": "valide",
+  "motif": "Programme retiré de la liste des programmes complets le 8 décembre 2026 (version 1.64) : programme synthétique, le silence sur un sujet n'y vaut pas position."
+ },
+ {
+  "question": "q52",
+  "candidat": "mikolajczak",
+  "score": -1,
+  "citation": null,
+  "niveau": "silence",
+  "source": {
+   "url": "https://parti-equinoxe.fr/programme-2027/",
+   "consulte": "2026-11-16"
+  },
+  "recherche": {
+   "sujet": "",
+   "fichiers": 2,
+   "caracteres": 129363
+  },
+  "note": "Ne propose pas ce changement : aucune mention dans son programme complet. Ce n'est pas une position déclarée.",
+  "statut": "valide",
+  "motif": "Programme retiré de la liste des programmes complets le 8 décembre 2026 (version 1.64) : programme synthétique, le silence sur un sujet n'y vaut pas position."
+ },
+ {
+  "question": "q58",
+  "candidat": "mikolajczak",
+  "score": -1,
+  "citation": null,
+  "niveau": "silence",
+  "source": {
+   "url": "https://parti-equinoxe.fr/programme-2027/",
+   "consulte": "2026-11-16"
+  },
+  "recherche": {
+   "sujet": "",
+   "fichiers": 2,
+   "caracteres": 129363
+  },
+  "note": "Ne propose pas ce changement : aucune mention dans son programme complet. Ce n'est pas une position déclarée.",
+  "statut": "valide",
+  "motif": "Programme retiré de la liste des programmes complets le 8 décembre 2026 (version 1.64) : programme synthétique, le silence sur un sujet n'y vaut pas position."
+ },
+ {
+  "question": "q60",
+  "candidat": "mikolajczak",
+  "score": -1,
+  "citation": null,
+  "niveau": "silence",
+  "source": {
+   "url": "https://parti-equinoxe.fr/programme-2027/",
+   "consulte": "2026-11-16"
+  },
+  "recherche": {
+   "sujet": "",
+   "fichiers": 2,
+   "caracteres": 129363
+  },
+  "note": "Ne propose pas ce changement : aucune mention dans son programme complet. Ce n'est pas une position déclarée.",
+  "statut": "valide",
+  "motif": "Programme retiré de la liste des programmes complets le 8 décembre 2026 (version 1.64) : programme synthétique, le silence sur un sujet n'y vaut pas position."
+ },
+ {
+  "question": "q61",
+  "candidat": "mikolajczak",
+  "score": -1,
+  "citation": null,
+  "niveau": "silence",
+  "source": {
+   "url": "https://parti-equinoxe.fr/programme-2027/",
+   "consulte": "2026-11-16"
+  },
+  "recherche": {
+   "sujet": "",
+   "fichiers": 2,
+   "caracteres": 129363
+  },
+  "note": "Ne propose pas ce changement : aucune mention dans son programme complet. Ce n'est pas une position déclarée.",
+  "statut": "valide",
+  "motif": "Programme retiré de la liste des programmes complets le 8 décembre 2026 (version 1.64) : programme synthétique, le silence sur un sujet n'y vaut pas position."
+ },
+ {
+  "question": "q62",
+  "candidat": "mikolajczak",
+  "score": -1,
+  "citation": null,
+  "niveau": "silence",
+  "source": {
+   "url": "https://parti-equinoxe.fr/programme-2027/",
+   "consulte": "2026-11-16"
+  },
+  "recherche": {
+   "sujet": "",
+   "fichiers": 2,
+   "caracteres": 129363
+  },
+  "note": "Ne propose pas ce changement : aucune mention dans son programme complet. Ce n'est pas une position déclarée.",
+  "statut": "valide",
+  "motif": "Programme retiré de la liste des programmes complets le 8 décembre 2026 (version 1.64) : programme synthétique, le silence sur un sujet n'y vaut pas position."
+ },
+ {
+  "question": "q63",
+  "candidat": "mikolajczak",
+  "score": -1,
+  "citation": null,
+  "niveau": "silence",
+  "source": {
+   "url": "https://parti-equinoxe.fr/programme-2027/",
+   "consulte": "2026-11-16"
+  },
+  "recherche": {
+   "sujet": "",
+   "fichiers": 2,
+   "caracteres": 129363
+  },
+  "note": "Ne propose pas ce changement : aucune mention dans son programme complet. Ce n'est pas une position déclarée.",
+  "statut": "valide",
+  "motif": "Programme retiré de la liste des programmes complets le 8 décembre 2026 (version 1.64) : programme synthétique, le silence sur un sujet n'y vaut pas position."
+ },
+ {
+  "question": "q65",
+  "candidat": "mikolajczak",
+  "score": -1,
+  "citation": null,
+  "niveau": "silence",
+  "source": {
+   "url": "https://parti-equinoxe.fr/programme-2027/",
+   "consulte": "2026-11-16"
+  },
+  "recherche": {
+   "sujet": "",
+   "fichiers": 2,
+   "caracteres": 129363
+  },
+  "note": "Ne propose pas ce changement : aucune mention dans son programme complet. Ce n'est pas une position déclarée.",
+  "statut": "valide",
+  "motif": "Programme retiré de la liste des programmes complets le 8 décembre 2026 (version 1.64) : programme synthétique, le silence sur un sujet n'y vaut pas position."
+ },
+ {
+  "question": "q66",
+  "candidat": "mikolajczak",
+  "score": -1,
+  "citation": null,
+  "niveau": "silence",
+  "source": {
+   "url": "https://parti-equinoxe.fr/programme-2027/",
+   "consulte": "2026-11-16"
+  },
+  "recherche": {
+   "sujet": "",
+   "fichiers": 2,
+   "caracteres": 129363
+  },
+  "note": "Ne propose pas ce changement : aucune mention dans son programme complet. Ce n'est pas une position déclarée.",
+  "statut": "valide",
+  "motif": "Programme retiré de la liste des programmes complets le 8 décembre 2026 (version 1.64) : programme synthétique, le silence sur un sujet n'y vaut pas position."
+ },
+ {
+  "question": "q68",
+  "candidat": "mikolajczak",
+  "score": -1,
+  "citation": null,
+  "niveau": "silence",
+  "source": {
+   "url": "https://parti-equinoxe.fr/programme-2027/",
+   "consulte": "2026-11-16"
+  },
+  "recherche": {
+   "sujet": "",
+   "fichiers": 2,
+   "caracteres": 129363
+  },
+  "note": "Ne propose pas ce changement : aucune mention dans son programme complet. Ce n'est pas une position déclarée.",
+  "statut": "valide",
+  "motif": "Programme retiré de la liste des programmes complets le 8 décembre 2026 (version 1.64) : programme synthétique, le silence sur un sujet n'y vaut pas position."
+ },
+ {
+  "question": "q72",
+  "candidat": "mikolajczak",
+  "score": -1,
+  "citation": null,
+  "niveau": "silence",
+  "source": {
+   "url": "https://parti-equinoxe.fr/programme-2027/",
+   "consulte": "2026-11-16"
+  },
+  "recherche": {
+   "sujet": "",
+   "fichiers": 2,
+   "caracteres": 129363
+  },
+  "note": "Ne propose pas ce changement : aucune mention dans son programme complet. Ce n'est pas une position déclarée.",
+  "statut": "valide",
+  "motif": "Programme retiré de la liste des programmes complets le 8 décembre 2026 (version 1.64) : programme synthétique, le silence sur un sujet n'y vaut pas position."
+ },
+ {
+  "question": "q73",
+  "candidat": "mikolajczak",
+  "score": -1,
+  "citation": null,
+  "niveau": "silence",
+  "source": {
+   "url": "https://parti-equinoxe.fr/programme-2027/",
+   "consulte": "2026-11-16"
+  },
+  "recherche": {
+   "sujet": "",
+   "fichiers": 2,
+   "caracteres": 129363
+  },
+  "note": "Ne propose pas ce changement : aucune mention dans son programme complet. Ce n'est pas une position déclarée.",
+  "statut": "valide",
+  "motif": "Programme retiré de la liste des programmes complets le 8 décembre 2026 (version 1.64) : programme synthétique, le silence sur un sujet n'y vaut pas position."
+ },
+ {
+  "question": "q74",
+  "candidat": "mikolajczak",
+  "score": -1,
+  "citation": null,
+  "niveau": "silence",
+  "source": {
+   "url": "https://parti-equinoxe.fr/programme-2027/",
+   "consulte": "2026-11-16"
+  },
+  "recherche": {
+   "sujet": "",
+   "fichiers": 2,
+   "caracteres": 129363
+  },
+  "note": "Ne propose pas ce changement : aucune mention dans son programme complet. Ce n'est pas une position déclarée.",
+  "statut": "valide",
+  "motif": "Programme retiré de la liste des programmes complets le 8 décembre 2026 (version 1.64) : programme synthétique, le silence sur un sujet n'y vaut pas position."
+ },
+ {
+  "question": "q76",
+  "candidat": "mikolajczak",
+  "score": -1,
+  "citation": null,
+  "niveau": "silence",
+  "source": {
+   "url": "https://parti-equinoxe.fr/programme-2027/",
+   "consulte": "2026-11-16"
+  },
+  "recherche": {
+   "sujet": "",
+   "fichiers": 2,
+   "caracteres": 129363
+  },
+  "note": "Ne propose pas ce changement : aucune mention dans son programme complet. Ce n'est pas une position déclarée.",
+  "statut": "valide",
+  "motif": "Programme retiré de la liste des programmes complets le 8 décembre 2026 (version 1.64) : programme synthétique, le silence sur un sujet n'y vaut pas position."
+ },
+ {
+  "question": "q77",
+  "candidat": "mikolajczak",
+  "score": -1,
+  "citation": null,
+  "niveau": "silence",
+  "source": {
+   "url": "https://parti-equinoxe.fr/programme-2027/",
+   "consulte": "2026-11-16"
+  },
+  "recherche": {
+   "sujet": "",
+   "fichiers": 2,
+   "caracteres": 129363
+  },
+  "note": "Ne propose pas ce changement : aucune mention dans son programme complet. Ce n'est pas une position déclarée.",
+  "statut": "valide",
+  "motif": "Programme retiré de la liste des programmes complets le 8 décembre 2026 (version 1.64) : programme synthétique, le silence sur un sujet n'y vaut pas position."
+ },
+ {
+  "question": "q80",
+  "candidat": "mikolajczak",
+  "score": -1,
+  "citation": null,
+  "niveau": "silence",
+  "source": {
+   "url": "https://parti-equinoxe.fr/programme-2027/",
+   "consulte": "2026-11-16"
+  },
+  "recherche": {
+   "sujet": "",
+   "fichiers": 2,
+   "caracteres": 129363
+  },
+  "note": "Ne propose pas ce changement : aucune mention dans son programme complet. Ce n'est pas une position déclarée.",
+  "statut": "valide",
+  "motif": "Programme retiré de la liste des programmes complets le 8 décembre 2026 (version 1.64) : programme synthétique, le silence sur un sujet n'y vaut pas position."
+ },
+ {
+  "question": "q83",
+  "candidat": "mikolajczak",
+  "score": -1,
+  "citation": null,
+  "niveau": "silence",
+  "source": {
+   "url": "https://parti-equinoxe.fr/programme-2027/",
+   "consulte": "2026-11-16"
+  },
+  "recherche": {
+   "sujet": "",
+   "fichiers": 2,
+   "caracteres": 129363
+  },
+  "note": "Ne propose pas ce changement : aucune mention dans son programme complet. Ce n'est pas une position déclarée.",
+  "statut": "valide",
+  "motif": "Programme retiré de la liste des programmes complets le 8 décembre 2026 (version 1.64) : programme synthétique, le silence sur un sujet n'y vaut pas position."
+ },
+ {
+  "question": "q84",
+  "candidat": "mikolajczak",
+  "score": -1,
+  "citation": null,
+  "niveau": "silence",
+  "source": {
+   "url": "https://parti-equinoxe.fr/programme-2027/",
+   "consulte": "2026-11-16"
+  },
+  "recherche": {
+   "sujet": "",
+   "fichiers": 2,
+   "caracteres": 129363
+  },
+  "note": "Ne propose pas ce changement : aucune mention dans son programme complet. Ce n'est pas une position déclarée.",
+  "statut": "valide",
+  "motif": "Programme retiré de la liste des programmes complets le 8 décembre 2026 (version 1.64) : programme synthétique, le silence sur un sujet n'y vaut pas position."
+ },
+ {
+  "question": "q85",
+  "candidat": "mikolajczak",
+  "score": -1,
+  "citation": null,
+  "niveau": "silence",
+  "source": {
+   "url": "https://parti-equinoxe.fr/programme-2027/",
+   "consulte": "2026-11-16"
+  },
+  "recherche": {
+   "sujet": "",
+   "fichiers": 2,
+   "caracteres": 129363
+  },
+  "note": "Ne propose pas ce changement : aucune mention dans son programme complet. Ce n'est pas une position déclarée.",
+  "statut": "valide",
+  "motif": "Programme retiré de la liste des programmes complets le 8 décembre 2026 (version 1.64) : programme synthétique, le silence sur un sujet n'y vaut pas position."
+ },
+ {
+  "question": "q86",
+  "candidat": "mikolajczak",
+  "score": -1,
+  "citation": null,
+  "niveau": "silence",
+  "source": {
+   "url": "https://parti-equinoxe.fr/programme-2027/",
+   "consulte": "2026-11-16"
+  },
+  "recherche": {
+   "sujet": "",
+   "fichiers": 2,
+   "caracteres": 129363
+  },
+  "note": "Ne propose pas ce changement : aucune mention dans son programme complet. Ce n'est pas une position déclarée.",
+  "statut": "valide",
+  "motif": "Programme retiré de la liste des programmes complets le 8 décembre 2026 (version 1.64) : programme synthétique, le silence sur un sujet n'y vaut pas position."
+ },
+ {
+  "question": "q90",
+  "candidat": "mikolajczak",
+  "score": -1,
+  "citation": null,
+  "niveau": "silence",
+  "source": {
+   "url": "https://parti-equinoxe.fr/programme-2027/",
+   "consulte": "2026-11-16"
+  },
+  "recherche": {
+   "sujet": "",
+   "fichiers": 2,
+   "caracteres": 129363
+  },
+  "note": "Ne propose pas ce changement : aucune mention dans son programme complet. Ce n'est pas une position déclarée.",
+  "statut": "valide",
+  "motif": "Programme retiré de la liste des programmes complets le 8 décembre 2026 (version 1.64) : programme synthétique, le silence sur un sujet n'y vaut pas position."
+ },
+ {
+  "question": "q95",
+  "candidat": "mikolajczak",
+  "score": -1,
+  "citation": null,
+  "niveau": "silence",
+  "source": {
+   "url": "https://parti-equinoxe.fr/programme-2027/",
+   "consulte": "2026-11-16"
+  },
+  "recherche": {
+   "sujet": "",
+   "fichiers": 2,
+   "caracteres": 129363
+  },
+  "note": "Ne propose pas ce changement : aucune mention dans son programme complet. Ce n'est pas une position déclarée.",
+  "statut": "valide",
+  "motif": "Programme retiré de la liste des programmes complets le 8 décembre 2026 (version 1.64) : programme synthétique, le silence sur un sujet n'y vaut pas position."
+ },
+ {
+  "question": "q96",
+  "candidat": "mikolajczak",
+  "score": -1,
+  "citation": null,
+  "niveau": "silence",
+  "source": {
+   "url": "https://parti-equinoxe.fr/programme-2027/",
+   "consulte": "2026-11-16"
+  },
+  "recherche": {
+   "sujet": "",
+   "fichiers": 2,
+   "caracteres": 129363
+  },
+  "note": "Ne propose pas ce changement : aucune mention dans son programme complet. Ce n'est pas une position déclarée.",
+  "statut": "valide",
+  "motif": "Programme retiré de la liste des programmes complets le 8 décembre 2026 (version 1.64) : programme synthétique, le silence sur un sujet n'y vaut pas position."
+ },
+ {
+  "question": "q97",
+  "candidat": "mikolajczak",
+  "score": -1,
+  "citation": null,
+  "niveau": "silence",
+  "source": {
+   "url": "https://parti-equinoxe.fr/programme-2027/",
+   "consulte": "2026-11-16"
+  },
+  "recherche": {
+   "sujet": "",
+   "fichiers": 2,
+   "caracteres": 129363
+  },
+  "note": "Ne propose pas ce changement : aucune mention dans son programme complet. Ce n'est pas une position déclarée.",
+  "statut": "valide",
+  "motif": "Programme retiré de la liste des programmes complets le 8 décembre 2026 (version 1.64) : programme synthétique, le silence sur un sujet n'y vaut pas position."
+ },
+ {
+  "question": "q98",
+  "candidat": "mikolajczak",
+  "score": -1,
+  "citation": null,
+  "niveau": "silence",
+  "source": {
+   "url": "https://parti-equinoxe.fr/programme-2027/",
+   "consulte": "2026-11-16"
+  },
+  "recherche": {
+   "sujet": "",
+   "fichiers": 2,
+   "caracteres": 129363
+  },
+  "note": "Ne propose pas ce changement : aucune mention dans son programme complet. Ce n'est pas une position déclarée.",
+  "statut": "valide",
+  "motif": "Programme retiré de la liste des programmes complets le 8 décembre 2026 (version 1.64) : programme synthétique, le silence sur un sujet n'y vaut pas position."
+ },
+ {
+  "question": "q99",
+  "candidat": "mikolajczak",
+  "score": -1,
+  "citation": null,
+  "niveau": "silence",
+  "source": {
+   "url": "https://parti-equinoxe.fr/programme-2027/",
+   "consulte": "2026-11-16"
+  },
+  "recherche": {
+   "sujet": "",
+   "fichiers": 2,
+   "caracteres": 129363
+  },
+  "note": "Ne propose pas ce changement : aucune mention dans son programme complet. Ce n'est pas une position déclarée.",
+  "statut": "valide",
+  "motif": "Programme retiré de la liste des programmes complets le 8 décembre 2026 (version 1.64) : programme synthétique, le silence sur un sujet n'y vaut pas position."
+ },
+ {
+  "question": "q100",
+  "candidat": "mikolajczak",
+  "score": -1,
+  "citation": null,
+  "niveau": "silence",
+  "source": {
+   "url": "https://parti-equinoxe.fr/programme-2027/",
+   "consulte": "2026-11-16"
+  },
+  "recherche": {
+   "sujet": "",
+   "fichiers": 2,
+   "caracteres": 129363
+  },
+  "note": "Ne propose pas ce changement : aucune mention dans son programme complet. Ce n'est pas une position déclarée.",
+  "statut": "valide",
+  "motif": "Programme retiré de la liste des programmes complets le 8 décembre 2026 (version 1.64) : programme synthétique, le silence sur un sujet n'y vaut pas position."
+ },
+ {
+  "question": "q110",
+  "candidat": "mikolajczak",
+  "score": -1,
+  "citation": null,
+  "niveau": "silence",
+  "source": {
+   "url": "https://parti-equinoxe.fr/programme-2027/",
+   "consulte": "2026-11-16"
+  },
+  "recherche": {
+   "sujet": "",
+   "fichiers": 2,
+   "caracteres": 129363
+  },
+  "note": "Ne propose pas ce changement : aucune mention dans son programme complet. Ce n'est pas une position déclarée.",
+  "statut": "valide",
+  "motif": "Programme retiré de la liste des programmes complets le 8 décembre 2026 (version 1.64) : programme synthétique, le silence sur un sujet n'y vaut pas position."
+ },
+ {
+  "question": "q111",
+  "candidat": "mikolajczak",
+  "score": -1,
+  "citation": null,
+  "niveau": "silence",
+  "source": {
+   "url": "https://parti-equinoxe.fr/programme-2027/",
+   "consulte": "2026-11-16"
+  },
+  "recherche": {
+   "sujet": "",
+   "fichiers": 2,
+   "caracteres": 129363
+  },
+  "note": "Ne propose pas ce changement : aucune mention dans son programme complet. Ce n'est pas une position déclarée.",
+  "statut": "valide",
+  "motif": "Programme retiré de la liste des programmes complets le 8 décembre 2026 (version 1.64) : programme synthétique, le silence sur un sujet n'y vaut pas position."
+ },
+ {
+  "question": "q115",
+  "candidat": "mikolajczak",
+  "score": -1,
+  "citation": null,
+  "niveau": "silence",
+  "source": {
+   "url": "https://parti-equinoxe.fr/programme-2027/",
+   "consulte": "2026-11-16"
+  },
+  "recherche": {
+   "sujet": "",
+   "fichiers": 2,
+   "caracteres": 129363
+  },
+  "note": "Ne propose pas ce changement : aucune mention dans son programme complet. Ce n'est pas une position déclarée.",
+  "statut": "valide",
+  "motif": "Programme retiré de la liste des programmes complets le 8 décembre 2026 (version 1.64) : programme synthétique, le silence sur un sujet n'y vaut pas position."
+ },
+ {
+  "question": "q116",
+  "candidat": "mikolajczak",
+  "score": -1,
+  "citation": null,
+  "niveau": "silence",
+  "source": {
+   "url": "https://parti-equinoxe.fr/programme-2027/",
+   "consulte": "2026-11-16"
+  },
+  "recherche": {
+   "sujet": "",
+   "fichiers": 2,
+   "caracteres": 129363
+  },
+  "note": "Ne propose pas ce changement : aucune mention dans son programme complet. Ce n'est pas une position déclarée.",
+  "statut": "valide",
+  "motif": "Programme retiré de la liste des programmes complets le 8 décembre 2026 (version 1.64) : programme synthétique, le silence sur un sujet n'y vaut pas position."
+ },
+ {
+  "question": "q118",
+  "candidat": "mikolajczak",
+  "score": -1,
+  "citation": null,
+  "niveau": "silence",
+  "source": {
+   "url": "https://parti-equinoxe.fr/programme-2027/",
+   "consulte": "2026-11-16"
+  },
+  "recherche": {
+   "sujet": "",
+   "fichiers": 2,
+   "caracteres": 129363
+  },
+  "note": "Ne propose pas ce changement : aucune mention dans son programme complet. Ce n'est pas une position déclarée.",
+  "statut": "valide",
+  "motif": "Programme retiré de la liste des programmes complets le 8 décembre 2026 (version 1.64) : programme synthétique, le silence sur un sujet n'y vaut pas position."
+ },
+ {
+  "question": "q119",
+  "candidat": "mikolajczak",
+  "score": -1,
+  "citation": null,
+  "niveau": "silence",
+  "source": {
+   "url": "https://parti-equinoxe.fr/programme-2027/",
+   "consulte": "2026-11-16"
+  },
+  "recherche": {
+   "sujet": "",
+   "fichiers": 2,
+   "caracteres": 129363
+  },
+  "note": "Ne propose pas ce changement : aucune mention dans son programme complet. Ce n'est pas une position déclarée.",
+  "statut": "valide",
+  "motif": "Programme retiré de la liste des programmes complets le 8 décembre 2026 (version 1.64) : programme synthétique, le silence sur un sujet n'y vaut pas position."
+ },
+ {
+  "question": "q120",
+  "candidat": "mikolajczak",
+  "score": -1,
+  "citation": null,
+  "niveau": "silence",
+  "source": {
+   "url": "https://parti-equinoxe.fr/programme-2027/",
+   "consulte": "2026-11-16"
+  },
+  "recherche": {
+   "sujet": "",
+   "fichiers": 2,
+   "caracteres": 129363
+  },
+  "note": "Ne propose pas ce changement : aucune mention dans son programme complet. Ce n'est pas une position déclarée.",
+  "statut": "valide",
+  "motif": "Programme retiré de la liste des programmes complets le 8 décembre 2026 (version 1.64) : programme synthétique, le silence sur un sujet n'y vaut pas position."
+ },
+ {
+  "question": "q121",
+  "candidat": "mikolajczak",
+  "score": -1,
+  "citation": null,
+  "niveau": "silence",
+  "source": {
+   "url": "https://parti-equinoxe.fr/programme-2027/",
+   "consulte": "2026-11-16"
+  },
+  "recherche": {
+   "sujet": "",
+   "fichiers": 2,
+   "caracteres": 129363
+  },
+  "note": "Ne propose pas ce changement : aucune mention dans son programme complet. Ce n'est pas une position déclarée.",
+  "statut": "valide",
+  "motif": "Programme retiré de la liste des programmes complets le 8 décembre 2026 (version 1.64) : programme synthétique, le silence sur un sujet n'y vaut pas position."
+ },
+ {
+  "question": "q122",
+  "candidat": "mikolajczak",
+  "score": -1,
+  "citation": null,
+  "niveau": "silence",
+  "source": {
+   "url": "https://parti-equinoxe.fr/programme-2027/",
+   "consulte": "2026-11-16"
+  },
+  "recherche": {
+   "sujet": "",
+   "fichiers": 2,
+   "caracteres": 129363
+  },
+  "note": "Ne propose pas ce changement : aucune mention dans son programme complet. Ce n'est pas une position déclarée.",
+  "statut": "valide",
+  "motif": "Programme retiré de la liste des programmes complets le 8 décembre 2026 (version 1.64) : programme synthétique, le silence sur un sujet n'y vaut pas position."
+ },
+ {
+  "question": "q123",
+  "candidat": "mikolajczak",
+  "score": -1,
+  "citation": null,
+  "niveau": "silence",
+  "source": {
+   "url": "https://parti-equinoxe.fr/programme-2027/",
+   "consulte": "2026-11-16"
+  },
+  "recherche": {
+   "sujet": "",
+   "fichiers": 2,
+   "caracteres": 129363
+  },
+  "note": "Ne propose pas ce changement : aucune mention dans son programme complet. Ce n'est pas une position déclarée.",
+  "statut": "valide",
+  "motif": "Programme retiré de la liste des programmes complets le 8 décembre 2026 (version 1.64) : programme synthétique, le silence sur un sujet n'y vaut pas position."
+ },
+ {
+  "question": "q124",
+  "candidat": "mikolajczak",
+  "score": -1,
+  "citation": null,
+  "niveau": "silence",
+  "source": {
+   "url": "https://parti-equinoxe.fr/programme-2027/",
+   "consulte": "2026-11-16"
+  },
+  "recherche": {
+   "sujet": "",
+   "fichiers": 2,
+   "caracteres": 129363
+  },
+  "note": "Ne propose pas ce changement : aucune mention dans son programme complet. Ce n'est pas une position déclarée.",
+  "statut": "valide",
+  "motif": "Programme retiré de la liste des programmes complets le 8 décembre 2026 (version 1.64) : programme synthétique, le silence sur un sujet n'y vaut pas position."
+ },
+ {
+  "question": "q130",
+  "candidat": "mikolajczak",
+  "score": -1,
+  "citation": null,
+  "niveau": "silence",
+  "source": {
+   "url": "https://parti-equinoxe.fr/programme-2027/",
+   "consulte": "2026-11-16"
+  },
+  "recherche": {
+   "sujet": "",
+   "fichiers": 2,
+   "caracteres": 129363
+  },
+  "note": "Ne propose pas ce changement : aucune mention dans son programme complet. Ce n'est pas une position déclarée.",
+  "statut": "valide",
+  "motif": "Programme retiré de la liste des programmes complets le 8 décembre 2026 (version 1.64) : programme synthétique, le silence sur un sujet n'y vaut pas position."
+ },
+ {
+  "question": "q131",
+  "candidat": "mikolajczak",
+  "score": -1,
+  "citation": null,
+  "niveau": "silence",
+  "source": {
+   "url": "https://parti-equinoxe.fr/programme-2027/",
+   "consulte": "2026-11-16"
+  },
+  "recherche": {
+   "sujet": "",
+   "fichiers": 2,
+   "caracteres": 129363
+  },
+  "note": "Ne propose pas ce changement : aucune mention dans son programme complet. Ce n'est pas une position déclarée.",
+  "statut": "valide",
+  "motif": "Programme retiré de la liste des programmes complets le 8 décembre 2026 (version 1.64) : programme synthétique, le silence sur un sujet n'y vaut pas position."
+ },
+ {
+  "question": "q134",
+  "candidat": "mikolajczak",
+  "score": -1,
+  "citation": null,
+  "niveau": "silence",
+  "source": {
+   "url": "https://parti-equinoxe.fr/programme-2027/",
+   "consulte": "2026-11-16"
+  },
+  "recherche": {
+   "sujet": "",
+   "fichiers": 2,
+   "caracteres": 129363
+  },
+  "note": "Ne propose pas ce changement : aucune mention dans son programme complet. Ce n'est pas une position déclarée.",
+  "statut": "valide",
+  "motif": "Programme retiré de la liste des programmes complets le 8 décembre 2026 (version 1.64) : programme synthétique, le silence sur un sujet n'y vaut pas position."
+ },
+ {
+  "question": "q135",
+  "candidat": "mikolajczak",
+  "score": -1,
+  "citation": null,
+  "niveau": "silence",
+  "source": {
+   "url": "https://parti-equinoxe.fr/programme-2027/",
+   "consulte": "2026-11-16"
+  },
+  "recherche": {
+   "sujet": "",
+   "fichiers": 2,
+   "caracteres": 129363
+  },
+  "note": "Ne propose pas ce changement : aucune mention dans son programme complet. Ce n'est pas une position déclarée.",
+  "statut": "valide",
+  "motif": "Programme retiré de la liste des programmes complets le 8 décembre 2026 (version 1.64) : programme synthétique, le silence sur un sujet n'y vaut pas position."
+ },
+ {
+  "question": "q137",
+  "candidat": "mikolajczak",
+  "score": -1,
+  "citation": null,
+  "niveau": "silence",
+  "source": {
+   "url": "https://parti-equinoxe.fr/programme-2027/",
+   "consulte": "2026-11-16"
+  },
+  "recherche": {
+   "sujet": "",
+   "fichiers": 2,
+   "caracteres": 129363
+  },
+  "note": "Ne propose pas ce changement : aucune mention dans son programme complet. Ce n'est pas une position déclarée.",
+  "statut": "valide",
+  "motif": "Programme retiré de la liste des programmes complets le 8 décembre 2026 (version 1.64) : programme synthétique, le silence sur un sujet n'y vaut pas position."
+ },
+ {
+  "question": "q01",
+  "candidat": "mikolajczak",
+  "score": -1,
+  "citation": null,
+  "niveau": "silence",
+  "source": {
+   "url": "https://parti-equinoxe.fr/programme-2027/",
+   "consulte": "2026-11-16"
+  },
+  "recherche": {
+   "sujet": "l'impôt sur la fortune ou un impôt plancher sur les très hauts patrimoines",
+   "fichiers": 2,
+   "caracteres": 129363
+  },
+  "note": "Ne propose pas l'impôt sur la fortune ou un impôt plancher sur les très hauts patrimoines : aucune mention dans son programme complet. Ce n'est pas une position déclarée.",
+  "statut": "valide",
+  "motif": "Programme retiré de la liste des programmes complets le 8 décembre 2026 (version 1.64) : programme synthétique, le silence sur un sujet n'y vaut pas position."
+ },
+ {
+  "question": "q18",
+  "candidat": "mikolajczak",
+  "score": -1,
+  "citation": null,
+  "niveau": "silence",
+  "source": {
+   "url": "https://parti-equinoxe.fr/programme-2027/",
+   "consulte": "2026-11-16"
+  },
+  "recherche": {
+   "sujet": "la suppression ou la forte baisse des droits de succession",
+   "fichiers": 2,
+   "caracteres": 129363
+  },
+  "note": "Ne propose pas la suppression ou la forte baisse des droits de succession : aucune mention dans son programme complet. Ce n'est pas une position déclarée.",
+  "statut": "valide",
+  "motif": "Programme retiré de la liste des programmes complets le 8 décembre 2026 (version 1.64) : programme synthétique, le silence sur un sujet n'y vaut pas position."
+ },
+ {
+  "question": "q20",
+  "candidat": "mikolajczak",
+  "score": -1,
+  "citation": null,
+  "niveau": "silence",
+  "source": {
+   "url": "https://parti-equinoxe.fr/programme-2027/",
+   "consulte": "2026-11-16"
+  },
+  "recherche": {
+   "sujet": "le durcissement de l'indemnisation du chômage",
+   "fichiers": 2,
+   "caracteres": 129363
+  },
+  "note": "Ne propose pas le durcissement de l'indemnisation du chômage : aucune mention dans son programme complet. Ce n'est pas une position déclarée.",
+  "statut": "valide",
+  "motif": "Programme retiré de la liste des programmes complets le 8 décembre 2026 (version 1.64) : programme synthétique, le silence sur un sujet n'y vaut pas position."
+ },
+ {
+  "question": "q117",
+  "candidat": "mikolajczak",
+  "score": -1,
+  "citation": null,
+  "niveau": "silence",
+  "source": {
+   "url": "https://parti-equinoxe.fr/programme-2027/",
+   "consulte": "2026-11-16"
+  },
+  "recherche": {
+   "sujet": "l'interdiction d'organisations islamistes et la fermeture de lieux de culte",
+   "fichiers": 2,
+   "caracteres": 129363
+  },
+  "note": "Ne propose pas l'interdiction d'organisations islamistes et la fermeture de lieux de culte : aucune mention dans son programme complet. Ce n'est pas une position déclarée.",
+  "statut": "valide",
+  "motif": "Programme retiré de la liste des programmes complets le 8 décembre 2026 (version 1.64) : programme synthétique, le silence sur un sujet n'y vaut pas position."
+ },
+ {
+  "question": "q17",
+  "candidat": "mikolajczak",
+  "score": 1,
+  "citation": null,
+  "niveau": "silence",
+  "source": {
+   "url": "https://parti-equinoxe.fr/programme-2027/",
+   "consulte": "2026-11-16"
+  },
+  "recherche": {
+   "sujet": "",
+   "fichiers": 2,
+   "caracteres": 129363
+  },
+  "note": "Ne remet pas en cause le statu quo : aucune mention dans son programme complet. Ce n'est pas une position déclarée.",
+  "statut": "valide",
+  "motif": "Programme retiré de la liste des programmes complets le 8 décembre 2026 (version 1.64) : programme synthétique, le silence sur un sujet n'y vaut pas position."
+ },
+ {
+  "question": "q30",
+  "candidat": "mikolajczak",
+  "score": 1,
+  "citation": null,
+  "niveau": "silence",
+  "source": {
+   "url": "https://parti-equinoxe.fr/programme-2027/",
+   "consulte": "2026-11-16"
+  },
+  "recherche": {
+   "sujet": "",
+   "fichiers": 2,
+   "caracteres": 129363
+  },
+  "note": "Ne remet pas en cause le statu quo : aucune mention dans son programme complet. Ce n'est pas une position déclarée.",
+  "statut": "valide",
+  "motif": "Programme retiré de la liste des programmes complets le 8 décembre 2026 (version 1.64) : programme synthétique, le silence sur un sujet n'y vaut pas position."
+ },
+ {
+  "question": "q37",
+  "candidat": "mikolajczak",
+  "score": 1,
+  "citation": null,
+  "niveau": "silence",
+  "source": {
+   "url": "https://parti-equinoxe.fr/programme-2027/",
+   "consulte": "2026-11-16"
+  },
+  "recherche": {
+   "sujet": "",
+   "fichiers": 2,
+   "caracteres": 129363
+  },
+  "note": "Ne remet pas en cause le statu quo : aucune mention dans son programme complet. Ce n'est pas une position déclarée.",
+  "statut": "valide",
+  "motif": "Programme retiré de la liste des programmes complets le 8 décembre 2026 (version 1.64) : programme synthétique, le silence sur un sujet n'y vaut pas position."
+ },
+ {
+  "question": "q40",
+  "candidat": "mikolajczak",
+  "score": 1,
+  "citation": null,
+  "niveau": "silence",
+  "source": {
+   "url": "https://parti-equinoxe.fr/programme-2027/",
+   "consulte": "2026-11-16"
+  },
+  "recherche": {
+   "sujet": "",
+   "fichiers": 2,
+   "caracteres": 129363
+  },
+  "note": "Ne remet pas en cause le statu quo : aucune mention dans son programme complet. Ce n'est pas une position déclarée.",
+  "statut": "valide",
+  "motif": "Programme retiré de la liste des programmes complets le 8 décembre 2026 (version 1.64) : programme synthétique, le silence sur un sujet n'y vaut pas position."
+ },
+ {
+  "question": "q109",
+  "candidat": "mikolajczak",
+  "score": 1,
+  "citation": null,
+  "niveau": "silence",
+  "source": {
+   "url": "https://parti-equinoxe.fr/programme-2027/",
+   "consulte": "2026-11-16"
+  },
+  "recherche": {
+   "sujet": "",
+   "fichiers": 2,
+   "caracteres": 129363
+  },
+  "note": "Ne remet pas en cause le statu quo : aucune mention dans son programme complet. Ce n'est pas une position déclarée.",
+  "statut": "valide",
+  "motif": "Programme retiré de la liste des programmes complets le 8 décembre 2026 (version 1.64) : programme synthétique, le silence sur un sujet n'y vaut pas position."
+ }
+]

@@ -1,8 +1,43 @@
 {
- "version": "1.59",
- "date": "2026-11-29",
- "statut": "Positions relues par l'éditeur le 28 novembre 2026",
+ "version": "1.66",
+ "date": "2026-12-08",
+ "statut": "Positions relues par l'éditeur le 8 décembre 2026",
  "historique": [
+  {
+   "version": "1.66",
+   "date": "2026-12-08",
+   "resume": "Les 26 positions d'Antoine Mikolajczak ajoutées ou modifiées en version 1.65 sont relues et validées, sans changement de score. Toutes les positions publiées sont désormais relues."
+  },
+  {
+   "version": "1.65",
+   "date": "2026-12-08",
+   "resume": "Antoine Mikolajczak : 24 nouvelles positions citées, tirées de son programme synthétique et du contre-budget 2027 d'Équinoxe publié en novembre (impôt sur la fortune, successions, taxation de l'aérien, baisse des pensions au-delà de 1 650 euros nets, nouveaux réacteurs nucléaires, aide médicale d'État, installation des médecins, Sénat, indépendance du parquet…). Deux citations sont remplacées par des propositions plus précises (droits de douane, conditions aux aides publiques aux entreprises). Ses positions citées passent de 12 à 36 ; les 26 positions ajoutées ou modifiées sont signalées en attente de relecture."
+  },
+  {
+   "version": "1.64",
+   "date": "2026-12-08",
+   "resume": "Le programme d'Antoine Mikolajczak n'est plus traité comme un programme complet : il est synthétique, et ne pas y trouver un sujet ne permet pas de conclure à une opposition. Les 68 positions déduites de son silence sont retirées ; restent ses 12 positions citées. La comparaison porte désormais sur ces seules positions, comme pour Marine Le Pen ou Éric Zemmour."
+  },
+  {
+   "version": "1.63",
+   "date": "2026-12-08",
+   "resume": "Relecture du 8 décembre 2026 appliquée : les positions ajoutées ou modifiées par les veilles des 3 et 7 décembre sont relues, et une partie des positions antérieures a été revue. 10 positions corrigées (score modifié), 9 retirées, dont 8 positions déduites du silence. La question sur la régularisation des travailleurs sans papiers est reformulée (« doivent être régularisés » au lieu de « doivent pouvoir être régularisés ») : les réponses données avant cette version ne sont plus tout à fait comparables sur ce point."
+  },
+  {
+   "version": "1.62",
+   "date": "2026-12-07",
+   "resume": "Veille du 7 décembre 2026. Candidats inchangés. Programmes : aucun changement de fond ; une citation de Nicolas Dupont-Aignan alignée sur la typographie de sa page. Nouvelle question d'actualité sur la reconnaissance faciale, après le débat sur l'intelligence artificielle du 4 décembre (positions de Marine Le Pen, Jean-Luc Mélenchon, Édouard Philippe et Bruno Retailleau). Ces 5 positions sont signalées en attente de relecture."
+  },
+  {
+   "version": "1.61",
+   "date": "2026-12-03",
+   "resume": "Programmes vérifiés au 3 décembre 2026. Édouard Philippe (programme mis à jour le 18 novembre) : citations actualisées, service national désormais obligatoire et universel, et cinq positions explicites à la place de positions déduites de son silence. Gabriel Attal : cinq positions explicites tirées de ses fiches mesures, à la place de positions déduites. Juan Branco et Nicolas Dupont-Aignan : citations alignées sur la typographie de leurs pages. Nouvelle question d'actualité sur la revalorisation des pensions de retraite (budget de la Sécurité sociale 2027). Ces 32 positions sont signalées en attente de relecture. Candidats inchangés."
+  },
+  {
+   "version": "1.60",
+   "date": "2026-12-01",
+   "resume": "Statuts des candidats vérifiés au 1er décembre 2026. Marine Tondelier : accord annoncé le 30 novembre avec La France insoumise pour soutenir Jean-Luc Mélenchon ; elle reste dans la liste jusqu'au vote des adhérents des Écologistes (10 au 13 décembre), qui décidera de son retrait. Aucune autre déclaration ni aucun autre retrait depuis le 23 novembre. Questions et positions inchangées."
+  },
   {
    "version": "1.59",
    "date": "2026-11-29",

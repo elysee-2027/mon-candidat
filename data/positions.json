@@ -94,11 +94,11 @@
   "question": "q02",
   "candidat": "philippe",
   "score": 2,
-  "citation": "Ne pas remplacer 1 fonctionnaire sur 3",
+  "citation": "Réduire de 250 000 le nombre de postes de fonctionnaires sur le quinquennat, en ne remplaçant pas un fonctionnaire sur trois partant à la retraite dans les fonctions de bureau",
   "niveau": "programme",
   "source": {
    "url": "https://www.edouardphilippe.fr/programme/comptes-publics",
-   "consulte": "2026-11-16"
+   "consulte": "2026-12-03"
   },
   "note": "",
   "statut": "valide"
@@ -132,7 +132,7 @@
  {
   "question": "q02",
   "candidat": "retailleau",
-  "score": 1,
+  "score": 2,
   "citation": "générant environ 13 milliards d’euros d’économies par an",
   "niveau": "programme",
   "source": {
@@ -300,26 +300,13 @@
  },
  {
   "question": "q04",
-  "candidat": "lepen",
-  "score": 0,
-  "citation": "permettre aux entreprises d’augmenter les salaires de 10 % jusqu’à trois fois le SMIC, en les exonérant de l’augmentation des cotisations patronales pendant trois à cinq ans",
-  "niveau": "programme",
-  "source": {
-   "url": "https://rassemblementnational.fr/documents/202406-programme.pdf",
-   "consulte": "2026-11-16"
-  },
-  "note": "Autre voie : incitation aux hausses de salaires, sans montant de SMIC. Programme RN de 2024.",
-  "statut": "valide"
- },
- {
-  "question": "q04",
   "candidat": "philippe",
   "score": 0,
-  "citation": "Pour un salarié au SMIC, le passage à 37h constitue un gain de pouvoir d’achat de plus de 1 000 € par an.",
+  "citation": "Pour un salarié au SMIC qui travaille deux heures de plus par semaine, le gain sera de plus de 1 000 € par an.",
   "niveau": "programme",
   "source": {
    "url": "https://www.edouardphilippe.fr/programme/travail",
-   "consulte": "2026-11-16"
+   "consulte": "2026-12-03"
   },
   "note": "Autre voie : hausse du temps de travail, sans montant de SMIC.",
   "statut": "valide"
@@ -535,7 +522,7 @@
  {
   "question": "q07",
   "candidat": "philippe",
-  "score": 1,
+  "score": 0,
   "citation": "Édouard Philippe veut une France capable de se défendre au sein d’une Europe plus forte.",
   "niveau": "programme",
   "source": {
@@ -574,7 +561,7 @@
  {
   "question": "q07",
   "candidat": "lisnard",
-  "score": -2,
+  "score": -1,
   "citation": "la primauté du droit national en matière migratoire dans la Constitution afin de rendre inapplicables les décisions de la CJUE et de la CEDH contraires à l’intérêt national",
   "niveau": "programme",
   "source": {
@@ -588,11 +575,11 @@
   "question": "q07",
   "candidat": "nda",
   "score": -2,
-  "citation": "En finir avec cette Union Européenne technocratique et autoritaire pour reconstruire avec les États volontaires, une Europe des Nations libres",
+  "citation": "En finir avec cette Union européenne technocratique et autoritaire pour reconstruire avec les États volontaires une Europe des Nations libres",
   "niveau": "programme",
   "source": {
    "url": "https://www.debout-la-france.fr/projet/affaires-etrangeres/",
-   "consulte": "2026-11-16"
+   "consulte": "2026-12-03"
   },
   "note": "",
   "statut": "valide"
@@ -614,11 +601,11 @@
   "question": "q08",
   "candidat": "philippe",
   "score": 2,
-  "citation": "Un soutien plein à l’Ukraine.",
+  "citation": "Soutenir pleinement l’Ukraine, qui a vocation à intégrer l’OTAN.",
   "niveau": "programme",
   "source": {
    "url": "https://www.edouardphilippe.fr/programme/defense",
-   "consulte": "2026-11-16"
+   "consulte": "2026-12-03"
   },
   "note": "",
   "statut": "valide"
@@ -652,7 +639,7 @@
  {
   "question": "q09",
   "candidat": "attal",
-  "score": 1,
+  "score": 2,
   "citation": "L'immigration familiale doit être réduite au profit de l'immigration professionnelle, avec une « préférence travail » inscrite dans la Constitution et des quotas votés tous les deux ans par le Parlement.",
   "niveau": "programme",
   "source": {
@@ -730,7 +717,7 @@
  {
   "question": "q09",
   "candidat": "melenchon",
-  "score": -1,
+  "score": -2,
   "citation": "Régulariser les travailleurs, étudiants, parents d’enfants scolarisés sans papiers",
   "niveau": "programme",
   "source": {
@@ -848,11 +835,11 @@
   "question": "q11",
   "candidat": "nda",
   "score": 1,
-  "citation": "Instaurer des peines planchers d’une implacable sévérité pour ceux qui violent les lois de la République et pratiquent des violences psychologiques, comme le mariage forcé ou la polygamie.",
+  "citation": "Instaurer des peines plancher d’une implacable sévérité pour ceux qui violent les lois de la République et pratiquent des violences psychologiques, comme le mariage forcé ou la polygamie.",
   "niveau": "programme",
   "source": {
    "url": "https://www.debout-la-france.fr/projet/immigration-et-assimilation/",
-   "consulte": "2026-11-16"
+   "consulte": "2026-12-03"
   },
   "note": "Champ limité à certaines infractions.",
   "statut": "valide"
@@ -887,11 +874,11 @@
   "question": "q12",
   "candidat": "philippe",
   "score": 2,
-  "citation": "Une loi d’accélération de la construction de prisons.",
+  "citation": "Construire 30 000 places de prison pour les peines courtes, avec une loi d’accélération des prisons.",
   "niveau": "programme",
   "source": {
    "url": "https://www.edouardphilippe.fr/programme/justice",
-   "consulte": "2026-11-16"
+   "consulte": "2026-12-03"
   },
   "note": "",
   "statut": "valide"
@@ -925,7 +912,7 @@
  {
   "question": "q12",
   "candidat": "roussel",
-  "score": -1,
+  "score": -2,
   "citation": "construire des alternatives à un système carcéral aujourd’hui marqué par l’inhumanité et l’inefficacité",
   "niveau": "programme",
   "source": {
@@ -1537,11 +1524,11 @@
   "question": "q24",
   "candidat": "philippe",
   "score": 2,
-  "citation": "Des armements « made in Europe » : au moins 1 % de la richesse nationale des pays européens de l’OTAN consacrée à des équipements fabriqués en Europe.",
+  "citation": "Des armements « made in Europe » : au moins 1 % de la richesse nationale des pays de l’Union européenne consacré à des équipements fabriqués en Europe, grâce à une vraie préférence européenne en matière d’armements.",
   "niveau": "programme",
   "source": {
    "url": "https://www.edouardphilippe.fr/programme/defense",
-   "consulte": "2026-11-16"
+   "consulte": "2026-12-03"
   },
   "note": "",
   "statut": "valide"
@@ -1874,14 +1861,14 @@
  {
   "question": "q29",
   "candidat": "philippe",
-  "score": 0,
-  "citation": "Un service militaire volontaire de 50 000 jeunes par an et un objectif de 250 000 réservistes.",
+  "score": 2,
+  "citation": "Le rétablissement d’un service national obligatoire et universel, avec le choix entre une option militaire et plusieurs options civiles, et 250 000 réservistes.",
   "niveau": "programme",
   "source": {
    "url": "https://www.edouardphilippe.fr/programme/defense",
-   "consulte": "2026-11-16"
+   "consulte": "2026-12-03"
   },
-  "note": "Service volontaire, non obligatoire.",
+  "note": "Programme mis à jour le 18 novembre 2026 : le service volontaire devient obligatoire et universel.",
   "statut": "valide"
  },
  {
@@ -2005,7 +1992,7 @@
  {
   "question": "q02",
   "candidat": "lepen",
-  "score": 1,
+  "score": 2,
   "citation": "Nous présenterons notre trajectoire de rétablissement des finances publiques avec 125 milliards d'euros d'économies",
   "niveau": "candidat",
   "source": {
@@ -3378,7 +3365,7 @@
  {
   "question": "q02",
   "candidat": "philippot",
-  "score": 1,
+  "score": 2,
   "citation": "Suppression des doublons dans la fonction publique territoriale",
   "niveau": "programme",
   "source": {
@@ -3677,14 +3664,14 @@
  {
   "question": "q34",
   "candidat": "mikolajczak",
-  "score": 1,
-  "citation": "Un protectionnisme stratégique est appliqué par de nombreux États et permet de garder un contrôle souverain",
+  "score": 2,
+  "citation": "des prix minimum d’importation sont instaurés grâce à des droits de douane calés sur les coûts de production européens",
   "niveau": "programme",
   "source": {
    "url": "https://parti-equinoxe.fr/wp-content/uploads/2026/11/Equinoxe-Lessentiel-Programme-synthetique-pour-lelection-presidentielle-1.pdf",
-   "consulte": "2026-11-16"
+   "consulte": "2026-12-08"
   },
-  "note": "Programme synthétique d'Équinoxe (novembre 2026).",
+  "note": "Programme synthétique d'Équinoxe (novembre 2026). Défense commerciale européenne plus réactive et clauses de sauvegarde.",
   "statut": "valide"
  },
  {
@@ -3756,11 +3743,11 @@
   "question": "q04",
   "candidat": "branco",
   "score": 0,
-  "citation": "Déconcentration du SMIC, avec réhaussement du seuil minimal national à 1500 euros net.",
+  "citation": "Déconcentration du SMIC, avec rehaussement du seuil minimal national à 1500 euros net.",
   "niveau": "programme",
   "source": {
    "url": "https://ruches.org/le-projet",
-   "consulte": "2026-11-16"
+   "consulte": "2026-12-03"
   },
   "note": "Projet des Ruches (Juan Branco). Hausse limitée à 1 500 euros net.",
   "statut": "valide"
@@ -3768,12 +3755,12 @@
  {
   "question": "q07",
   "candidat": "branco",
-  "score": -1,
-  "citation": "Sortie de l’Union Européenne, de l’euro, du Conseil de l’Europe et/ou de l’espace Schengen.",
+  "score": -2,
+  "citation": "Sortie de l’Union européenne, de l’euro, du Conseil de l’Europe et/ou de l’espace Schengen.",
   "niveau": "programme",
   "source": {
    "url": "https://ruches.org/le-projet",
-   "consulte": "2026-11-16"
+   "consulte": "2026-12-03"
   },
   "note": "Projet des Ruches (Juan Branco). Proposé par référendum.",
   "statut": "valide"
@@ -3899,11 +3886,11 @@
   "question": "q43",
   "candidat": "branco",
   "score": 1,
-  "citation": "Sortie de l’Union Européenne, de l’euro, du Conseil de l’Europe et/ou de l’espace Schengen.",
+  "citation": "Sortie de l’Union européenne, de l’euro, du Conseil de l’Europe et/ou de l’espace Schengen.",
   "niveau": "programme",
   "source": {
    "url": "https://ruches.org/le-projet",
-   "consulte": "2026-11-16"
+   "consulte": "2026-12-03"
   },
   "note": "Projet des Ruches (Juan Branco). Proposé par référendum.",
   "statut": "valide"
@@ -3976,7 +3963,7 @@
  {
   "question": "q08",
   "candidat": "kazib",
-  "score": -1,
+  "score": -2,
   "citation": "Pas un euro pour la guerre",
   "niveau": "programme",
   "source": {
@@ -4339,14 +4326,14 @@
  {
   "question": "q57",
   "candidat": "mikolajczak",
-  "score": 1,
-  "citation": "ne sont pas suffisamment efficaces ni fléchés vers la robustesse de notre économie",
+  "score": 2,
+  "citation": "L’octroi d’aides publiques aux entreprises est soumis à des conditions ex ante (absence de condamnations pour atteintes à l’environnement, fraude fiscale, activités en France, etc.) et ex post pour les aides ciblées (atteinte des objectifs de création d’emploi, maintien d’une activité, dépôt de brevet, etc.)",
   "niveau": "programme",
   "source": {
    "url": "https://parti-equinoxe.fr/wp-content/uploads/2026/11/Equinoxe-Lessentiel-Programme-synthetique-pour-lelection-presidentielle-1.pdf",
-   "consulte": "2026-11-16"
+   "consulte": "2026-12-08"
   },
-  "note": "Programme synthétique d'Équinoxe.",
+  "note": "Programme synthétique d'Équinoxe (novembre 2026).",
   "statut": "valide"
  },
  {
@@ -4692,11 +4679,11 @@
   "question": "q66",
   "candidat": "branco",
   "score": 1,
-  "citation": "Sortie de l’Union Européenne, de l’euro, du Conseil de l’Europe et/ou de l’espace Schengen.",
+  "citation": "Sortie de l’Union européenne, de l’euro, du Conseil de l’Europe et/ou de l’espace Schengen.",
   "niveau": "programme",
   "source": {
    "url": "https://ruches.org/le-projet",
-   "consulte": "2026-11-16"
+   "consulte": "2026-12-03"
   },
   "note": "Proposé par référendum.",
   "statut": "valide"
@@ -5722,11 +5709,11 @@
   "question": "q89",
   "candidat": "philippe",
   "score": 2,
-  "citation": "Créer un prix du carbone aux frontières européennes.",
+  "citation": "Renforcer le prix du carbone aux frontières européennes.",
   "niveau": "programme",
   "source": {
    "url": "https://www.edouardphilippe.fr/programme/energie",
-   "consulte": "2026-11-16"
+   "consulte": "2026-12-03"
   },
   "note": "",
   "statut": "valide"
@@ -6402,11 +6389,11 @@
   "question": "q105",
   "candidat": "branco",
   "score": 1,
-  "citation": "Achèvement du redéploiement de la présence militaire française sur le continent Africain.",
+  "citation": "Achèvement du redéploiement de la présence militaire française sur le continent africain.",
   "niveau": "programme",
   "source": {
    "url": "https://ruches.org/le-projet",
-   "consulte": "2026-11-16"
+   "consulte": "2026-12-03"
   },
   "note": "Redéploiement en Afrique plutôt que retrait général.",
   "statut": "valide"
@@ -6675,11 +6662,11 @@
   "question": "q112",
   "candidat": "nda",
   "score": 2,
-  "citation": "Conditionner la préférence européenne systématique dans les appels d’offres et contrats d’équipement lancés en matière militaire par les états européens.",
+  "citation": "Conditionner la préférence européenne systématique dans les appels d’offres et contrats d’équipement lancés en matière militaire par les États européens.",
   "niveau": "programme",
   "source": {
    "url": "https://www.debout-la-france.fr/projet/defense/",
-   "consulte": "2026-11-16"
+   "consulte": "2026-12-03"
   },
   "note": "",
   "statut": "valide"
@@ -6688,11 +6675,11 @@
   "question": "q112",
   "candidat": "philippe",
   "score": 2,
-  "citation": "Des armements « made in Europe » : au moins 1 % de la richesse nationale des pays européens de l’OTAN consacrée à des équipements fabriqués en Europe.",
+  "citation": "Des armements « made in Europe » : au moins 1 % de la richesse nationale des pays de l’Union européenne consacré à des équipements fabriqués en Europe, grâce à une vraie préférence européenne en matière d’armements.",
   "niveau": "programme",
   "source": {
    "url": "https://www.edouardphilippe.fr/programme/defense",
-   "consulte": "2026-11-16"
+   "consulte": "2026-12-03"
   },
   "note": "",
   "statut": "valide"
@@ -6753,11 +6740,11 @@
   "question": "q114",
   "candidat": "philippe",
   "score": 2,
-  "citation": "Un service militaire volontaire de 50 000 jeunes par an et un objectif de 250 000 réservistes.",
+  "citation": "Le rétablissement d’un service national obligatoire et universel, avec le choix entre une option militaire et plusieurs options civiles, et 250 000 réservistes.",
   "niveau": "programme",
   "source": {
    "url": "https://www.edouardphilippe.fr/programme/defense",
-   "consulte": "2026-11-16"
+   "consulte": "2026-12-03"
   },
   "note": "",
   "statut": "valide"
@@ -7130,11 +7117,11 @@
   "question": "q124",
   "candidat": "nda",
   "score": 2,
-  "citation": "Conditionner l’ouverture d’une mosquée à la signature du Serment de fidélité à la République Française par l’imam et le président de l’association cultuelle.",
+  "citation": "Conditionner l’ouverture d’une mosquée à la signature du Serment de fidélité à la République française par l’imam et le président de l’association cultuelle.",
   "niveau": "programme",
   "source": {
    "url": "https://www.debout-la-france.fr/projet/immigration-et-assimilation/",
-   "consulte": "2026-11-16"
+   "consulte": "2026-12-07"
   },
   "note": "",
   "statut": "valide"
@@ -7283,11 +7270,11 @@
   "question": "q126",
   "candidat": "philippe",
   "score": -2,
-  "citation": "Un soutien plein à l’Ukraine.",
+  "citation": "Soutenir pleinement l’Ukraine, qui a vocation à intégrer l’OTAN.",
   "niveau": "programme",
   "source": {
    "url": "https://www.edouardphilippe.fr/programme/defense",
-   "consulte": "2026-11-16"
+   "consulte": "2026-12-03"
   },
   "note": "",
   "statut": "valide"
@@ -7492,11 +7479,11 @@
   "question": "q129",
   "candidat": "branco",
   "score": 1,
-  "citation": "Référendums sur l’appartenance à l’Union Européenne et à l’euro",
+  "citation": "Référendums sur l’appartenance à l’Union européenne et à l’euro",
   "niveau": "programme",
   "source": {
    "url": "https://ruches.org/le-projet",
-   "consulte": "2026-11-16"
+   "consulte": "2026-12-03"
   },
   "note": "Propose de soumettre la sortie à référendum, sans la proposer lui-même.",
   "statut": "valide"
@@ -7776,6 +7763,99 @@
   "statut": "valide"
  },
  {
+  "question": "q139",
+  "candidat": "nda",
+  "score": 2,
+  "citation": "Indexer les retraites à minima sur l’inflation pour augmenter les retraites chaque année de manière juste",
+  "niveau": "programme",
+  "source": {
+   "url": "https://www.debout-la-france.fr/projet/retraites/",
+   "consulte": "2026-12-03"
+  },
+  "note": "",
+  "statut": "valide"
+ },
+ {
+  "question": "q139",
+  "candidat": "arthaud",
+  "score": 2,
+  "citation": "Nous devons imposer une augmentation massive des salaires, des allocations et des pensions et leur indexation sur la hausse des prix",
+  "niveau": "programme",
+  "source": {
+   "url": "https://www.lutte-ouvriere.org/medias/document/fichiers/2026/06/brochure-ete-2026.pdf",
+   "consulte": "2026-12-03"
+  },
+  "note": "",
+  "statut": "valide"
+ },
+ {
+  "question": "q139",
+  "candidat": "attal",
+  "score": -1,
+  "citation": "année blanche en 2028 avec les petites retraites protégées",
+  "niveau": "programme",
+  "source": {
+   "url": "https://attalpresident.fr/programme/mesures/zero-deficit-2037",
+   "consulte": "2026-12-03"
+  },
+  "note": "Gel des pensions en 2028, petites retraites exclues.",
+  "statut": "valide"
+ },
+ {
+  "question": "q140",
+  "candidat": "lepen",
+  "score": 1,
+  "citation": "Bruno Retailleau et Marine Le Pen se sont retrouvés sur la reconnaissance faciale, qu'ils veulent davantage utiliser pour la sécurité.",
+  "niveau": "candidat",
+  "source": {
+   "url": "https://www.clubic.com/actualite-642916-quelle-ia-souveraine-veulent-les-candidats-a-la-presidentielle.html",
+   "consulte": "2026-12-07",
+   "media": "Clubic, 5 décembre 2026"
+  },
+  "note": "Débat BFMTV du 4 décembre 2026.",
+  "statut": "valide"
+ },
+ {
+  "question": "q140",
+  "candidat": "melenchon",
+  "score": -2,
+  "citation": "Interdire la reconnaissance faciale et les dispositifs de « techno­police » reposant sur une surveillance biométrique généralisée dans les espaces publics, incompatibles avec les libertés publiques et le respect de la vie privée",
+  "niveau": "programme",
+  "source": {
+   "url": "https://melenchon2027.fr/programme/livre/fonder-la-6e-republique/chapitre2",
+   "consulte": "2026-12-07"
+  },
+  "note": "",
+  "statut": "valide"
+ },
+ {
+  "question": "q140",
+  "candidat": "philippe",
+  "score": 1,
+  "citation": "Édouard Philippe l’envisage dans le cadre de l’état d’urgence contre le narcotrafic et en cas d’émeutes, donc seulement dans les zones les plus touchées et pour une durée limitée.",
+  "niveau": "programme",
+  "source": {
+   "url": "https://www.edouardphilippe.fr/programme/securite",
+   "consulte": "2026-12-07"
+  },
+  "note": "Usage ciblé, limité dans l'espace et dans le temps.",
+  "statut": "valide"
+ },
+ {
+  "question": "q140",
+  "candidat": "retailleau",
+  "score": 1,
+  "citation": "Bruno Retailleau et Marine Le Pen se sont retrouvés sur la reconnaissance faciale, qu'ils veulent davantage utiliser pour la sécurité.",
+  "niveau": "candidat",
+  "source": {
+   "url": "https://www.clubic.com/actualite-642916-quelle-ia-souveraine-veulent-les-candidats-a-la-presidentielle.html",
+   "consulte": "2026-12-07",
+   "media": "Clubic, 5 décembre 2026"
+  },
+  "note": "Débat BFMTV du 4 décembre 2026. Son programme sur l'IA exclut la reconnaissance faciale en temps réel dans l'espace public à des fins de surveillance de masse.",
+  "statut": "valide"
+ },
+ {
   "question": "q129",
   "candidat": "attal",
   "score": -1,
@@ -7849,24 +7929,6 @@
  },
  {
   "question": "q129",
-  "candidat": "mikolajczak",
-  "score": -1,
-  "citation": null,
-  "niveau": "silence",
-  "source": {
-   "url": "https://parti-equinoxe.fr/programme-2027/",
-   "consulte": "2026-11-16"
-  },
-  "recherche": {
-   "sujet": "la sortie de l'Union européenne",
-   "fichiers": 2,
-   "caracteres": 129363
-  },
-  "note": "Ne propose pas la sortie de l'Union européenne : aucune mention dans son programme complet. Ce n'est pas une position déclarée.",
-  "statut": "valide"
- },
- {
-  "question": "q129",
   "candidat": "philippe",
   "score": -1,
   "citation": null,
@@ -7933,42 +7995,6 @@
    "sujet": "",
    "fichiers": 3,
    "caracteres": 124452
-  },
-  "note": "Ne propose pas ce changement : aucune mention dans son programme complet. Ce n'est pas une position déclarée.",
-  "statut": "valide"
- },
- {
-  "question": "q05",
-  "candidat": "mikolajczak",
-  "score": -1,
-  "citation": null,
-  "niveau": "silence",
-  "source": {
-   "url": "https://parti-equinoxe.fr/programme-2027/",
-   "consulte": "2026-11-16"
-  },
-  "recherche": {
-   "sujet": "",
-   "fichiers": 2,
-   "caracteres": 129363
-  },
-  "note": "Ne propose pas ce changement : aucune mention dans son programme complet. Ce n'est pas une position déclarée.",
-  "statut": "valide"
- },
- {
-  "question": "q07",
-  "candidat": "mikolajczak",
-  "score": -1,
-  "citation": null,
-  "niveau": "silence",
-  "source": {
-   "url": "https://parti-equinoxe.fr/programme-2027/",
-   "consulte": "2026-11-16"
-  },
-  "recherche": {
-   "sujet": "",
-   "fichiers": 2,
-   "caracteres": 129363
   },
   "note": "Ne propose pas ce changement : aucune mention dans son programme complet. Ce n'est pas une position déclarée.",
   "statut": "valide"
@@ -8082,78 +8108,6 @@
   "statut": "valide"
  },
  {
-  "question": "q11",
-  "candidat": "mikolajczak",
-  "score": -1,
-  "citation": null,
-  "niveau": "silence",
-  "source": {
-   "url": "https://parti-equinoxe.fr/programme-2027/",
-   "consulte": "2026-11-16"
-  },
-  "recherche": {
-   "sujet": "",
-   "fichiers": 2,
-   "caracteres": 129363
-  },
-  "note": "Ne propose pas ce changement : aucune mention dans son programme complet. Ce n'est pas une position déclarée.",
-  "statut": "valide"
- },
- {
-  "question": "q11",
-  "candidat": "retailleau",
-  "score": -1,
-  "citation": null,
-  "niveau": "silence",
-  "source": {
-   "url": "https://republicains.fr/nos-propositions/",
-   "consulte": "2026-11-16"
-  },
-  "recherche": {
-   "sujet": "",
-   "fichiers": 11,
-   "caracteres": 522050
-  },
-  "note": "Ne propose pas ce changement : aucune mention dans son programme complet. Ce n'est pas une position déclarée.",
-  "statut": "valide"
- },
- {
-  "question": "q11",
-  "candidat": "roussel",
-  "score": -1,
-  "citation": null,
-  "niveau": "silence",
-  "source": {
-   "url": "https://assets.nationbuilder.com/pcf/pages/42499/attachments/original/1784128307/document_1095_CommunisteS_40e_Congre%CC%80s.pdf",
-   "consulte": "2026-11-16"
-  },
-  "recherche": {
-   "sujet": "",
-   "fichiers": 1,
-   "caracteres": 243911
-  },
-  "note": "Ne propose pas ce changement : aucune mention dans son programme complet. Ce n'est pas une position déclarée.",
-  "statut": "valide"
- },
- {
-  "question": "q12",
-  "candidat": "mikolajczak",
-  "score": -1,
-  "citation": null,
-  "niveau": "silence",
-  "source": {
-   "url": "https://parti-equinoxe.fr/programme-2027/",
-   "consulte": "2026-11-16"
-  },
-  "recherche": {
-   "sujet": "",
-   "fichiers": 2,
-   "caracteres": 129363
-  },
-  "note": "Ne propose pas ce changement : aucune mention dans son programme complet. Ce n'est pas une position déclarée.",
-  "statut": "valide"
- },
- {
   "question": "q13",
   "candidat": "attal",
   "score": -1,
@@ -8221,24 +8175,6 @@
    "sujet": "",
    "fichiers": 14,
    "caracteres": 239461
-  },
-  "note": "Ne propose pas ce changement : aucune mention dans son programme complet. Ce n'est pas une position déclarée.",
-  "statut": "valide"
- },
- {
-  "question": "q13",
-  "candidat": "mikolajczak",
-  "score": -1,
-  "citation": null,
-  "niveau": "silence",
-  "source": {
-   "url": "https://parti-equinoxe.fr/programme-2027/",
-   "consulte": "2026-11-16"
-  },
-  "recherche": {
-   "sujet": "",
-   "fichiers": 2,
-   "caracteres": 129363
   },
   "note": "Ne propose pas ce changement : aucune mention dans son programme complet. Ce n'est pas une position déclarée.",
   "statut": "valide"
@@ -8329,24 +8265,6 @@
    "sujet": "",
    "fichiers": 3,
    "caracteres": 124452
-  },
-  "note": "Ne propose pas ce changement : aucune mention dans son programme complet. Ce n'est pas une position déclarée.",
-  "statut": "valide"
- },
- {
-  "question": "q14",
-  "candidat": "mikolajczak",
-  "score": -1,
-  "citation": null,
-  "niveau": "silence",
-  "source": {
-   "url": "https://parti-equinoxe.fr/programme-2027/",
-   "consulte": "2026-11-16"
-  },
-  "recherche": {
-   "sujet": "",
-   "fichiers": 2,
-   "caracteres": 129363
   },
   "note": "Ne propose pas ce changement : aucune mention dans son programme complet. Ce n'est pas une position déclarée.",
   "statut": "valide"
@@ -8587,24 +8505,6 @@
  },
  {
   "question": "q19",
-  "candidat": "mikolajczak",
-  "score": -1,
-  "citation": null,
-  "niveau": "silence",
-  "source": {
-   "url": "https://parti-equinoxe.fr/programme-2027/",
-   "consulte": "2026-11-16"
-  },
-  "recherche": {
-   "sujet": "",
-   "fichiers": 2,
-   "caracteres": 129363
-  },
-  "note": "Ne propose pas ce changement : aucune mention dans son programme complet. Ce n'est pas une position déclarée.",
-  "statut": "valide"
- },
- {
-  "question": "q19",
   "candidat": "philippot",
   "score": -1,
   "citation": null,
@@ -8689,24 +8589,6 @@
    "sujet": "",
    "fichiers": 3,
    "caracteres": 124452
-  },
-  "note": "Ne propose pas ce changement : aucune mention dans son programme complet. Ce n'est pas une position déclarée.",
-  "statut": "valide"
- },
- {
-  "question": "q22",
-  "candidat": "mikolajczak",
-  "score": -1,
-  "citation": null,
-  "niveau": "silence",
-  "source": {
-   "url": "https://parti-equinoxe.fr/programme-2027/",
-   "consulte": "2026-11-16"
-  },
-  "recherche": {
-   "sujet": "",
-   "fichiers": 2,
-   "caracteres": 129363
   },
   "note": "Ne propose pas ce changement : aucune mention dans son programme complet. Ce n'est pas une position déclarée.",
   "statut": "valide"
@@ -8895,18 +8777,13 @@
   "question": "q25",
   "candidat": "attal",
   "score": -1,
-  "citation": null,
-  "niveau": "silence",
+  "citation": "Gabriel Attal veut renforcer la coordination au sein de l'espace Schengen, pour qu'aucun État membre ne puisse plus décider seul de régularisations massives.",
+  "niveau": "programme",
   "source": {
-   "url": "https://attalpresident.fr/programme",
-   "consulte": "2026-11-16"
+   "url": "https://attalpresident.fr/programme/mesures/schengen-aucune-regularisation-massive-seul",
+   "consulte": "2026-12-03"
   },
-  "recherche": {
-   "sujet": "",
-   "fichiers": 121,
-   "caracteres": 238138
-  },
-  "note": "Ne propose pas ce changement : aucune mention dans son programme complet. Ce n'est pas une position déclarée.",
+  "note": "Contre les régularisations massives décidées par un seul État ; rien sur les régularisations au cas par cas.",
   "statut": "valide"
  },
  {
@@ -8930,19 +8807,14 @@
  {
   "question": "q27",
   "candidat": "attal",
-  "score": -1,
-  "citation": null,
-  "niveau": "silence",
+  "score": 1,
+  "citation": "Gabriel Attal veut atténuer l'excuse de minorité pour les actes les plus graves et les récidives.",
+  "niveau": "programme",
   "source": {
-   "url": "https://attalpresident.fr/programme",
-   "consulte": "2026-11-16"
+   "url": "https://attalpresident.fr/programme/mesures/excuse-de-minorite-attenuee",
+   "consulte": "2026-12-03"
   },
-  "recherche": {
-   "sujet": "",
-   "fichiers": 121,
-   "caracteres": 238138
-  },
-  "note": "Ne propose pas ce changement : aucune mention dans son programme complet. Ce n'est pas une position déclarée.",
+  "note": "Atténuation de l'excuse de minorité, sans abaissement de l'âge de la majorité pénale.",
   "statut": "valide"
  },
  {
@@ -8995,24 +8867,6 @@
    "sujet": "",
    "fichiers": 33,
    "caracteres": 374196
-  },
-  "note": "Ne propose pas ce changement : aucune mention dans son programme complet. Ce n'est pas une position déclarée.",
-  "statut": "valide"
- },
- {
-  "question": "q27",
-  "candidat": "mikolajczak",
-  "score": -1,
-  "citation": null,
-  "niveau": "silence",
-  "source": {
-   "url": "https://parti-equinoxe.fr/programme-2027/",
-   "consulte": "2026-11-16"
-  },
-  "recherche": {
-   "sujet": "",
-   "fichiers": 2,
-   "caracteres": 129363
   },
   "note": "Ne propose pas ce changement : aucune mention dans son programme complet. Ce n'est pas une position déclarée.",
   "statut": "valide"
@@ -9103,24 +8957,6 @@
    "sujet": "",
    "fichiers": 33,
    "caracteres": 374196
-  },
-  "note": "Ne propose pas ce changement : aucune mention dans son programme complet. Ce n'est pas une position déclarée.",
-  "statut": "valide"
- },
- {
-  "question": "q28",
-  "candidat": "mikolajczak",
-  "score": -1,
-  "citation": null,
-  "niveau": "silence",
-  "source": {
-   "url": "https://parti-equinoxe.fr/programme-2027/",
-   "consulte": "2026-11-16"
-  },
-  "recherche": {
-   "sujet": "",
-   "fichiers": 2,
-   "caracteres": 129363
   },
   "note": "Ne propose pas ce changement : aucune mention dans son programme complet. Ce n'est pas une position déclarée.",
   "statut": "valide"
@@ -9211,24 +9047,6 @@
    "sujet": "",
    "fichiers": 14,
    "caracteres": 239461
-  },
-  "note": "Ne propose pas ce changement : aucune mention dans son programme complet. Ce n'est pas une position déclarée.",
-  "statut": "valide"
- },
- {
-  "question": "q29",
-  "candidat": "mikolajczak",
-  "score": -1,
-  "citation": null,
-  "niveau": "silence",
-  "source": {
-   "url": "https://parti-equinoxe.fr/programme-2027/",
-   "consulte": "2026-11-16"
-  },
-  "recherche": {
-   "sujet": "",
-   "fichiers": 2,
-   "caracteres": 129363
   },
   "note": "Ne propose pas ce changement : aucune mention dans son programme complet. Ce n'est pas une position déclarée.",
   "statut": "valide"
@@ -9451,24 +9269,6 @@
  },
  {
   "question": "q32",
-  "candidat": "mikolajczak",
-  "score": -1,
-  "citation": null,
-  "niveau": "silence",
-  "source": {
-   "url": "https://parti-equinoxe.fr/programme-2027/",
-   "consulte": "2026-11-16"
-  },
-  "recherche": {
-   "sujet": "",
-   "fichiers": 2,
-   "caracteres": 129363
-  },
-  "note": "Ne propose pas ce changement : aucune mention dans son programme complet. Ce n'est pas une position déclarée.",
-  "statut": "valide"
- },
- {
-  "question": "q32",
   "candidat": "philippe",
   "score": -1,
   "citation": null,
@@ -9559,24 +9359,6 @@
  },
  {
   "question": "q33",
-  "candidat": "mikolajczak",
-  "score": -1,
-  "citation": null,
-  "niveau": "silence",
-  "source": {
-   "url": "https://parti-equinoxe.fr/programme-2027/",
-   "consulte": "2026-11-16"
-  },
-  "recherche": {
-   "sujet": "",
-   "fichiers": 2,
-   "caracteres": 129363
-  },
-  "note": "Ne propose pas ce changement : aucune mention dans son programme complet. Ce n'est pas une position déclarée.",
-  "statut": "valide"
- },
- {
-  "question": "q33",
   "candidat": "philippe",
   "score": -1,
   "citation": null,
@@ -9643,24 +9425,6 @@
    "sujet": "",
    "fichiers": 14,
    "caracteres": 239461
-  },
-  "note": "Ne propose pas ce changement : aucune mention dans son programme complet. Ce n'est pas une position déclarée.",
-  "statut": "valide"
- },
- {
-  "question": "q35",
-  "candidat": "mikolajczak",
-  "score": -1,
-  "citation": null,
-  "niveau": "silence",
-  "source": {
-   "url": "https://parti-equinoxe.fr/programme-2027/",
-   "consulte": "2026-11-16"
-  },
-  "recherche": {
-   "sujet": "",
-   "fichiers": 2,
-   "caracteres": 129363
   },
   "note": "Ne propose pas ce changement : aucune mention dans son programme complet. Ce n'est pas une position déclarée.",
   "statut": "valide"
@@ -9740,19 +9504,14 @@
  {
   "question": "q36",
   "candidat": "philippe",
-  "score": -1,
-  "citation": null,
-  "niveau": "silence",
+  "score": 1,
+  "citation": "En cas d’échec, toute nouvelle installation dans les territoires où les médecins sont nombreux sera conditionnée au départ d’un confrère",
+  "niveau": "programme",
   "source": {
-   "url": "https://www.edouardphilippe.fr/programme",
-   "consulte": "2026-11-16"
+   "url": "https://www.edouardphilippe.fr/programme/sante",
+   "consulte": "2026-12-03"
   },
-  "recherche": {
-   "sujet": "",
-   "fichiers": 18,
-   "caracteres": 147763
-  },
-  "note": "Ne propose pas ce changement : aucune mention dans son programme complet. Ce n'est pas une position déclarée.",
+  "note": "Seulement si un an de négociation avec les médecins n'aboutit pas.",
   "statut": "valide"
  },
  {
@@ -9823,24 +9582,6 @@
    "sujet": "",
    "fichiers": 3,
    "caracteres": 124452
-  },
-  "note": "Ne propose pas ce changement : aucune mention dans son programme complet. Ce n'est pas une position déclarée.",
-  "statut": "valide"
- },
- {
-  "question": "q38",
-  "candidat": "mikolajczak",
-  "score": -1,
-  "citation": null,
-  "niveau": "silence",
-  "source": {
-   "url": "https://parti-equinoxe.fr/programme-2027/",
-   "consulte": "2026-11-16"
-  },
-  "recherche": {
-   "sujet": "",
-   "fichiers": 2,
-   "caracteres": 129363
   },
   "note": "Ne propose pas ce changement : aucune mention dans son programme complet. Ce n'est pas une position déclarée.",
   "statut": "valide"
@@ -10027,24 +9768,6 @@
  },
  {
   "question": "q42",
-  "candidat": "mikolajczak",
-  "score": -1,
-  "citation": null,
-  "niveau": "silence",
-  "source": {
-   "url": "https://parti-equinoxe.fr/programme-2027/",
-   "consulte": "2026-11-16"
-  },
-  "recherche": {
-   "sujet": "",
-   "fichiers": 2,
-   "caracteres": 129363
-  },
-  "note": "Ne propose pas ce changement : aucune mention dans son programme complet. Ce n'est pas une position déclarée.",
-  "statut": "valide"
- },
- {
-  "question": "q42",
   "candidat": "philippe",
   "score": -1,
   "citation": null,
@@ -10165,24 +9888,6 @@
    "sujet": "",
    "fichiers": 33,
    "caracteres": 374196
-  },
-  "note": "Ne propose pas ce changement : aucune mention dans son programme complet. Ce n'est pas une position déclarée.",
-  "statut": "valide"
- },
- {
-  "question": "q43",
-  "candidat": "mikolajczak",
-  "score": -1,
-  "citation": null,
-  "niveau": "silence",
-  "source": {
-   "url": "https://parti-equinoxe.fr/programme-2027/",
-   "consulte": "2026-11-16"
-  },
-  "recherche": {
-   "sujet": "",
-   "fichiers": 2,
-   "caracteres": 129363
   },
   "note": "Ne propose pas ce changement : aucune mention dans son programme complet. Ce n'est pas une position déclarée.",
   "statut": "valide"
@@ -10255,24 +9960,6 @@
    "sujet": "",
    "fichiers": 14,
    "caracteres": 239461
-  },
-  "note": "Ne propose pas ce changement : aucune mention dans son programme complet. Ce n'est pas une position déclarée.",
-  "statut": "valide"
- },
- {
-  "question": "q44",
-  "candidat": "mikolajczak",
-  "score": -1,
-  "citation": null,
-  "niveau": "silence",
-  "source": {
-   "url": "https://parti-equinoxe.fr/programme-2027/",
-   "consulte": "2026-11-16"
-  },
-  "recherche": {
-   "sujet": "",
-   "fichiers": 2,
-   "caracteres": 129363
   },
   "note": "Ne propose pas ce changement : aucune mention dans son programme complet. Ce n'est pas une position déclarée.",
   "statut": "valide"
@@ -10477,24 +10164,6 @@
  },
  {
   "question": "q48",
-  "candidat": "mikolajczak",
-  "score": -1,
-  "citation": null,
-  "niveau": "silence",
-  "source": {
-   "url": "https://parti-equinoxe.fr/programme-2027/",
-   "consulte": "2026-11-16"
-  },
-  "recherche": {
-   "sujet": "",
-   "fichiers": 2,
-   "caracteres": 129363
-  },
-  "note": "Ne propose pas ce changement : aucune mention dans son programme complet. Ce n'est pas une position déclarée.",
-  "statut": "valide"
- },
- {
-  "question": "q48",
   "candidat": "philippot",
   "score": -1,
   "citation": null,
@@ -10579,24 +10248,6 @@
    "sujet": "",
    "fichiers": 14,
    "caracteres": 239461
-  },
-  "note": "Ne propose pas ce changement : aucune mention dans son programme complet. Ce n'est pas une position déclarée.",
-  "statut": "valide"
- },
- {
-  "question": "q50",
-  "candidat": "mikolajczak",
-  "score": -1,
-  "citation": null,
-  "niveau": "silence",
-  "source": {
-   "url": "https://parti-equinoxe.fr/programme-2027/",
-   "consulte": "2026-11-16"
-  },
-  "recherche": {
-   "sujet": "",
-   "fichiers": 2,
-   "caracteres": 129363
   },
   "note": "Ne propose pas ce changement : aucune mention dans son programme complet. Ce n'est pas une position déclarée.",
   "statut": "valide"
@@ -10705,24 +10356,6 @@
    "sujet": "",
    "fichiers": 3,
    "caracteres": 124452
-  },
-  "note": "Ne propose pas ce changement : aucune mention dans son programme complet. Ce n'est pas une position déclarée.",
-  "statut": "valide"
- },
- {
-  "question": "q52",
-  "candidat": "mikolajczak",
-  "score": -1,
-  "citation": null,
-  "niveau": "silence",
-  "source": {
-   "url": "https://parti-equinoxe.fr/programme-2027/",
-   "consulte": "2026-11-16"
-  },
-  "recherche": {
-   "sujet": "",
-   "fichiers": 2,
-   "caracteres": 129363
   },
   "note": "Ne propose pas ce changement : aucune mention dans son programme complet. Ce n'est pas une position déclarée.",
   "statut": "valide"
@@ -10957,24 +10590,6 @@
    "sujet": "",
    "fichiers": 2,
    "caracteres": 280867
-  },
-  "note": "Ne propose pas ce changement : aucune mention dans son programme complet. Ce n'est pas une position déclarée.",
-  "statut": "valide"
- },
- {
-  "question": "q58",
-  "candidat": "mikolajczak",
-  "score": -1,
-  "citation": null,
-  "niveau": "silence",
-  "source": {
-   "url": "https://parti-equinoxe.fr/programme-2027/",
-   "consulte": "2026-11-16"
-  },
-  "recherche": {
-   "sujet": "",
-   "fichiers": 2,
-   "caracteres": 129363
   },
   "note": "Ne propose pas ce changement : aucune mention dans son programme complet. Ce n'est pas une position déclarée.",
   "statut": "valide"
@@ -11034,24 +10649,6 @@
   "statut": "valide"
  },
  {
-  "question": "q60",
-  "candidat": "mikolajczak",
-  "score": -1,
-  "citation": null,
-  "niveau": "silence",
-  "source": {
-   "url": "https://parti-equinoxe.fr/programme-2027/",
-   "consulte": "2026-11-16"
-  },
-  "recherche": {
-   "sujet": "",
-   "fichiers": 2,
-   "caracteres": 129363
-  },
-  "note": "Ne propose pas ce changement : aucune mention dans son programme complet. Ce n'est pas une position déclarée.",
-  "statut": "valide"
- },
- {
   "question": "q61",
   "candidat": "glucksmann",
   "score": -1,
@@ -11083,24 +10680,6 @@
    "sujet": "",
    "fichiers": 14,
    "caracteres": 239461
-  },
-  "note": "Ne propose pas ce changement : aucune mention dans son programme complet. Ce n'est pas une position déclarée.",
-  "statut": "valide"
- },
- {
-  "question": "q61",
-  "candidat": "mikolajczak",
-  "score": -1,
-  "citation": null,
-  "niveau": "silence",
-  "source": {
-   "url": "https://parti-equinoxe.fr/programme-2027/",
-   "consulte": "2026-11-16"
-  },
-  "recherche": {
-   "sujet": "",
-   "fichiers": 2,
-   "caracteres": 129363
   },
   "note": "Ne propose pas ce changement : aucune mention dans son programme complet. Ce n'est pas une position déclarée.",
   "statut": "valide"
@@ -11191,24 +10770,6 @@
    "sujet": "",
    "fichiers": 3,
    "caracteres": 124452
-  },
-  "note": "Ne propose pas ce changement : aucune mention dans son programme complet. Ce n'est pas une position déclarée.",
-  "statut": "valide"
- },
- {
-  "question": "q62",
-  "candidat": "mikolajczak",
-  "score": -1,
-  "citation": null,
-  "niveau": "silence",
-  "source": {
-   "url": "https://parti-equinoxe.fr/programme-2027/",
-   "consulte": "2026-11-16"
-  },
-  "recherche": {
-   "sujet": "",
-   "fichiers": 2,
-   "caracteres": 129363
   },
   "note": "Ne propose pas ce changement : aucune mention dans son programme complet. Ce n'est pas une position déclarée.",
   "statut": "valide"
@@ -11323,24 +10884,6 @@
  },
  {
   "question": "q63",
-  "candidat": "mikolajczak",
-  "score": -1,
-  "citation": null,
-  "niveau": "silence",
-  "source": {
-   "url": "https://parti-equinoxe.fr/programme-2027/",
-   "consulte": "2026-11-16"
-  },
-  "recherche": {
-   "sujet": "",
-   "fichiers": 2,
-   "caracteres": 129363
-  },
-  "note": "Ne propose pas ce changement : aucune mention dans son programme complet. Ce n'est pas une position déclarée.",
-  "statut": "valide"
- },
- {
-  "question": "q63",
   "candidat": "philippe",
   "score": -1,
   "citation": null,
@@ -11360,19 +10903,14 @@
  {
   "question": "q65",
   "candidat": "attal",
-  "score": -1,
-  "citation": null,
-  "niveau": "silence",
+  "score": 1,
+  "citation": "Soutenir les petites retenues d'eau agricoles",
+  "niveau": "programme",
   "source": {
    "url": "https://attalpresident.fr/programme",
-   "consulte": "2026-11-16"
+   "consulte": "2026-12-03"
   },
-  "recherche": {
-   "sujet": "",
-   "fichiers": 121,
-   "caracteres": 238138
-  },
-  "note": "Ne propose pas ce changement : aucune mention dans son programme complet. Ce n'est pas une position déclarée.",
+  "note": "Petites retenues d'eau ; rien sur les méga-bassines.",
   "statut": "valide"
  },
  {
@@ -11389,24 +10927,6 @@
    "sujet": "",
    "fichiers": 2,
    "caracteres": 280867
-  },
-  "note": "Ne propose pas ce changement : aucune mention dans son programme complet. Ce n'est pas une position déclarée.",
-  "statut": "valide"
- },
- {
-  "question": "q65",
-  "candidat": "mikolajczak",
-  "score": -1,
-  "citation": null,
-  "niveau": "silence",
-  "source": {
-   "url": "https://parti-equinoxe.fr/programme-2027/",
-   "consulte": "2026-11-16"
-  },
-  "recherche": {
-   "sujet": "",
-   "fichiers": 2,
-   "caracteres": 129363
   },
   "note": "Ne propose pas ce changement : aucune mention dans son programme complet. Ce n'est pas une position déclarée.",
   "statut": "valide"
@@ -11450,19 +10970,14 @@
  {
   "question": "q66",
   "candidat": "attal",
-  "score": -1,
-  "citation": null,
-  "niveau": "silence",
+  "score": -2,
+  "citation": "Avec l'UE, nous avons fait le marché unique. Avec l'euro, la monnaie unique. Ce que je vous propose aujourd'hui, c'est de faire une économie unique",
+  "niveau": "programme",
   "source": {
-   "url": "https://attalpresident.fr/programme",
-   "consulte": "2026-11-16"
+   "url": "https://attalpresident.fr/programme/mesures/etats-unis-d-europe",
+   "consulte": "2026-12-03"
   },
-  "recherche": {
-   "sujet": "",
-   "fichiers": 121,
-   "caracteres": 238138
-  },
-  "note": "Ne propose pas ce changement : aucune mention dans son programme complet. Ce n'est pas une position déclarée.",
+  "note": "Veut approfondir l'intégration économique européenne.",
   "statut": "valide"
  },
  {
@@ -11479,24 +10994,6 @@
    "sujet": "",
    "fichiers": 3,
    "caracteres": 124452
-  },
-  "note": "Ne propose pas ce changement : aucune mention dans son programme complet. Ce n'est pas une position déclarée.",
-  "statut": "valide"
- },
- {
-  "question": "q66",
-  "candidat": "mikolajczak",
-  "score": -1,
-  "citation": null,
-  "niveau": "silence",
-  "source": {
-   "url": "https://parti-equinoxe.fr/programme-2027/",
-   "consulte": "2026-11-16"
-  },
-  "recherche": {
-   "sujet": "",
-   "fichiers": 2,
-   "caracteres": 129363
   },
   "note": "Ne propose pas ce changement : aucune mention dans son programme complet. Ce n'est pas une position déclarée.",
   "statut": "valide"
@@ -11611,24 +11108,6 @@
  },
  {
   "question": "q68",
-  "candidat": "mikolajczak",
-  "score": -1,
-  "citation": null,
-  "niveau": "silence",
-  "source": {
-   "url": "https://parti-equinoxe.fr/programme-2027/",
-   "consulte": "2026-11-16"
-  },
-  "recherche": {
-   "sujet": "",
-   "fichiers": 2,
-   "caracteres": 129363
-  },
-  "note": "Ne propose pas ce changement : aucune mention dans son programme complet. Ce n'est pas une position déclarée.",
-  "statut": "valide"
- },
- {
-  "question": "q68",
   "candidat": "philippe",
   "score": -1,
   "citation": null,
@@ -11863,24 +11342,6 @@
  },
  {
   "question": "q72",
-  "candidat": "mikolajczak",
-  "score": -1,
-  "citation": null,
-  "niveau": "silence",
-  "source": {
-   "url": "https://parti-equinoxe.fr/programme-2027/",
-   "consulte": "2026-11-16"
-  },
-  "recherche": {
-   "sujet": "",
-   "fichiers": 2,
-   "caracteres": 129363
-  },
-  "note": "Ne propose pas ce changement : aucune mention dans son programme complet. Ce n'est pas une position déclarée.",
-  "statut": "valide"
- },
- {
-  "question": "q72",
   "candidat": "retailleau",
   "score": -1,
   "citation": null,
@@ -11947,24 +11408,6 @@
    "sujet": "",
    "fichiers": 14,
    "caracteres": 239461
-  },
-  "note": "Ne propose pas ce changement : aucune mention dans son programme complet. Ce n'est pas une position déclarée.",
-  "statut": "valide"
- },
- {
-  "question": "q73",
-  "candidat": "mikolajczak",
-  "score": -1,
-  "citation": null,
-  "niveau": "silence",
-  "source": {
-   "url": "https://parti-equinoxe.fr/programme-2027/",
-   "consulte": "2026-11-16"
-  },
-  "recherche": {
-   "sujet": "",
-   "fichiers": 2,
-   "caracteres": 129363
   },
   "note": "Ne propose pas ce changement : aucune mention dans son programme complet. Ce n'est pas une position déclarée.",
   "statut": "valide"
@@ -12073,24 +11516,6 @@
    "sujet": "",
    "fichiers": 2,
    "caracteres": 280867
-  },
-  "note": "Ne propose pas ce changement : aucune mention dans son programme complet. Ce n'est pas une position déclarée.",
-  "statut": "valide"
- },
- {
-  "question": "q74",
-  "candidat": "mikolajczak",
-  "score": -1,
-  "citation": null,
-  "niveau": "silence",
-  "source": {
-   "url": "https://parti-equinoxe.fr/programme-2027/",
-   "consulte": "2026-11-16"
-  },
-  "recherche": {
-   "sujet": "",
-   "fichiers": 2,
-   "caracteres": 129363
   },
   "note": "Ne propose pas ce changement : aucune mention dans son programme complet. Ce n'est pas une position déclarée.",
   "statut": "valide"
@@ -12223,24 +11648,6 @@
  },
  {
   "question": "q76",
-  "candidat": "mikolajczak",
-  "score": -1,
-  "citation": null,
-  "niveau": "silence",
-  "source": {
-   "url": "https://parti-equinoxe.fr/programme-2027/",
-   "consulte": "2026-11-16"
-  },
-  "recherche": {
-   "sujet": "",
-   "fichiers": 2,
-   "caracteres": 129363
-  },
-  "note": "Ne propose pas ce changement : aucune mention dans son programme complet. Ce n'est pas une position déclarée.",
-  "statut": "valide"
- },
- {
-  "question": "q76",
   "candidat": "nda",
   "score": -1,
   "citation": null,
@@ -12361,24 +11768,6 @@
    "sujet": "",
    "fichiers": 2,
    "caracteres": 280867
-  },
-  "note": "Ne propose pas ce changement : aucune mention dans son programme complet. Ce n'est pas une position déclarée.",
-  "statut": "valide"
- },
- {
-  "question": "q77",
-  "candidat": "mikolajczak",
-  "score": -1,
-  "citation": null,
-  "niveau": "silence",
-  "source": {
-   "url": "https://parti-equinoxe.fr/programme-2027/",
-   "consulte": "2026-11-16"
-  },
-  "recherche": {
-   "sujet": "",
-   "fichiers": 2,
-   "caracteres": 129363
   },
   "note": "Ne propose pas ce changement : aucune mention dans son programme complet. Ce n'est pas une position déclarée.",
   "statut": "valide"
@@ -12745,24 +12134,6 @@
  },
  {
   "question": "q80",
-  "candidat": "mikolajczak",
-  "score": -1,
-  "citation": null,
-  "niveau": "silence",
-  "source": {
-   "url": "https://parti-equinoxe.fr/programme-2027/",
-   "consulte": "2026-11-16"
-  },
-  "recherche": {
-   "sujet": "",
-   "fichiers": 2,
-   "caracteres": 129363
-  },
-  "note": "Ne propose pas ce changement : aucune mention dans son programme complet. Ce n'est pas une position déclarée.",
-  "statut": "valide"
- },
- {
-  "question": "q80",
   "candidat": "philippe",
   "score": -1,
   "citation": null,
@@ -12836,19 +12207,14 @@
  {
   "question": "q81",
   "candidat": "attal",
-  "score": -1,
-  "citation": null,
-  "niveau": "silence",
+  "score": 1,
+  "citation": "Gabriel Attal veut porter l'effort à 200 milliards d'euros, partagés à égalité entre financement public et privé.",
+  "niveau": "programme",
   "source": {
-   "url": "https://attalpresident.fr/programme",
-   "consulte": "2026-11-16"
+   "url": "https://attalpresident.fr/programme/mesures/plan-france-2040",
+   "consulte": "2026-12-03"
   },
-  "recherche": {
-   "sujet": "",
-   "fichiers": 121,
-   "caracteres": 238138
-  },
-  "note": "Ne propose pas ce changement : aucune mention dans son programme complet. Ce n'est pas une position déclarée.",
+  "note": "Plan France 2040 pour l'intelligence artificielle : investissement public et privé dans un cadre planifié.",
   "statut": "valide"
  },
  {
@@ -12943,24 +12309,6 @@
  },
  {
   "question": "q83",
-  "candidat": "mikolajczak",
-  "score": -1,
-  "citation": null,
-  "niveau": "silence",
-  "source": {
-   "url": "https://parti-equinoxe.fr/programme-2027/",
-   "consulte": "2026-11-16"
-  },
-  "recherche": {
-   "sujet": "",
-   "fichiers": 2,
-   "caracteres": 129363
-  },
-  "note": "Ne propose pas ce changement : aucune mention dans son programme complet. Ce n'est pas une position déclarée.",
-  "statut": "valide"
- },
- {
-  "question": "q83",
   "candidat": "nda",
   "score": -1,
   "citation": null,
@@ -12981,18 +12329,13 @@
   "question": "q83",
   "candidat": "philippe",
   "score": -1,
-  "citation": null,
-  "niveau": "silence",
+  "citation": "Il propose un prélèvement forfaitaire unique sur les revenus de la location longue durée, dans le neuf comme dans l’ancien",
+  "niveau": "programme",
   "source": {
-   "url": "https://www.edouardphilippe.fr/programme",
-   "consulte": "2026-11-16"
+   "url": "https://www.edouardphilippe.fr/programme/logement",
+   "consulte": "2026-12-03"
   },
-  "recherche": {
-   "sujet": "",
-   "fichiers": 18,
-   "caracteres": 147763
-  },
-  "note": "Ne propose pas ce changement : aucune mention dans son programme complet. Ce n'est pas une position déclarée.",
+  "note": "Étend le prélèvement forfaitaire aux loyers, ce qui suppose de le maintenir sur les revenus du capital.",
   "statut": "valide"
  },
  {
@@ -13045,24 +12388,6 @@
    "sujet": "",
    "fichiers": 3,
    "caracteres": 124452
-  },
-  "note": "Ne propose pas ce changement : aucune mention dans son programme complet. Ce n'est pas une position déclarée.",
-  "statut": "valide"
- },
- {
-  "question": "q84",
-  "candidat": "mikolajczak",
-  "score": -1,
-  "citation": null,
-  "niveau": "silence",
-  "source": {
-   "url": "https://parti-equinoxe.fr/programme-2027/",
-   "consulte": "2026-11-16"
-  },
-  "recherche": {
-   "sujet": "",
-   "fichiers": 2,
-   "caracteres": 129363
   },
   "note": "Ne propose pas ce changement : aucune mention dans son programme complet. Ce n'est pas une position déclarée.",
   "statut": "valide"
@@ -13159,38 +12484,15 @@
  },
  {
   "question": "q85",
-  "candidat": "mikolajczak",
-  "score": -1,
-  "citation": null,
-  "niveau": "silence",
-  "source": {
-   "url": "https://parti-equinoxe.fr/programme-2027/",
-   "consulte": "2026-11-16"
-  },
-  "recherche": {
-   "sujet": "",
-   "fichiers": 2,
-   "caracteres": 129363
-  },
-  "note": "Ne propose pas ce changement : aucune mention dans son programme complet. Ce n'est pas une position déclarée.",
-  "statut": "valide"
- },
- {
-  "question": "q85",
   "candidat": "philippe",
   "score": -1,
-  "citation": null,
-  "niveau": "silence",
+  "citation": "Édouard Philippe ne propose ni déremboursement général, ni hausse du reste à charge.",
+  "niveau": "programme",
   "source": {
-   "url": "https://www.edouardphilippe.fr/programme",
-   "consulte": "2026-11-16"
+   "url": "https://www.edouardphilippe.fr/programme/sante",
+   "consulte": "2026-12-03"
   },
-  "recherche": {
-   "sujet": "",
-   "fichiers": 18,
-   "caracteres": 147763
-  },
-  "note": "Ne propose pas ce changement : aucune mention dans son programme complet. Ce n'est pas une position déclarée.",
+  "note": "Ni remboursement intégral, ni déremboursement.",
   "statut": "valide"
  },
  {
@@ -13243,24 +12545,6 @@
    "sujet": "",
    "fichiers": 33,
    "caracteres": 374196
-  },
-  "note": "Ne propose pas ce changement : aucune mention dans son programme complet. Ce n'est pas une position déclarée.",
-  "statut": "valide"
- },
- {
-  "question": "q86",
-  "candidat": "mikolajczak",
-  "score": -1,
-  "citation": null,
-  "niveau": "silence",
-  "source": {
-   "url": "https://parti-equinoxe.fr/programme-2027/",
-   "consulte": "2026-11-16"
-  },
-  "recherche": {
-   "sujet": "",
-   "fichiers": 2,
-   "caracteres": 129363
   },
   "note": "Ne propose pas ce changement : aucune mention dans son programme complet. Ce n'est pas une position déclarée.",
   "statut": "valide"
@@ -13519,24 +12803,6 @@
  },
  {
   "question": "q90",
-  "candidat": "mikolajczak",
-  "score": -1,
-  "citation": null,
-  "niveau": "silence",
-  "source": {
-   "url": "https://parti-equinoxe.fr/programme-2027/",
-   "consulte": "2026-11-16"
-  },
-  "recherche": {
-   "sujet": "",
-   "fichiers": 2,
-   "caracteres": 129363
-  },
-  "note": "Ne propose pas ce changement : aucune mention dans son programme complet. Ce n'est pas une position déclarée.",
-  "statut": "valide"
- },
- {
-  "question": "q90",
   "candidat": "philippe",
   "score": -1,
   "citation": null,
@@ -13916,19 +13182,14 @@
  {
   "question": "q94",
   "candidat": "philippe",
-  "score": -1,
-  "citation": null,
-  "niveau": "silence",
+  "score": 1,
+  "citation": "Sans revenir sur le droit du sol, Édouard Philippe veut que l’acquisition de la nationalité française ne soit plus jamais automatique.",
+  "niveau": "programme",
   "source": {
-   "url": "https://www.edouardphilippe.fr/programme",
-   "consulte": "2026-11-16"
+   "url": "https://www.edouardphilippe.fr/programme/immigration",
+   "consulte": "2026-12-03"
   },
-  "recherche": {
-   "sujet": "",
-   "fichiers": 18,
-   "caracteres": 147763
-  },
-  "note": "Ne propose pas ce changement : aucune mention dans son programme complet. Ce n'est pas une position déclarée.",
+  "note": "Fin de l'acquisition automatique, droit du sol maintenu.",
   "statut": "valide"
  },
  {
@@ -14059,24 +13320,6 @@
  },
  {
   "question": "q95",
-  "candidat": "mikolajczak",
-  "score": -1,
-  "citation": null,
-  "niveau": "silence",
-  "source": {
-   "url": "https://parti-equinoxe.fr/programme-2027/",
-   "consulte": "2026-11-16"
-  },
-  "recherche": {
-   "sujet": "",
-   "fichiers": 2,
-   "caracteres": 129363
-  },
-  "note": "Ne propose pas ce changement : aucune mention dans son programme complet. Ce n'est pas une position déclarée.",
-  "statut": "valide"
- },
- {
-  "question": "q95",
   "candidat": "philippe",
   "score": -1,
   "citation": null,
@@ -14185,24 +13428,6 @@
  },
  {
   "question": "q96",
-  "candidat": "mikolajczak",
-  "score": -1,
-  "citation": null,
-  "niveau": "silence",
-  "source": {
-   "url": "https://parti-equinoxe.fr/programme-2027/",
-   "consulte": "2026-11-16"
-  },
-  "recherche": {
-   "sujet": "",
-   "fichiers": 2,
-   "caracteres": 129363
-  },
-  "note": "Ne propose pas ce changement : aucune mention dans son programme complet. Ce n'est pas une position déclarée.",
-  "statut": "valide"
- },
- {
-  "question": "q96",
   "candidat": "nda",
   "score": -1,
   "citation": null,
@@ -14293,24 +13518,6 @@
  },
  {
   "question": "q97",
-  "candidat": "mikolajczak",
-  "score": -1,
-  "citation": null,
-  "niveau": "silence",
-  "source": {
-   "url": "https://parti-equinoxe.fr/programme-2027/",
-   "consulte": "2026-11-16"
-  },
-  "recherche": {
-   "sujet": "",
-   "fichiers": 2,
-   "caracteres": 129363
-  },
-  "note": "Ne propose pas ce changement : aucune mention dans son programme complet. Ce n'est pas une position déclarée.",
-  "statut": "valide"
- },
- {
-  "question": "q97",
   "candidat": "philippot",
   "score": -1,
   "citation": null,
@@ -14377,24 +13584,6 @@
    "sujet": "",
    "fichiers": 2,
    "caracteres": 280867
-  },
-  "note": "Ne propose pas ce changement : aucune mention dans son programme complet. Ce n'est pas une position déclarée.",
-  "statut": "valide"
- },
- {
-  "question": "q98",
-  "candidat": "mikolajczak",
-  "score": -1,
-  "citation": null,
-  "niveau": "silence",
-  "source": {
-   "url": "https://parti-equinoxe.fr/programme-2027/",
-   "consulte": "2026-11-16"
-  },
-  "recherche": {
-   "sujet": "",
-   "fichiers": 2,
-   "caracteres": 129363
   },
   "note": "Ne propose pas ce changement : aucune mention dans son programme complet. Ce n'est pas une position déclarée.",
   "statut": "valide"
@@ -14539,24 +13728,6 @@
    "sujet": "",
    "fichiers": 33,
    "caracteres": 374196
-  },
-  "note": "Ne propose pas ce changement : aucune mention dans son programme complet. Ce n'est pas une position déclarée.",
-  "statut": "valide"
- },
- {
-  "question": "q99",
-  "candidat": "mikolajczak",
-  "score": -1,
-  "citation": null,
-  "niveau": "silence",
-  "source": {
-   "url": "https://parti-equinoxe.fr/programme-2027/",
-   "consulte": "2026-11-16"
-  },
-  "recherche": {
-   "sujet": "",
-   "fichiers": 2,
-   "caracteres": 129363
   },
   "note": "Ne propose pas ce changement : aucune mention dans son programme complet. Ce n'est pas une position déclarée.",
   "statut": "valide"
@@ -14665,24 +13836,6 @@
    "sujet": "",
    "fichiers": 121,
    "caracteres": 238138
-  },
-  "note": "Ne propose pas ce changement : aucune mention dans son programme complet. Ce n'est pas une position déclarée.",
-  "statut": "valide"
- },
- {
-  "question": "q100",
-  "candidat": "mikolajczak",
-  "score": -1,
-  "citation": null,
-  "niveau": "silence",
-  "source": {
-   "url": "https://parti-equinoxe.fr/programme-2027/",
-   "consulte": "2026-11-16"
-  },
-  "recherche": {
-   "sujet": "",
-   "fichiers": 2,
-   "caracteres": 129363
   },
   "note": "Ne propose pas ce changement : aucune mention dans son programme complet. Ce n'est pas une position déclarée.",
   "statut": "valide"
@@ -15373,24 +14526,6 @@
  },
  {
   "question": "q110",
-  "candidat": "mikolajczak",
-  "score": -1,
-  "citation": null,
-  "niveau": "silence",
-  "source": {
-   "url": "https://parti-equinoxe.fr/programme-2027/",
-   "consulte": "2026-11-16"
-  },
-  "recherche": {
-   "sujet": "",
-   "fichiers": 2,
-   "caracteres": 129363
-  },
-  "note": "Ne propose pas ce changement : aucune mention dans son programme complet. Ce n'est pas une position déclarée.",
-  "statut": "valide"
- },
- {
-  "question": "q110",
   "candidat": "philippe",
   "score": -1,
   "citation": null,
@@ -15445,24 +14580,6 @@
  },
  {
   "question": "q111",
-  "candidat": "mikolajczak",
-  "score": -1,
-  "citation": null,
-  "niveau": "silence",
-  "source": {
-   "url": "https://parti-equinoxe.fr/programme-2027/",
-   "consulte": "2026-11-16"
-  },
-  "recherche": {
-   "sujet": "",
-   "fichiers": 2,
-   "caracteres": 129363
-  },
-  "note": "Ne propose pas ce changement : aucune mention dans son programme complet. Ce n'est pas une position déclarée.",
-  "statut": "valide"
- },
- {
-  "question": "q111",
   "candidat": "philippe",
   "score": -1,
   "citation": null,
@@ -15661,24 +14778,6 @@
  },
  {
   "question": "q115",
-  "candidat": "mikolajczak",
-  "score": -1,
-  "citation": null,
-  "niveau": "silence",
-  "source": {
-   "url": "https://parti-equinoxe.fr/programme-2027/",
-   "consulte": "2026-11-16"
-  },
-  "recherche": {
-   "sujet": "",
-   "fichiers": 2,
-   "caracteres": 129363
-  },
-  "note": "Ne propose pas ce changement : aucune mention dans son programme complet. Ce n'est pas une position déclarée.",
-  "statut": "valide"
- },
- {
-  "question": "q115",
   "candidat": "nda",
   "score": -1,
   "citation": null,
@@ -15823,24 +14922,6 @@
  },
  {
   "question": "q116",
-  "candidat": "mikolajczak",
-  "score": -1,
-  "citation": null,
-  "niveau": "silence",
-  "source": {
-   "url": "https://parti-equinoxe.fr/programme-2027/",
-   "consulte": "2026-11-16"
-  },
-  "recherche": {
-   "sujet": "",
-   "fichiers": 2,
-   "caracteres": 129363
-  },
-  "note": "Ne propose pas ce changement : aucune mention dans son programme complet. Ce n'est pas une position déclarée.",
-  "statut": "valide"
- },
- {
-  "question": "q116",
   "candidat": "philippe",
   "score": -1,
   "citation": null,
@@ -15979,24 +15060,6 @@
    "sujet": "",
    "fichiers": 14,
    "caracteres": 239461
-  },
-  "note": "Ne propose pas ce changement : aucune mention dans son programme complet. Ce n'est pas une position déclarée.",
-  "statut": "valide"
- },
- {
-  "question": "q118",
-  "candidat": "mikolajczak",
-  "score": -1,
-  "citation": null,
-  "niveau": "silence",
-  "source": {
-   "url": "https://parti-equinoxe.fr/programme-2027/",
-   "consulte": "2026-11-16"
-  },
-  "recherche": {
-   "sujet": "",
-   "fichiers": 2,
-   "caracteres": 129363
   },
   "note": "Ne propose pas ce changement : aucune mention dans son programme complet. Ce n'est pas une position déclarée.",
   "statut": "valide"
@@ -16183,24 +15246,6 @@
  },
  {
   "question": "q119",
-  "candidat": "mikolajczak",
-  "score": -1,
-  "citation": null,
-  "niveau": "silence",
-  "source": {
-   "url": "https://parti-equinoxe.fr/programme-2027/",
-   "consulte": "2026-11-16"
-  },
-  "recherche": {
-   "sujet": "",
-   "fichiers": 2,
-   "caracteres": 129363
-  },
-  "note": "Ne propose pas ce changement : aucune mention dans son programme complet. Ce n'est pas une position déclarée.",
-  "statut": "valide"
- },
- {
-  "question": "q119",
   "candidat": "philippe",
   "score": -1,
   "citation": null,
@@ -16303,24 +15348,6 @@
    "sujet": "",
    "fichiers": 33,
    "caracteres": 374196
-  },
-  "note": "Ne propose pas ce changement : aucune mention dans son programme complet. Ce n'est pas une position déclarée.",
-  "statut": "valide"
- },
- {
-  "question": "q120",
-  "candidat": "mikolajczak",
-  "score": -1,
-  "citation": null,
-  "niveau": "silence",
-  "source": {
-   "url": "https://parti-equinoxe.fr/programme-2027/",
-   "consulte": "2026-11-16"
-  },
-  "recherche": {
-   "sujet": "",
-   "fichiers": 2,
-   "caracteres": 129363
   },
   "note": "Ne propose pas ce changement : aucune mention dans son programme complet. Ce n'est pas une position déclarée.",
   "statut": "valide"
@@ -16453,24 +15480,6 @@
  },
  {
   "question": "q121",
-  "candidat": "mikolajczak",
-  "score": -1,
-  "citation": null,
-  "niveau": "silence",
-  "source": {
-   "url": "https://parti-equinoxe.fr/programme-2027/",
-   "consulte": "2026-11-16"
-  },
-  "recherche": {
-   "sujet": "",
-   "fichiers": 2,
-   "caracteres": 129363
-  },
-  "note": "Ne propose pas ce changement : aucune mention dans son programme complet. Ce n'est pas une position déclarée.",
-  "statut": "valide"
- },
- {
-  "question": "q121",
   "candidat": "philippot",
   "score": -1,
   "citation": null,
@@ -16555,24 +15564,6 @@
    "sujet": "",
    "fichiers": 14,
    "caracteres": 239461
-  },
-  "note": "Ne propose pas ce changement : aucune mention dans son programme complet. Ce n'est pas une position déclarée.",
-  "statut": "valide"
- },
- {
-  "question": "q122",
-  "candidat": "mikolajczak",
-  "score": -1,
-  "citation": null,
-  "niveau": "silence",
-  "source": {
-   "url": "https://parti-equinoxe.fr/programme-2027/",
-   "consulte": "2026-11-16"
-  },
-  "recherche": {
-   "sujet": "",
-   "fichiers": 2,
-   "caracteres": 129363
   },
   "note": "Ne propose pas ce changement : aucune mention dans son programme complet. Ce n'est pas une position déclarée.",
   "statut": "valide"
@@ -16741,24 +15732,6 @@
  },
  {
   "question": "q123",
-  "candidat": "mikolajczak",
-  "score": -1,
-  "citation": null,
-  "niveau": "silence",
-  "source": {
-   "url": "https://parti-equinoxe.fr/programme-2027/",
-   "consulte": "2026-11-16"
-  },
-  "recherche": {
-   "sujet": "",
-   "fichiers": 2,
-   "caracteres": 129363
-  },
-  "note": "Ne propose pas ce changement : aucune mention dans son programme complet. Ce n'est pas une position déclarée.",
-  "statut": "valide"
- },
- {
-  "question": "q123",
   "candidat": "nda",
   "score": -1,
   "citation": null,
@@ -16903,24 +15876,6 @@
  },
  {
   "question": "q124",
-  "candidat": "mikolajczak",
-  "score": -1,
-  "citation": null,
-  "niveau": "silence",
-  "source": {
-   "url": "https://parti-equinoxe.fr/programme-2027/",
-   "consulte": "2026-11-16"
-  },
-  "recherche": {
-   "sujet": "",
-   "fichiers": 2,
-   "caracteres": 129363
-  },
-  "note": "Ne propose pas ce changement : aucune mention dans son programme complet. Ce n'est pas une position déclarée.",
-  "statut": "valide"
- },
- {
-  "question": "q124",
   "candidat": "philippe",
   "score": -1,
   "citation": null,
@@ -17083,24 +16038,6 @@
  },
  {
   "question": "q130",
-  "candidat": "mikolajczak",
-  "score": -1,
-  "citation": null,
-  "niveau": "silence",
-  "source": {
-   "url": "https://parti-equinoxe.fr/programme-2027/",
-   "consulte": "2026-11-16"
-  },
-  "recherche": {
-   "sujet": "",
-   "fichiers": 2,
-   "caracteres": 129363
-  },
-  "note": "Ne propose pas ce changement : aucune mention dans son programme complet. Ce n'est pas une position déclarée.",
-  "statut": "valide"
- },
- {
-  "question": "q130",
   "candidat": "philippe",
   "score": -1,
   "citation": null,
@@ -17245,24 +16182,6 @@
  },
  {
   "question": "q131",
-  "candidat": "mikolajczak",
-  "score": -1,
-  "citation": null,
-  "niveau": "silence",
-  "source": {
-   "url": "https://parti-equinoxe.fr/programme-2027/",
-   "consulte": "2026-11-16"
-  },
-  "recherche": {
-   "sujet": "",
-   "fichiers": 2,
-   "caracteres": 129363
-  },
-  "note": "Ne propose pas ce changement : aucune mention dans son programme complet. Ce n'est pas une position déclarée.",
-  "statut": "valide"
- },
- {
-  "question": "q131",
   "candidat": "philippot",
   "score": -1,
   "citation": null,
@@ -17389,24 +16308,6 @@
  },
  {
   "question": "q134",
-  "candidat": "mikolajczak",
-  "score": -1,
-  "citation": null,
-  "niveau": "silence",
-  "source": {
-   "url": "https://parti-equinoxe.fr/programme-2027/",
-   "consulte": "2026-11-16"
-  },
-  "recherche": {
-   "sujet": "",
-   "fichiers": 2,
-   "caracteres": 129363
-  },
-  "note": "Ne propose pas ce changement : aucune mention dans son programme complet. Ce n'est pas une position déclarée.",
-  "statut": "valide"
- },
- {
-  "question": "q134",
   "candidat": "philippe",
   "score": -1,
   "citation": null,
@@ -17491,24 +16392,6 @@
    "sujet": "",
    "fichiers": 121,
    "caracteres": 238138
-  },
-  "note": "Ne propose pas ce changement : aucune mention dans son programme complet. Ce n'est pas une position déclarée.",
-  "statut": "valide"
- },
- {
-  "question": "q135",
-  "candidat": "mikolajczak",
-  "score": -1,
-  "citation": null,
-  "niveau": "silence",
-  "source": {
-   "url": "https://parti-equinoxe.fr/programme-2027/",
-   "consulte": "2026-11-16"
-  },
-  "recherche": {
-   "sujet": "",
-   "fichiers": 2,
-   "caracteres": 129363
   },
   "note": "Ne propose pas ce changement : aucune mention dans son programme complet. Ce n'est pas une position déclarée.",
   "statut": "valide"
@@ -17635,24 +16518,6 @@
    "sujet": "",
    "fichiers": 33,
    "caracteres": 374196
-  },
-  "note": "Ne propose pas ce changement : aucune mention dans son programme complet. Ce n'est pas une position déclarée.",
-  "statut": "valide"
- },
- {
-  "question": "q137",
-  "candidat": "mikolajczak",
-  "score": -1,
-  "citation": null,
-  "niveau": "silence",
-  "source": {
-   "url": "https://parti-equinoxe.fr/programme-2027/",
-   "consulte": "2026-11-16"
-  },
-  "recherche": {
-   "sujet": "",
-   "fichiers": 2,
-   "caracteres": 129363
   },
   "note": "Ne propose pas ce changement : aucune mention dans son programme complet. Ce n'est pas une position déclarée.",
   "statut": "valide"
@@ -17767,830 +16632,939 @@
  },
  {
   "question": "q01",
-  "candidat": "mikolajczak",
+  "candidat": "philippot",
   "score": -1,
   "citation": null,
   "niveau": "silence",
   "source": {
-   "url": "https://parti-equinoxe.fr/programme-2027/",
+   "url": "https://les-patriotes.fr/wp-content/uploads/2026/09/Projet-pour-la-France-2026-v2.pdf",
    "consulte": "2026-11-16"
   },
   "recherche": {
    "sujet": "l'impôt sur la fortune ou un impôt plancher sur les très hauts patrimoines",
    "fichiers": 2,
-   "caracteres": 129363
+   "caracteres": 82460
   },
   "note": "Ne propose pas l'impôt sur la fortune ou un impôt plancher sur les très hauts patrimoines : aucune mention dans son programme complet. Ce n'est pas une position déclarée.",
+  "statut": "valide"
+ },
+ {
+  "question": "q20",
+  "candidat": "lisnard",
+  "score": -1,
+  "citation": null,
+  "niveau": "silence",
+  "source": {
+   "url": "https://www.unenouvelleenergie.fr/notre-programme/",
+   "consulte": "2026-11-16"
+  },
+  "recherche": {
+   "sujet": "le durcissement de l'indemnisation du chômage",
+   "fichiers": 14,
+   "caracteres": 239461
+  },
+  "note": "Ne propose pas le durcissement de l'indemnisation du chômage : aucune mention dans son programme complet. Ce n'est pas une position déclarée.",
+  "statut": "valide"
+ },
+ {
+  "question": "q20",
+  "candidat": "philippot",
+  "score": -1,
+  "citation": null,
+  "niveau": "silence",
+  "source": {
+   "url": "https://les-patriotes.fr/wp-content/uploads/2026/09/Projet-pour-la-France-2026-v2.pdf",
+   "consulte": "2026-11-16"
+  },
+  "recherche": {
+   "sujet": "le durcissement de l'indemnisation du chômage",
+   "fichiers": 2,
+   "caracteres": 82460
+  },
+  "note": "Ne propose pas le durcissement de l'indemnisation du chômage : aucune mention dans son programme complet. Ce n'est pas une position déclarée.",
+  "statut": "valide"
+ },
+ {
+  "question": "q20",
+  "candidat": "roussel",
+  "score": -1,
+  "citation": null,
+  "niveau": "silence",
+  "source": {
+   "url": "https://assets.nationbuilder.com/pcf/pages/42499/attachments/original/1784128307/document_1095_CommunisteS_40e_Congre%CC%80s.pdf",
+   "consulte": "2026-11-16"
+  },
+  "recherche": {
+   "sujet": "le durcissement de l'indemnisation du chômage",
+   "fichiers": 1,
+   "caracteres": 243911
+  },
+  "note": "Ne propose pas le durcissement de l'indemnisation du chômage : aucune mention dans son programme complet. Ce n'est pas une position déclarée.",
+  "statut": "valide"
+ },
+ {
+  "question": "q26",
+  "candidat": "attal",
+  "score": -1,
+  "citation": null,
+  "niveau": "silence",
+  "source": {
+   "url": "https://attalpresident.fr/programme",
+   "consulte": "2026-11-16"
+  },
+  "recherche": {
+   "sujet": "la suppression ou la restriction du droit du sol",
+   "fichiers": 121,
+   "caracteres": 238138
+  },
+  "note": "Ne propose pas la suppression ou la restriction du droit du sol : aucune mention dans son programme complet. Ce n'est pas une position déclarée.",
+  "statut": "valide"
+ },
+ {
+  "question": "q26",
+  "candidat": "branco",
+  "score": -1,
+  "citation": null,
+  "niveau": "silence",
+  "source": {
+   "url": "https://ruches.org/le-projet",
+   "consulte": "2026-11-16"
+  },
+  "recherche": {
+   "sujet": "la suppression ou la restriction du droit du sol",
+   "fichiers": 2,
+   "caracteres": 280867
+  },
+  "note": "Ne propose pas la suppression ou la restriction du droit du sol : aucune mention dans son programme complet. Ce n'est pas une position déclarée.",
+  "statut": "valide"
+ },
+ {
+  "question": "q26",
+  "candidat": "glucksmann",
+  "score": -1,
+  "citation": null,
+  "niveau": "silence",
+  "source": {
+   "url": "https://place-publique.eu/document/6J8wjk3EW8dBCLwKxa7J96/projet-placepublique-acte1.pdf",
+   "consulte": "2026-11-16"
+  },
+  "recherche": {
+   "sujet": "la suppression ou la restriction du droit du sol",
+   "fichiers": 3,
+   "caracteres": 124452
+  },
+  "note": "Ne propose pas la suppression ou la restriction du droit du sol : aucune mention dans son programme complet. Ce n'est pas une position déclarée.",
+  "statut": "valide"
+ },
+ {
+  "question": "q26",
+  "candidat": "retailleau",
+  "score": -1,
+  "citation": null,
+  "niveau": "silence",
+  "source": {
+   "url": "https://republicains.fr/nos-propositions/",
+   "consulte": "2026-11-16"
+  },
+  "recherche": {
+   "sujet": "la suppression ou la restriction du droit du sol",
+   "fichiers": 11,
+   "caracteres": 522050
+  },
+  "note": "Ne propose pas la suppression ou la restriction du droit du sol : aucune mention dans son programme complet. Ce n'est pas une position déclarée.",
+  "statut": "valide"
+ },
+ {
+  "question": "q64",
+  "candidat": "attal",
+  "score": -1,
+  "citation": null,
+  "niveau": "silence",
+  "source": {
+   "url": "https://attalpresident.fr/programme",
+   "consulte": "2026-11-16"
+  },
+  "recherche": {
+   "sujet": "l'assouplissement ou la suppression du ZAN",
+   "fichiers": 121,
+   "caracteres": 238138
+  },
+  "note": "Ne propose pas l'assouplissement ou la suppression du ZAN : aucune mention dans son programme complet. Ce n'est pas une position déclarée.",
+  "statut": "valide"
+ },
+ {
+  "question": "q64",
+  "candidat": "philippe",
+  "score": -1,
+  "citation": null,
+  "niveau": "silence",
+  "source": {
+   "url": "https://www.edouardphilippe.fr/programme",
+   "consulte": "2026-11-16"
+  },
+  "recherche": {
+   "sujet": "l'assouplissement ou la suppression du ZAN",
+   "fichiers": 18,
+   "caracteres": 147763
+  },
+  "note": "Ne propose pas l'assouplissement ou la suppression du ZAN : aucune mention dans son programme complet. Ce n'est pas une position déclarée.",
+  "statut": "valide"
+ },
+ {
+  "question": "q117",
+  "candidat": "branco",
+  "score": -1,
+  "citation": null,
+  "niveau": "silence",
+  "source": {
+   "url": "https://ruches.org/le-projet",
+   "consulte": "2026-11-16"
+  },
+  "recherche": {
+   "sujet": "l'interdiction d'organisations islamistes et la fermeture de lieux de culte",
+   "fichiers": 2,
+   "caracteres": 280867
+  },
+  "note": "Ne propose pas l'interdiction d'organisations islamistes et la fermeture de lieux de culte : aucune mention dans son programme complet. Ce n'est pas une position déclarée.",
+  "statut": "valide"
+ },
+ {
+  "question": "q117",
+  "candidat": "glucksmann",
+  "score": -1,
+  "citation": null,
+  "niveau": "silence",
+  "source": {
+   "url": "https://place-publique.eu/document/6J8wjk3EW8dBCLwKxa7J96/projet-placepublique-acte1.pdf",
+   "consulte": "2026-11-16"
+  },
+  "recherche": {
+   "sujet": "l'interdiction d'organisations islamistes et la fermeture de lieux de culte",
+   "fichiers": 3,
+   "caracteres": 124452
+  },
+  "note": "Ne propose pas l'interdiction d'organisations islamistes et la fermeture de lieux de culte : aucune mention dans son programme complet. Ce n'est pas une position déclarée.",
+  "statut": "valide"
+ },
+ {
+  "question": "q17",
+  "candidat": "glucksmann",
+  "score": 1,
+  "citation": null,
+  "niveau": "silence",
+  "source": {
+   "url": "https://place-publique.eu/document/6J8wjk3EW8dBCLwKxa7J96/projet-placepublique-acte1.pdf",
+   "consulte": "2026-11-16"
+  },
+  "recherche": {
+   "sujet": "",
+   "fichiers": 3,
+   "caracteres": 124452
+  },
+  "note": "Ne remet pas en cause le statu quo : aucune mention dans son programme complet. Ce n'est pas une position déclarée.",
+  "statut": "valide"
+ },
+ {
+  "question": "q17",
+  "candidat": "philippot",
+  "score": 1,
+  "citation": null,
+  "niveau": "silence",
+  "source": {
+   "url": "https://les-patriotes.fr/wp-content/uploads/2026/09/Projet-pour-la-France-2026-v2.pdf",
+   "consulte": "2026-11-16"
+  },
+  "recherche": {
+   "sujet": "",
+   "fichiers": 2,
+   "caracteres": 82460
+  },
+  "note": "Ne remet pas en cause le statu quo : aucune mention dans son programme complet. Ce n'est pas une position déclarée.",
+  "statut": "valide"
+ },
+ {
+  "question": "q17",
+  "candidat": "roussel",
+  "score": 1,
+  "citation": null,
+  "niveau": "silence",
+  "source": {
+   "url": "https://assets.nationbuilder.com/pcf/pages/42499/attachments/original/1784128307/document_1095_CommunisteS_40e_Congre%CC%80s.pdf",
+   "consulte": "2026-11-16"
+  },
+  "recherche": {
+   "sujet": "",
+   "fichiers": 1,
+   "caracteres": 243911
+  },
+  "note": "Ne remet pas en cause le statu quo : aucune mention dans son programme complet. Ce n'est pas une position déclarée.",
+  "statut": "valide"
+ },
+ {
+  "question": "q30",
+  "candidat": "attal",
+  "score": 1,
+  "citation": null,
+  "niveau": "silence",
+  "source": {
+   "url": "https://attalpresident.fr/programme",
+   "consulte": "2026-11-16"
+  },
+  "recherche": {
+   "sujet": "",
+   "fichiers": 121,
+   "caracteres": 238138
+  },
+  "note": "Ne remet pas en cause le statu quo : aucune mention dans son programme complet. Ce n'est pas une position déclarée.",
+  "statut": "valide"
+ },
+ {
+  "question": "q30",
+  "candidat": "branco",
+  "score": 1,
+  "citation": null,
+  "niveau": "silence",
+  "source": {
+   "url": "https://ruches.org/le-projet",
+   "consulte": "2026-11-16"
+  },
+  "recherche": {
+   "sujet": "",
+   "fichiers": 2,
+   "caracteres": 280867
+  },
+  "note": "Ne remet pas en cause le statu quo : aucune mention dans son programme complet. Ce n'est pas une position déclarée.",
+  "statut": "valide"
+ },
+ {
+  "question": "q30",
+  "candidat": "glucksmann",
+  "score": 1,
+  "citation": null,
+  "niveau": "silence",
+  "source": {
+   "url": "https://place-publique.eu/document/6J8wjk3EW8dBCLwKxa7J96/projet-placepublique-acte1.pdf",
+   "consulte": "2026-11-16"
+  },
+  "recherche": {
+   "sujet": "",
+   "fichiers": 3,
+   "caracteres": 124452
+  },
+  "note": "Ne remet pas en cause le statu quo : aucune mention dans son programme complet. Ce n'est pas une position déclarée.",
+  "statut": "valide"
+ },
+ {
+  "question": "q30",
+  "candidat": "lisnard",
+  "score": 1,
+  "citation": null,
+  "niveau": "silence",
+  "source": {
+   "url": "https://www.unenouvelleenergie.fr/notre-programme/",
+   "consulte": "2026-11-16"
+  },
+  "recherche": {
+   "sujet": "",
+   "fichiers": 14,
+   "caracteres": 239461
+  },
+  "note": "Ne remet pas en cause le statu quo : aucune mention dans son programme complet. Ce n'est pas une position déclarée.",
+  "statut": "valide"
+ },
+ {
+  "question": "q30",
+  "candidat": "philippe",
+  "score": 1,
+  "citation": null,
+  "niveau": "silence",
+  "source": {
+   "url": "https://www.edouardphilippe.fr/programme",
+   "consulte": "2026-11-16"
+  },
+  "recherche": {
+   "sujet": "",
+   "fichiers": 18,
+   "caracteres": 147763
+  },
+  "note": "Ne remet pas en cause le statu quo : aucune mention dans son programme complet. Ce n'est pas une position déclarée.",
+  "statut": "valide"
+ },
+ {
+  "question": "q30",
+  "candidat": "philippot",
+  "score": 1,
+  "citation": null,
+  "niveau": "silence",
+  "source": {
+   "url": "https://les-patriotes.fr/wp-content/uploads/2026/09/Projet-pour-la-France-2026-v2.pdf",
+   "consulte": "2026-11-16"
+  },
+  "recherche": {
+   "sujet": "",
+   "fichiers": 2,
+   "caracteres": 82460
+  },
+  "note": "Ne remet pas en cause le statu quo : aucune mention dans son programme complet. Ce n'est pas une position déclarée.",
+  "statut": "valide"
+ },
+ {
+  "question": "q30",
+  "candidat": "retailleau",
+  "score": 1,
+  "citation": null,
+  "niveau": "silence",
+  "source": {
+   "url": "https://republicains.fr/nos-propositions/",
+   "consulte": "2026-11-16"
+  },
+  "recherche": {
+   "sujet": "",
+   "fichiers": 11,
+   "caracteres": 522050
+  },
+  "note": "Ne remet pas en cause le statu quo : aucune mention dans son programme complet. Ce n'est pas une position déclarée.",
+  "statut": "valide"
+ },
+ {
+  "question": "q37",
+  "candidat": "attal",
+  "score": 1,
+  "citation": null,
+  "niveau": "silence",
+  "source": {
+   "url": "https://attalpresident.fr/programme",
+   "consulte": "2026-11-16"
+  },
+  "recherche": {
+   "sujet": "",
+   "fichiers": 121,
+   "caracteres": 238138
+  },
+  "note": "Ne remet pas en cause le statu quo : aucune mention dans son programme complet. Ce n'est pas une position déclarée.",
+  "statut": "valide"
+ },
+ {
+  "question": "q37",
+  "candidat": "philippot",
+  "score": 1,
+  "citation": null,
+  "niveau": "silence",
+  "source": {
+   "url": "https://les-patriotes.fr/wp-content/uploads/2026/09/Projet-pour-la-France-2026-v2.pdf",
+   "consulte": "2026-11-16"
+  },
+  "recherche": {
+   "sujet": "",
+   "fichiers": 2,
+   "caracteres": 82460
+  },
+  "note": "Ne remet pas en cause le statu quo : aucune mention dans son programme complet. Ce n'est pas une position déclarée.",
+  "statut": "valide"
+ },
+ {
+  "question": "q37",
+  "candidat": "roussel",
+  "score": 1,
+  "citation": null,
+  "niveau": "silence",
+  "source": {
+   "url": "https://assets.nationbuilder.com/pcf/pages/42499/attachments/original/1784128307/document_1095_CommunisteS_40e_Congre%CC%80s.pdf",
+   "consulte": "2026-11-16"
+  },
+  "recherche": {
+   "sujet": "",
+   "fichiers": 1,
+   "caracteres": 243911
+  },
+  "note": "Ne remet pas en cause le statu quo : aucune mention dans son programme complet. Ce n'est pas une position déclarée.",
+  "statut": "valide"
+ },
+ {
+  "question": "q40",
+  "candidat": "attal",
+  "score": 1,
+  "citation": null,
+  "niveau": "silence",
+  "source": {
+   "url": "https://attalpresident.fr/programme",
+   "consulte": "2026-11-16"
+  },
+  "recherche": {
+   "sujet": "",
+   "fichiers": 121,
+   "caracteres": 238138
+  },
+  "note": "Ne remet pas en cause le statu quo : aucune mention dans son programme complet. Ce n'est pas une position déclarée.",
+  "statut": "valide"
+ },
+ {
+  "question": "q40",
+  "candidat": "branco",
+  "score": 1,
+  "citation": null,
+  "niveau": "silence",
+  "source": {
+   "url": "https://ruches.org/le-projet",
+   "consulte": "2026-11-16"
+  },
+  "recherche": {
+   "sujet": "",
+   "fichiers": 2,
+   "caracteres": 280867
+  },
+  "note": "Ne remet pas en cause le statu quo : aucune mention dans son programme complet. Ce n'est pas une position déclarée.",
+  "statut": "valide"
+ },
+ {
+  "question": "q40",
+  "candidat": "philippe",
+  "score": -1,
+  "citation": "Édouard Philippe veut un moratoire sur les paliers de la RE2020 et un moratoire sur l’interdiction de location des passoires thermiques pendant la durée du quinquennat.",
+  "niveau": "programme",
+  "source": {
+   "url": "https://www.edouardphilippe.fr/programme/logement",
+   "consulte": "2026-12-03"
+  },
+  "note": "Moratoire pendant le quinquennat, sans suppression.",
+  "statut": "valide"
+ },
+ {
+  "question": "q40",
+  "candidat": "philippot",
+  "score": 1,
+  "citation": null,
+  "niveau": "silence",
+  "source": {
+   "url": "https://les-patriotes.fr/wp-content/uploads/2026/09/Projet-pour-la-France-2026-v2.pdf",
+   "consulte": "2026-11-16"
+  },
+  "recherche": {
+   "sujet": "",
+   "fichiers": 2,
+   "caracteres": 82460
+  },
+  "note": "Ne remet pas en cause le statu quo : aucune mention dans son programme complet. Ce n'est pas une position déclarée.",
+  "statut": "valide"
+ },
+ {
+  "question": "q40",
+  "candidat": "roussel",
+  "score": 1,
+  "citation": null,
+  "niveau": "silence",
+  "source": {
+   "url": "https://assets.nationbuilder.com/pcf/pages/42499/attachments/original/1784128307/document_1095_CommunisteS_40e_Congre%CC%80s.pdf",
+   "consulte": "2026-11-16"
+  },
+  "recherche": {
+   "sujet": "",
+   "fichiers": 1,
+   "caracteres": 243911
+  },
+  "note": "Ne remet pas en cause le statu quo : aucune mention dans son programme complet. Ce n'est pas une position déclarée.",
+  "statut": "valide"
+ },
+ {
+  "question": "q109",
+  "candidat": "attal",
+  "score": 1,
+  "citation": null,
+  "niveau": "silence",
+  "source": {
+   "url": "https://attalpresident.fr/programme",
+   "consulte": "2026-11-16"
+  },
+  "recherche": {
+   "sujet": "",
+   "fichiers": 121,
+   "caracteres": 238138
+  },
+  "note": "Ne remet pas en cause le statu quo : aucune mention dans son programme complet. Ce n'est pas une position déclarée.",
+  "statut": "valide"
+ },
+ {
+  "question": "q109",
+  "candidat": "branco",
+  "score": 1,
+  "citation": null,
+  "niveau": "silence",
+  "source": {
+   "url": "https://ruches.org/le-projet",
+   "consulte": "2026-11-16"
+  },
+  "recherche": {
+   "sujet": "",
+   "fichiers": 2,
+   "caracteres": 280867
+  },
+  "note": "Ne remet pas en cause le statu quo : aucune mention dans son programme complet. Ce n'est pas une position déclarée.",
+  "statut": "valide"
+ },
+ {
+  "question": "q109",
+  "candidat": "glucksmann",
+  "score": 1,
+  "citation": null,
+  "niveau": "silence",
+  "source": {
+   "url": "https://place-publique.eu/document/6J8wjk3EW8dBCLwKxa7J96/projet-placepublique-acte1.pdf",
+   "consulte": "2026-11-16"
+  },
+  "recherche": {
+   "sujet": "",
+   "fichiers": 3,
+   "caracteres": 124452
+  },
+  "note": "Ne remet pas en cause le statu quo : aucune mention dans son programme complet. Ce n'est pas une position déclarée.",
+  "statut": "valide"
+ },
+ {
+  "question": "q109",
+  "candidat": "lisnard",
+  "score": 1,
+  "citation": null,
+  "niveau": "silence",
+  "source": {
+   "url": "https://www.unenouvelleenergie.fr/notre-programme/",
+   "consulte": "2026-11-16"
+  },
+  "recherche": {
+   "sujet": "",
+   "fichiers": 14,
+   "caracteres": 239461
+  },
+  "note": "Ne remet pas en cause le statu quo : aucune mention dans son programme complet. Ce n'est pas une position déclarée.",
+  "statut": "valide"
+ },
+ {
+  "question": "q109",
+  "candidat": "philippe",
+  "score": 1,
+  "citation": null,
+  "niveau": "silence",
+  "source": {
+   "url": "https://www.edouardphilippe.fr/programme",
+   "consulte": "2026-11-16"
+  },
+  "recherche": {
+   "sujet": "",
+   "fichiers": 18,
+   "caracteres": 147763
+  },
+  "note": "Ne remet pas en cause le statu quo : aucune mention dans son programme complet. Ce n'est pas une position déclarée.",
+  "statut": "valide"
+ },
+ {
+  "question": "q103",
+  "candidat": "mikolajczak",
+  "score": 2,
+  "citation": "Le Sénat est composé de représentants tirés au sort parmi les élus locaux",
+  "niveau": "programme",
+  "source": {
+   "url": "https://parti-equinoxe.fr/wp-content/uploads/2026/11/Equinoxe-Lessentiel-Programme-synthetique-pour-lelection-presidentielle-1.pdf",
+   "consulte": "2026-12-08"
+  },
+  "note": "Programme synthétique d'Équinoxe (novembre 2026). Sénat « libéré des dynamiques partisanes ».",
+  "statut": "valide"
+ },
+ {
+  "question": "q137",
+  "candidat": "mikolajczak",
+  "score": -2,
+  "citation": "les magistrats du parquet seront complètement indépendants du ministère de la Justice",
+  "niveau": "programme",
+  "source": {
+   "url": "https://parti-equinoxe.fr/wp-content/uploads/2026/11/Equinoxe-Lessentiel-Programme-synthetique-pour-lelection-presidentielle-1.pdf",
+   "consulte": "2026-12-08"
+  },
+  "note": "Programme synthétique d'Équinoxe (novembre 2026).",
+  "statut": "valide"
+ },
+ {
+  "question": "q53",
+  "candidat": "mikolajczak",
+  "score": 2,
+  "citation": "Cela passe par un transfert réel de pouvoirs et de budgets vers les territoires",
+  "niveau": "programme",
+  "source": {
+   "url": "https://parti-equinoxe.fr/wp-content/uploads/2026/11/Equinoxe-Lessentiel-Programme-synthetique-pour-lelection-presidentielle-1.pdf",
+   "consulte": "2026-12-08"
+  },
+  "note": "Programme synthétique d'Équinoxe (novembre 2026). Dotations de l'État fondues en une dotation unique, libre d'emploi.",
+  "statut": "valide"
+ },
+ {
+  "question": "q36",
+  "candidat": "mikolajczak",
+  "score": 2,
+  "citation": "Dans chaque territoire, les installations de médecins libéraux sont conditionnées aux besoins prioritaires",
+  "niveau": "programme",
+  "source": {
+   "url": "https://parti-equinoxe.fr/programme-2027/",
+   "consulte": "2026-12-08"
+  },
+  "note": "Programme synthétique d'Équinoxe (novembre 2026). Zonage des besoins par bassin de vie et par spécialité.",
+  "statut": "valide"
+ },
+ {
+  "question": "q81",
+  "candidat": "mikolajczak",
+  "score": 1,
+  "citation": "Une stratégie de relocalisation & maintien industriel est établie pour nos secteurs les plus stratégiques",
+  "niveau": "programme",
+  "source": {
+   "url": "https://parti-equinoxe.fr/wp-content/uploads/2026/11/Equinoxe-Lessentiel-Programme-synthetique-pour-lelection-presidentielle-1.pdf",
+   "consulte": "2026-12-08"
+  },
+  "note": "Programme synthétique d'Équinoxe (novembre 2026). Avec une Chambre citoyenne qui fixe les orientations écologiques ; le programme précise que « la liberté d'entreprendre est préservée ».",
+  "statut": "valide"
+ },
+ {
+  "question": "q82",
+  "candidat": "mikolajczak",
+  "score": 1,
+  "citation": "Moins de normes mais des normes plus stables, coercitives et alignées avec nos besoins.",
+  "niveau": "programme",
+  "source": {
+   "url": "https://parti-equinoxe.fr/wp-content/uploads/2026/11/Equinoxe-Lessentiel-Programme-synthetique-pour-lelection-presidentielle-1.pdf",
+   "consulte": "2026-12-08"
+  },
+  "note": "Programme synthétique d'Équinoxe (novembre 2026). Codes simplifiés « tout en préservant leurs objectifs fondamentaux » ; rien sur les règles qui vont au-delà du droit européen.",
+  "statut": "valide"
+ },
+ {
+  "question": "q88",
+  "candidat": "mikolajczak",
+  "score": 1,
+  "citation": "les plus grands consommateurs de carbone sont contributeurs nets",
+  "niveau": "programme",
+  "source": {
+   "url": "https://parti-equinoxe.fr/wp-content/uploads/2026/11/Equinoxe-Lessentiel-Programme-synthetique-pour-lelection-presidentielle-1.pdf",
+   "consulte": "2026-12-08"
+  },
+  "note": "Programme synthétique d'Équinoxe (novembre 2026). Par une taxe carbone dont 80 % sont reversés aux ménages, pas par un impôt sur les patrimoines ou les jets privés.",
+  "statut": "valide"
+ },
+ {
+  "question": "q125",
+  "candidat": "mikolajczak",
+  "score": -2,
+  "citation": "Les énergies fossiles sont taxées selon leurs émissions de gaz à effet de serre, quel que soit leur utilisateur ou utilisatrice (entreprise, particulier, collectivité, etc.). Cela concerne le carburant, le fioul et le gaz",
+  "niveau": "programme",
+  "source": {
+   "url": "https://parti-equinoxe.fr/wp-content/uploads/2026/11/Equinoxe-Lessentiel-Programme-synthetique-pour-lelection-presidentielle-1.pdf",
+   "consulte": "2026-12-08"
+  },
+  "note": "Programme synthétique d'Équinoxe (novembre 2026). Taxe carbone d'au moins 100 euros la tonne en 2030, reversée aux ménages sous forme de revenu carbone.",
+  "statut": "valide"
+ },
+ {
+  "question": "q112",
+  "candidat": "mikolajczak",
+  "score": 1,
+  "citation": "La commande publique française et européenne privilégie la souveraineté, en particulier pour la défense",
+  "niveau": "programme",
+  "source": {
+   "url": "https://parti-equinoxe.fr/programme-2027/",
+   "consulte": "2026-12-08"
+  },
+  "note": "Programme synthétique d'Équinoxe (novembre 2026). Préférence de souveraineté dans la commande publique, sans engagement chiffré sur les achats d'armement.",
   "statut": "valide"
  },
  {
   "question": "q01",
-  "candidat": "philippot",
-  "score": -1,
-  "citation": null,
-  "niveau": "silence",
-  "source": {
-   "url": "https://les-patriotes.fr/wp-content/uploads/2026/09/Projet-pour-la-France-2026-v2.pdf",
-   "consulte": "2026-11-16"
-  },
-  "recherche": {
-   "sujet": "l'impôt sur la fortune ou un impôt plancher sur les très hauts patrimoines",
-   "fichiers": 2,
-   "caracteres": 82460
-  },
-  "note": "Ne propose pas l'impôt sur la fortune ou un impôt plancher sur les très hauts patrimoines : aucune mention dans son programme complet. Ce n'est pas une position déclarée.",
-  "statut": "valide"
- },
- {
-  "question": "q04",
   "candidat": "mikolajczak",
-  "score": -1,
-  "citation": null,
-  "niveau": "silence",
+  "score": 2,
+  "citation": "Nous rétablissons un ISF sur le patrimoine non professionnel, selon le barème d’avant 2018.",
+  "niveau": "programme",
   "source": {
-   "url": "https://parti-equinoxe.fr/programme-2027/",
-   "consulte": "2026-11-16"
+   "url": "https://parti-equinoxe.fr/contre-budget-2027/",
+   "consulte": "2026-12-08"
   },
-  "recherche": {
-   "sujet": "le SMIC à 1 600 euros net",
-   "fichiers": 2,
-   "caracteres": 129363
-  },
-  "note": "Ne propose pas le SMIC à 1 600 euros net : aucune mention dans son programme complet. Ce n'est pas une position déclarée.",
-  "statut": "valide"
- },
- {
-  "question": "q04",
-  "candidat": "philippot",
-  "score": -1,
-  "citation": null,
-  "niveau": "silence",
-  "source": {
-   "url": "https://les-patriotes.fr/wp-content/uploads/2026/09/Projet-pour-la-France-2026-v2.pdf",
-   "consulte": "2026-11-16"
-  },
-  "recherche": {
-   "sujet": "le SMIC à 1 600 euros net",
-   "fichiers": 2,
-   "caracteres": 82460
-  },
-  "note": "Ne propose pas le SMIC à 1 600 euros net : aucune mention dans son programme complet. Ce n'est pas une position déclarée.",
+  "note": "Contre-budget 2027 d'Équinoxe (novembre 2026), mesures d'urgence pour l'année 2027. S'y ajoute une contribution de 0,3 % sur le patrimoine professionnel des très grandes fortunes.",
   "statut": "valide"
  },
  {
   "question": "q18",
   "candidat": "mikolajczak",
-  "score": -1,
-  "citation": null,
-  "niveau": "silence",
+  "score": -2,
+  "citation": "Taxer les grands héritages : +9,5 Mds d’euros (Équinoxe). Quatre réformes concernent les transmissions les plus élevées.",
+  "niveau": "programme",
   "source": {
-   "url": "https://parti-equinoxe.fr/programme-2027/",
-   "consulte": "2026-11-16"
+   "url": "https://parti-equinoxe.fr/contre-budget-2027/",
+   "consulte": "2026-12-08"
   },
-  "recherche": {
-   "sujet": "la suppression ou la forte baisse des droits de succession",
-   "fichiers": 2,
-   "caracteres": 129363
-  },
-  "note": "Ne propose pas la suppression ou la forte baisse des droits de succession : aucune mention dans son programme complet. Ce n'est pas une position déclarée.",
+  "note": "Contre-budget 2027 d'Équinoxe (novembre 2026), mesures d'urgence pour l'année 2027.",
   "statut": "valide"
  },
  {
-  "question": "q20",
-  "candidat": "lisnard",
-  "score": -1,
-  "citation": null,
-  "niveau": "silence",
-  "source": {
-   "url": "https://www.unenouvelleenergie.fr/notre-programme/",
-   "consulte": "2026-11-16"
-  },
-  "recherche": {
-   "sujet": "le durcissement de l'indemnisation du chômage",
-   "fichiers": 14,
-   "caracteres": 239461
-  },
-  "note": "Ne propose pas le durcissement de l'indemnisation du chômage : aucune mention dans son programme complet. Ce n'est pas une position déclarée.",
-  "statut": "valide"
- },
- {
-  "question": "q20",
+  "question": "q41",
   "candidat": "mikolajczak",
-  "score": -1,
-  "citation": null,
-  "niveau": "silence",
+  "score": 2,
+  "citation": "une taxe sur les billets d’avion selon la classe et la distance, avec une exception pour l’outre-mer. Nous appliquerons aussi le taux normal de TVA aux billets.",
+  "niveau": "programme",
   "source": {
-   "url": "https://parti-equinoxe.fr/programme-2027/",
-   "consulte": "2026-11-16"
+   "url": "https://parti-equinoxe.fr/contre-budget-2027/",
+   "consulte": "2026-12-08"
   },
-  "recherche": {
-   "sujet": "le durcissement de l'indemnisation du chômage",
-   "fichiers": 2,
-   "caracteres": 129363
-  },
-  "note": "Ne propose pas le durcissement de l'indemnisation du chômage : aucune mention dans son programme complet. Ce n'est pas une position déclarée.",
+  "note": "Contre-budget 2027 d'Équinoxe (novembre 2026), mesures d'urgence pour l'année 2027. « Mettre fin à l'exception fiscale aérienne ».",
   "statut": "valide"
  },
  {
-  "question": "q20",
-  "candidat": "philippot",
-  "score": -1,
-  "citation": null,
-  "niveau": "silence",
-  "source": {
-   "url": "https://les-patriotes.fr/wp-content/uploads/2026/09/Projet-pour-la-France-2026-v2.pdf",
-   "consulte": "2026-11-16"
-  },
-  "recherche": {
-   "sujet": "le durcissement de l'indemnisation du chômage",
-   "fichiers": 2,
-   "caracteres": 82460
-  },
-  "note": "Ne propose pas le durcissement de l'indemnisation du chômage : aucune mention dans son programme complet. Ce n'est pas une position déclarée.",
-  "statut": "valide"
- },
- {
-  "question": "q20",
-  "candidat": "roussel",
-  "score": -1,
-  "citation": null,
-  "niveau": "silence",
-  "source": {
-   "url": "https://assets.nationbuilder.com/pcf/pages/42499/attachments/original/1784128307/document_1095_CommunisteS_40e_Congre%CC%80s.pdf",
-   "consulte": "2026-11-16"
-  },
-  "recherche": {
-   "sujet": "le durcissement de l'indemnisation du chômage",
-   "fichiers": 1,
-   "caracteres": 243911
-  },
-  "note": "Ne propose pas le durcissement de l'indemnisation du chômage : aucune mention dans son programme complet. Ce n'est pas une position déclarée.",
-  "statut": "valide"
- },
- {
-  "question": "q26",
-  "candidat": "attal",
-  "score": -1,
-  "citation": null,
-  "niveau": "silence",
-  "source": {
-   "url": "https://attalpresident.fr/programme",
-   "consulte": "2026-11-16"
-  },
-  "recherche": {
-   "sujet": "la suppression ou la restriction du droit du sol",
-   "fichiers": 121,
-   "caracteres": 238138
-  },
-  "note": "Ne propose pas la suppression ou la restriction du droit du sol : aucune mention dans son programme complet. Ce n'est pas une position déclarée.",
-  "statut": "valide"
- },
- {
-  "question": "q26",
-  "candidat": "branco",
-  "score": -1,
-  "citation": null,
-  "niveau": "silence",
-  "source": {
-   "url": "https://ruches.org/le-projet",
-   "consulte": "2026-11-16"
-  },
-  "recherche": {
-   "sujet": "la suppression ou la restriction du droit du sol",
-   "fichiers": 2,
-   "caracteres": 280867
-  },
-  "note": "Ne propose pas la suppression ou la restriction du droit du sol : aucune mention dans son programme complet. Ce n'est pas une position déclarée.",
-  "statut": "valide"
- },
- {
-  "question": "q26",
-  "candidat": "glucksmann",
-  "score": -1,
-  "citation": null,
-  "niveau": "silence",
-  "source": {
-   "url": "https://place-publique.eu/document/6J8wjk3EW8dBCLwKxa7J96/projet-placepublique-acte1.pdf",
-   "consulte": "2026-11-16"
-  },
-  "recherche": {
-   "sujet": "la suppression ou la restriction du droit du sol",
-   "fichiers": 3,
-   "caracteres": 124452
-  },
-  "note": "Ne propose pas la suppression ou la restriction du droit du sol : aucune mention dans son programme complet. Ce n'est pas une position déclarée.",
-  "statut": "valide"
- },
- {
-  "question": "q26",
-  "candidat": "retailleau",
-  "score": -1,
-  "citation": null,
-  "niveau": "silence",
-  "source": {
-   "url": "https://republicains.fr/nos-propositions/",
-   "consulte": "2026-11-16"
-  },
-  "recherche": {
-   "sujet": "la suppression ou la restriction du droit du sol",
-   "fichiers": 11,
-   "caracteres": 522050
-  },
-  "note": "Ne propose pas la suppression ou la restriction du droit du sol : aucune mention dans son programme complet. Ce n'est pas une position déclarée.",
-  "statut": "valide"
- },
- {
-  "question": "q64",
-  "candidat": "attal",
-  "score": -1,
-  "citation": null,
-  "niveau": "silence",
-  "source": {
-   "url": "https://attalpresident.fr/programme",
-   "consulte": "2026-11-16"
-  },
-  "recherche": {
-   "sujet": "l'assouplissement ou la suppression du ZAN",
-   "fichiers": 121,
-   "caracteres": 238138
-  },
-  "note": "Ne propose pas l'assouplissement ou la suppression du ZAN : aucune mention dans son programme complet. Ce n'est pas une position déclarée.",
-  "statut": "valide"
- },
- {
-  "question": "q64",
-  "candidat": "philippe",
-  "score": -1,
-  "citation": null,
-  "niveau": "silence",
-  "source": {
-   "url": "https://www.edouardphilippe.fr/programme",
-   "consulte": "2026-11-16"
-  },
-  "recherche": {
-   "sujet": "l'assouplissement ou la suppression du ZAN",
-   "fichiers": 18,
-   "caracteres": 147763
-  },
-  "note": "Ne propose pas l'assouplissement ou la suppression du ZAN : aucune mention dans son programme complet. Ce n'est pas une position déclarée.",
-  "statut": "valide"
- },
- {
-  "question": "q117",
-  "candidat": "branco",
-  "score": -1,
-  "citation": null,
-  "niveau": "silence",
-  "source": {
-   "url": "https://ruches.org/le-projet",
-   "consulte": "2026-11-16"
-  },
-  "recherche": {
-   "sujet": "l'interdiction d'organisations islamistes et la fermeture de lieux de culte",
-   "fichiers": 2,
-   "caracteres": 280867
-  },
-  "note": "Ne propose pas l'interdiction d'organisations islamistes et la fermeture de lieux de culte : aucune mention dans son programme complet. Ce n'est pas une position déclarée.",
-  "statut": "valide"
- },
- {
-  "question": "q117",
-  "candidat": "glucksmann",
-  "score": -1,
-  "citation": null,
-  "niveau": "silence",
-  "source": {
-   "url": "https://place-publique.eu/document/6J8wjk3EW8dBCLwKxa7J96/projet-placepublique-acte1.pdf",
-   "consulte": "2026-11-16"
-  },
-  "recherche": {
-   "sujet": "l'interdiction d'organisations islamistes et la fermeture de lieux de culte",
-   "fichiers": 3,
-   "caracteres": 124452
-  },
-  "note": "Ne propose pas l'interdiction d'organisations islamistes et la fermeture de lieux de culte : aucune mention dans son programme complet. Ce n'est pas une position déclarée.",
-  "statut": "valide"
- },
- {
-  "question": "q117",
+  "question": "q139",
   "candidat": "mikolajczak",
-  "score": -1,
-  "citation": null,
-  "niveau": "silence",
+  "score": -2,
+  "citation": "Cette baisse des pensions s’appliquera sur l’ensemble des retraites de base, des complémentaires et des droits dérivés dont le montant total est supérieur à 1650€ net par mois.",
+  "niveau": "programme",
   "source": {
-   "url": "https://parti-equinoxe.fr/programme-2027/",
-   "consulte": "2026-11-16"
+   "url": "https://parti-equinoxe.fr/contre-budget-2027/",
+   "consulte": "2026-12-08"
   },
-  "recherche": {
-   "sujet": "l'interdiction d'organisations islamistes et la fermeture de lieux de culte",
-   "fichiers": 2,
-   "caracteres": 129363
-  },
-  "note": "Ne propose pas l'interdiction d'organisations islamistes et la fermeture de lieux de culte : aucune mention dans son programme complet. Ce n'est pas une position déclarée.",
+  "note": "Contre-budget 2027 d'Équinoxe (novembre 2026), mesures d'urgence pour l'année 2027. Pensions indexées sur l'inflation jusqu'à 1 650 euros nets, en baisse progressive au-delà.",
   "statut": "valide"
  },
  {
-  "question": "q17",
-  "candidat": "glucksmann",
+  "question": "q05",
+  "candidat": "mikolajczak",
+  "score": 2,
+  "citation": "nous prêtons deux milliards d’euros à EDF pour les EPR2 et apportons 0,3 milliard aux petits réacteurs modulaires",
+  "niveau": "programme",
+  "source": {
+   "url": "https://parti-equinoxe.fr/contre-budget-2027/",
+   "consulte": "2026-12-08"
+  },
+  "note": "Contre-budget 2027 d'Équinoxe (novembre 2026), mesures d'urgence pour l'année 2027.",
+  "statut": "valide"
+ },
+ {
+  "question": "q134",
+  "candidat": "mikolajczak",
+  "score": -2,
+  "citation": "nous prêtons deux milliards d’euros à EDF pour les EPR2 et apportons 0,3 milliard aux petits réacteurs modulaires",
+  "niveau": "programme",
+  "source": {
+   "url": "https://parti-equinoxe.fr/contre-budget-2027/",
+   "consulte": "2026-12-08"
+  },
+  "note": "Contre-budget 2027 d'Équinoxe (novembre 2026), mesures d'urgence pour l'année 2027. Finance de nouveaux réacteurs.",
+  "statut": "valide"
+ },
+ {
+  "question": "q06",
+  "candidat": "mikolajczak",
   "score": 1,
-  "citation": null,
-  "niveau": "silence",
+  "citation": "nous soutenons le solaire et l’éolien (0,8)",
+  "niveau": "programme",
   "source": {
-   "url": "https://place-publique.eu/document/6J8wjk3EW8dBCLwKxa7J96/projet-placepublique-acte1.pdf",
-   "consulte": "2026-11-16"
+   "url": "https://parti-equinoxe.fr/contre-budget-2027/",
+   "consulte": "2026-12-08"
   },
-  "recherche": {
-   "sujet": "",
-   "fichiers": 3,
-   "caracteres": 124452
+  "note": "Contre-budget 2027 d'Équinoxe (novembre 2026), mesures d'urgence pour l'année 2027. Avec 0,5 milliard de prêts à l'éolien et au solaire, à côté du nucléaire.",
+  "statut": "valide"
+ },
+ {
+  "question": "q45",
+  "candidat": "mikolajczak",
+  "score": -1,
+  "citation": "0,4 milliard d’euros d’économies du PLF n’ont pas été repris dans notre contre-budget : 0,2 portant sur l’écologie et 0,2 sur l’aide médicale de l’État.",
+  "niveau": "programme",
+  "source": {
+   "url": "https://parti-equinoxe.fr/contre-budget-2027/",
+   "consulte": "2026-12-08"
   },
-  "note": "Ne remet pas en cause le statu quo : aucune mention dans son programme complet. Ce n'est pas une position déclarée.",
+  "note": "Contre-budget 2027 d'Équinoxe (novembre 2026), mesures d'urgence pour l'année 2027. Refuse les économies sur l'aide médicale d'État prévues par le projet de budget du gouvernement.",
+  "statut": "valide"
+ },
+ {
+  "question": "q98",
+  "candidat": "mikolajczak",
+  "score": 1,
+  "citation": "en réduisant les dotations aux établissements privés sous contrat ne respectant pas la mixité obligatoire",
+  "niveau": "programme",
+  "source": {
+   "url": "https://parti-equinoxe.fr/contre-budget-2027/",
+   "consulte": "2026-12-08"
+  },
+  "note": "Contre-budget 2027 d'Équinoxe (novembre 2026), mesures d'urgence pour l'année 2027. Baisse limitée aux établissements qui ne respectent pas la mixité obligatoire.",
+  "statut": "valide"
+ },
+ {
+  "question": "q20",
+  "candidat": "mikolajczak",
+  "score": 1,
+  "citation": "Nous plafonnons le salaire de référence à environ 2,5 plafonds de la Sécurité sociale : l’allocation maximale passe de 8 000€ à 5 600€ par mois.",
+  "niveau": "programme",
+  "source": {
+   "url": "https://parti-equinoxe.fr/contre-budget-2027/",
+   "consulte": "2026-12-08"
+  },
+  "note": "Contre-budget 2027 d'Équinoxe (novembre 2026), mesures d'urgence pour l'année 2027. Durcissement limité aux plus hautes allocations.",
+  "statut": "valide"
+ },
+ {
+  "question": "q128",
+  "candidat": "mikolajczak",
+  "score": 1,
+  "citation": "Nous augmentons de 200€ net par mois (environ 250€ brut) les 366 000 enseignants du premier degré, public et privé sous contrat.",
+  "niveau": "programme",
+  "source": {
+   "url": "https://parti-equinoxe.fr/contre-budget-2027/",
+   "consulte": "2026-12-08"
+  },
+  "note": "Contre-budget 2027 d'Équinoxe (novembre 2026), mesures d'urgence pour l'année 2027. Hausse limitée aux enseignants du premier degré.",
+  "statut": "valide"
+ },
+ {
+  "question": "q104",
+  "candidat": "mikolajczak",
+  "score": 1,
+  "citation": "Notre contre-budget inclut l’augmentation des dépenses de défense prévue par la loi de programmation militaire de 6,4 milliards d’euros.",
+  "niveau": "programme",
+  "source": {
+   "url": "https://parti-equinoxe.fr/contre-budget-2027/",
+   "consulte": "2026-12-08"
+  },
+  "note": "Contre-budget 2027 d'Équinoxe (novembre 2026), mesures d'urgence pour l'année 2027. Reprend la hausse prévue, sans aller au-delà.",
+  "statut": "valide"
+ },
+ {
+  "question": "q58",
+  "candidat": "mikolajczak",
+  "score": 1,
+  "citation": "le prélèvement forfaitaire monte à 35% sur les dividendes exceptionnellement élevés",
+  "niveau": "programme",
+  "source": {
+   "url": "https://parti-equinoxe.fr/contre-budget-2027/",
+   "consulte": "2026-12-08"
+  },
+  "note": "Contre-budget 2027 d'Équinoxe (novembre 2026), mesures d'urgence pour l'année 2027. Aussi une contribution de 25 % sur la marge exceptionnelle des raffineurs en 2026. Mesures ciblées.",
   "statut": "valide"
  },
  {
   "question": "q17",
   "candidat": "mikolajczak",
   "score": 1,
-  "citation": null,
-  "niveau": "silence",
+  "citation": "La contribution sociale de solidarité des sociétés (C3S) est un impôt sur le chiffre d’affaires, qui pèse sur les marges des entreprises industrielles. Nous passons son taux de 0,16% à 0,13% du chiffre d’affaires",
+  "niveau": "programme",
   "source": {
-   "url": "https://parti-equinoxe.fr/programme-2027/",
-   "consulte": "2026-11-16"
+   "url": "https://parti-equinoxe.fr/contre-budget-2027/",
+   "consulte": "2026-12-08"
   },
-  "recherche": {
-   "sujet": "",
-   "fichiers": 2,
-   "caracteres": 129363
-  },
-  "note": "Ne remet pas en cause le statu quo : aucune mention dans son programme complet. Ce n'est pas une position déclarée.",
+  "note": "Contre-budget 2027 d'Équinoxe (novembre 2026), mesures d'urgence pour l'année 2027. Baisse d'un impôt de production, pour 1 milliard d'euros.",
   "statut": "valide"
  },
  {
-  "question": "q17",
-  "candidat": "philippot",
-  "score": 1,
-  "citation": null,
-  "niveau": "silence",
-  "source": {
-   "url": "https://les-patriotes.fr/wp-content/uploads/2026/09/Projet-pour-la-France-2026-v2.pdf",
-   "consulte": "2026-11-16"
-  },
-  "recherche": {
-   "sujet": "",
-   "fichiers": 2,
-   "caracteres": 82460
-  },
-  "note": "Ne remet pas en cause le statu quo : aucune mention dans son programme complet. Ce n'est pas une position déclarée.",
-  "statut": "valide"
- },
- {
-  "question": "q17",
-  "candidat": "roussel",
-  "score": 1,
-  "citation": null,
-  "niveau": "silence",
-  "source": {
-   "url": "https://assets.nationbuilder.com/pcf/pages/42499/attachments/original/1784128307/document_1095_CommunisteS_40e_Congre%CC%80s.pdf",
-   "consulte": "2026-11-16"
-  },
-  "recherche": {
-   "sujet": "",
-   "fichiers": 1,
-   "caracteres": 243911
-  },
-  "note": "Ne remet pas en cause le statu quo : aucune mention dans son programme complet. Ce n'est pas une position déclarée.",
-  "statut": "valide"
- },
- {
-  "question": "q30",
-  "candidat": "attal",
-  "score": 1,
-  "citation": null,
-  "niveau": "silence",
-  "source": {
-   "url": "https://attalpresident.fr/programme",
-   "consulte": "2026-11-16"
-  },
-  "recherche": {
-   "sujet": "",
-   "fichiers": 121,
-   "caracteres": 238138
-  },
-  "note": "Ne remet pas en cause le statu quo : aucune mention dans son programme complet. Ce n'est pas une position déclarée.",
-  "statut": "valide"
- },
- {
-  "question": "q30",
-  "candidat": "branco",
-  "score": 1,
-  "citation": null,
-  "niveau": "silence",
-  "source": {
-   "url": "https://ruches.org/le-projet",
-   "consulte": "2026-11-16"
-  },
-  "recherche": {
-   "sujet": "",
-   "fichiers": 2,
-   "caracteres": 280867
-  },
-  "note": "Ne remet pas en cause le statu quo : aucune mention dans son programme complet. Ce n'est pas une position déclarée.",
-  "statut": "valide"
- },
- {
-  "question": "q30",
-  "candidat": "glucksmann",
-  "score": 1,
-  "citation": null,
-  "niveau": "silence",
-  "source": {
-   "url": "https://place-publique.eu/document/6J8wjk3EW8dBCLwKxa7J96/projet-placepublique-acte1.pdf",
-   "consulte": "2026-11-16"
-  },
-  "recherche": {
-   "sujet": "",
-   "fichiers": 3,
-   "caracteres": 124452
-  },
-  "note": "Ne remet pas en cause le statu quo : aucune mention dans son programme complet. Ce n'est pas une position déclarée.",
-  "statut": "valide"
- },
- {
-  "question": "q30",
-  "candidat": "lisnard",
-  "score": 1,
-  "citation": null,
-  "niveau": "silence",
-  "source": {
-   "url": "https://www.unenouvelleenergie.fr/notre-programme/",
-   "consulte": "2026-11-16"
-  },
-  "recherche": {
-   "sujet": "",
-   "fichiers": 14,
-   "caracteres": 239461
-  },
-  "note": "Ne remet pas en cause le statu quo : aucune mention dans son programme complet. Ce n'est pas une position déclarée.",
-  "statut": "valide"
- },
- {
-  "question": "q30",
+  "question": "q85",
   "candidat": "mikolajczak",
-  "score": 1,
-  "citation": null,
-  "niveau": "silence",
+  "score": -1,
+  "citation": "la fin du remboursement des médicaments à service médical rendu (SMR) faible, un taux de remboursement ramené de 30% à 15% pour les SMR modérés et la fin de la prise en charge des cures thermales",
+  "niveau": "programme",
   "source": {
-   "url": "https://parti-equinoxe.fr/programme-2027/",
-   "consulte": "2026-11-16"
+   "url": "https://parti-equinoxe.fr/contre-budget-2027/",
+   "consulte": "2026-12-08"
   },
-  "recherche": {
-   "sujet": "",
-   "fichiers": 2,
-   "caracteres": 129363
-  },
-  "note": "Ne remet pas en cause le statu quo : aucune mention dans son programme complet. Ce n'est pas une position déclarée.",
-  "statut": "valide"
- },
- {
-  "question": "q30",
-  "candidat": "philippe",
-  "score": 1,
-  "citation": null,
-  "niveau": "silence",
-  "source": {
-   "url": "https://www.edouardphilippe.fr/programme",
-   "consulte": "2026-11-16"
-  },
-  "recherche": {
-   "sujet": "",
-   "fichiers": 18,
-   "caracteres": 147763
-  },
-  "note": "Ne remet pas en cause le statu quo : aucune mention dans son programme complet. Ce n'est pas une position déclarée.",
-  "statut": "valide"
- },
- {
-  "question": "q30",
-  "candidat": "philippot",
-  "score": 1,
-  "citation": null,
-  "niveau": "silence",
-  "source": {
-   "url": "https://les-patriotes.fr/wp-content/uploads/2026/09/Projet-pour-la-France-2026-v2.pdf",
-   "consulte": "2026-11-16"
-  },
-  "recherche": {
-   "sujet": "",
-   "fichiers": 2,
-   "caracteres": 82460
-  },
-  "note": "Ne remet pas en cause le statu quo : aucune mention dans son programme complet. Ce n'est pas une position déclarée.",
-  "statut": "valide"
- },
- {
-  "question": "q30",
-  "candidat": "retailleau",
-  "score": 1,
-  "citation": null,
-  "niveau": "silence",
-  "source": {
-   "url": "https://republicains.fr/nos-propositions/",
-   "consulte": "2026-11-16"
-  },
-  "recherche": {
-   "sujet": "",
-   "fichiers": 11,
-   "caracteres": 522050
-  },
-  "note": "Ne remet pas en cause le statu quo : aucune mention dans son programme complet. Ce n'est pas une position déclarée.",
-  "statut": "valide"
- },
- {
-  "question": "q37",
-  "candidat": "attal",
-  "score": 1,
-  "citation": null,
-  "niveau": "silence",
-  "source": {
-   "url": "https://attalpresident.fr/programme",
-   "consulte": "2026-11-16"
-  },
-  "recherche": {
-   "sujet": "",
-   "fichiers": 121,
-   "caracteres": 238138
-  },
-  "note": "Ne remet pas en cause le statu quo : aucune mention dans son programme complet. Ce n'est pas une position déclarée.",
-  "statut": "valide"
- },
- {
-  "question": "q37",
-  "candidat": "mikolajczak",
-  "score": 1,
-  "citation": null,
-  "niveau": "silence",
-  "source": {
-   "url": "https://parti-equinoxe.fr/programme-2027/",
-   "consulte": "2026-11-16"
-  },
-  "recherche": {
-   "sujet": "",
-   "fichiers": 2,
-   "caracteres": 129363
-  },
-  "note": "Ne remet pas en cause le statu quo : aucune mention dans son programme complet. Ce n'est pas une position déclarée.",
-  "statut": "valide"
- },
- {
-  "question": "q37",
-  "candidat": "philippot",
-  "score": 1,
-  "citation": null,
-  "niveau": "silence",
-  "source": {
-   "url": "https://les-patriotes.fr/wp-content/uploads/2026/09/Projet-pour-la-France-2026-v2.pdf",
-   "consulte": "2026-11-16"
-  },
-  "recherche": {
-   "sujet": "",
-   "fichiers": 2,
-   "caracteres": 82460
-  },
-  "note": "Ne remet pas en cause le statu quo : aucune mention dans son programme complet. Ce n'est pas une position déclarée.",
-  "statut": "valide"
- },
- {
-  "question": "q37",
-  "candidat": "roussel",
-  "score": 1,
-  "citation": null,
-  "niveau": "silence",
-  "source": {
-   "url": "https://assets.nationbuilder.com/pcf/pages/42499/attachments/original/1784128307/document_1095_CommunisteS_40e_Congre%CC%80s.pdf",
-   "consulte": "2026-11-16"
-  },
-  "recherche": {
-   "sujet": "",
-   "fichiers": 1,
-   "caracteres": 243911
-  },
-  "note": "Ne remet pas en cause le statu quo : aucune mention dans son programme complet. Ce n'est pas une position déclarée.",
-  "statut": "valide"
- },
- {
-  "question": "q40",
-  "candidat": "attal",
-  "score": 1,
-  "citation": null,
-  "niveau": "silence",
-  "source": {
-   "url": "https://attalpresident.fr/programme",
-   "consulte": "2026-11-16"
-  },
-  "recherche": {
-   "sujet": "",
-   "fichiers": 121,
-   "caracteres": 238138
-  },
-  "note": "Ne remet pas en cause le statu quo : aucune mention dans son programme complet. Ce n'est pas une position déclarée.",
-  "statut": "valide"
- },
- {
-  "question": "q40",
-  "candidat": "branco",
-  "score": 1,
-  "citation": null,
-  "niveau": "silence",
-  "source": {
-   "url": "https://ruches.org/le-projet",
-   "consulte": "2026-11-16"
-  },
-  "recherche": {
-   "sujet": "",
-   "fichiers": 2,
-   "caracteres": 280867
-  },
-  "note": "Ne remet pas en cause le statu quo : aucune mention dans son programme complet. Ce n'est pas une position déclarée.",
-  "statut": "valide"
- },
- {
-  "question": "q40",
-  "candidat": "mikolajczak",
-  "score": 1,
-  "citation": null,
-  "niveau": "silence",
-  "source": {
-   "url": "https://parti-equinoxe.fr/programme-2027/",
-   "consulte": "2026-11-16"
-  },
-  "recherche": {
-   "sujet": "",
-   "fichiers": 2,
-   "caracteres": 129363
-  },
-  "note": "Ne remet pas en cause le statu quo : aucune mention dans son programme complet. Ce n'est pas une position déclarée.",
-  "statut": "valide"
- },
- {
-  "question": "q40",
-  "candidat": "philippe",
-  "score": 1,
-  "citation": null,
-  "niveau": "silence",
-  "source": {
-   "url": "https://www.edouardphilippe.fr/programme",
-   "consulte": "2026-11-16"
-  },
-  "recherche": {
-   "sujet": "",
-   "fichiers": 18,
-   "caracteres": 147763
-  },
-  "note": "Ne remet pas en cause le statu quo : aucune mention dans son programme complet. Ce n'est pas une position déclarée.",
-  "statut": "valide"
- },
- {
-  "question": "q40",
-  "candidat": "philippot",
-  "score": 1,
-  "citation": null,
-  "niveau": "silence",
-  "source": {
-   "url": "https://les-patriotes.fr/wp-content/uploads/2026/09/Projet-pour-la-France-2026-v2.pdf",
-   "consulte": "2026-11-16"
-  },
-  "recherche": {
-   "sujet": "",
-   "fichiers": 2,
-   "caracteres": 82460
-  },
-  "note": "Ne remet pas en cause le statu quo : aucune mention dans son programme complet. Ce n'est pas une position déclarée.",
-  "statut": "valide"
- },
- {
-  "question": "q40",
-  "candidat": "roussel",
-  "score": 1,
-  "citation": null,
-  "niveau": "silence",
-  "source": {
-   "url": "https://assets.nationbuilder.com/pcf/pages/42499/attachments/original/1784128307/document_1095_CommunisteS_40e_Congre%CC%80s.pdf",
-   "consulte": "2026-11-16"
-  },
-  "recherche": {
-   "sujet": "",
-   "fichiers": 1,
-   "caracteres": 243911
-  },
-  "note": "Ne remet pas en cause le statu quo : aucune mention dans son programme complet. Ce n'est pas une position déclarée.",
-  "statut": "valide"
- },
- {
-  "question": "q109",
-  "candidat": "attal",
-  "score": 1,
-  "citation": null,
-  "niveau": "silence",
-  "source": {
-   "url": "https://attalpresident.fr/programme",
-   "consulte": "2026-11-16"
-  },
-  "recherche": {
-   "sujet": "",
-   "fichiers": 121,
-   "caracteres": 238138
-  },
-  "note": "Ne remet pas en cause le statu quo : aucune mention dans son programme complet. Ce n'est pas une position déclarée.",
-  "statut": "valide"
- },
- {
-  "question": "q109",
-  "candidat": "branco",
-  "score": 1,
-  "citation": null,
-  "niveau": "silence",
-  "source": {
-   "url": "https://ruches.org/le-projet",
-   "consulte": "2026-11-16"
-  },
-  "recherche": {
-   "sujet": "",
-   "fichiers": 2,
-   "caracteres": 280867
-  },
-  "note": "Ne remet pas en cause le statu quo : aucune mention dans son programme complet. Ce n'est pas une position déclarée.",
-  "statut": "valide"
- },
- {
-  "question": "q109",
-  "candidat": "glucksmann",
-  "score": 1,
-  "citation": null,
-  "niveau": "silence",
-  "source": {
-   "url": "https://place-publique.eu/document/6J8wjk3EW8dBCLwKxa7J96/projet-placepublique-acte1.pdf",
-   "consulte": "2026-11-16"
-  },
-  "recherche": {
-   "sujet": "",
-   "fichiers": 3,
-   "caracteres": 124452
-  },
-  "note": "Ne remet pas en cause le statu quo : aucune mention dans son programme complet. Ce n'est pas une position déclarée.",
-  "statut": "valide"
- },
- {
-  "question": "q109",
-  "candidat": "lisnard",
-  "score": 1,
-  "citation": null,
-  "niveau": "silence",
-  "source": {
-   "url": "https://www.unenouvelleenergie.fr/notre-programme/",
-   "consulte": "2026-11-16"
-  },
-  "recherche": {
-   "sujet": "",
-   "fichiers": 14,
-   "caracteres": 239461
-  },
-  "note": "Ne remet pas en cause le statu quo : aucune mention dans son programme complet. Ce n'est pas une position déclarée.",
-  "statut": "valide"
- },
- {
-  "question": "q109",
-  "candidat": "mikolajczak",
-  "score": 1,
-  "citation": null,
-  "niveau": "silence",
-  "source": {
-   "url": "https://parti-equinoxe.fr/programme-2027/",
-   "consulte": "2026-11-16"
-  },
-  "recherche": {
-   "sujet": "",
-   "fichiers": 2,
-   "caracteres": 129363
-  },
-  "note": "Ne remet pas en cause le statu quo : aucune mention dans son programme complet. Ce n'est pas une position déclarée.",
-  "statut": "valide"
- },
- {
-  "question": "q109",
-  "candidat": "philippe",
-  "score": 1,
-  "citation": null,
-  "niveau": "silence",
-  "source": {
-   "url": "https://www.edouardphilippe.fr/programme",
-   "consulte": "2026-11-16"
-  },
-  "recherche": {
-   "sujet": "",
-   "fichiers": 18,
-   "caracteres": 147763
-  },
-  "note": "Ne remet pas en cause le statu quo : aucune mention dans son programme complet. Ce n'est pas une position déclarée.",
+  "note": "Contre-budget 2027 d'Équinoxe (novembre 2026), mesures d'urgence pour l'année 2027. Moins de remboursements ciblés, avec pour ligne rouge de « ne jamais faire payer les ménages modestes ».",
   "statut": "valide"
  }
 ]

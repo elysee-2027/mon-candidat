@@ -14,7 +14,7 @@ P=[
 ("q01","lisnard",-2,"supprimer l’IFI et le remplacer par une fiscalité foncière assise sur des valeurs vénales actualisées","programme",""),
 ("q01","philippe",-1,"Ne créer aucun nouvel impôt pendant cinq ans.","programme","Engagement général, sans mention explicite de l'impôt sur la fortune."),
 ("q02","attal",2,"Gabriel Attal demande au pays un effort de 150 milliards d'euros d'économies.","programme",""),
-("q02","philippe",2,"Ne pas remplacer 1 fonctionnaire sur 3","programme",""),
+("q02","philippe",2,"Réduire de 250 000 le nombre de postes de fonctionnaires sur le quinquennat, en ne remplaçant pas un fonctionnaire sur trois partant à la retraite dans les fonctions de bureau","programme",""),
 ("q02","nda",1,"Sur les 1 700 milliards d’euros formant la dépense publique, il est possible d’économiser 40 milliards par an au terme de 5 ans","programme",""),
 ("q02","zemmour",2,"S’attaquer aux gabegies de l’État qui gaspille votre argent.","programme","Tract de campagne d'octobre 2026, seul document programmatique publié."),
 ("q02","retailleau",1,"générant environ 13 milliards d’euros d’économies par an","programme","Chiffre portant sur la seule réforme de l'assurance chômage proposée par LR."),
@@ -33,7 +33,7 @@ P=[
 ("q04","ruffin",2,"Des mesures fortes, concrètes, comme le SMIC à 1 600€ ou la retraite à 60 ans, qui revalorisent le travail.","programme",""),
 ("q04","nda",2,"Augmenter le SMIC à 1600 euros net (98 euros supplémentaires par mois) en compensant cette hausse par une baisse proportionnelle des cotisations salariales pour ne pas pénaliser les entreprises.","programme",""),
 ("q04","lepen",0,"permettre aux entreprises d’augmenter les salaires de 10 % jusqu’à trois fois le SMIC, en les exonérant de l’augmentation des cotisations patronales pendant trois à cinq ans","programme","Autre voie : incitation aux hausses de salaires, sans montant de SMIC. Programme RN de 2024."),
-("q04","philippe",0,"Pour un salarié au SMIC, le passage à 37h constitue un gain de pouvoir d’achat de plus de 1 000 € par an.","programme","Autre voie : hausse du temps de travail, sans montant de SMIC."),
+("q04","philippe",0,"Pour un salarié au SMIC qui travaille deux heures de plus par semaine, le gain sera de plus de 1 000 € par an.","programme","Autre voie : hausse du temps de travail, sans montant de SMIC."),
 ("q05","attal",2,"Gabriel Attal veut sécuriser le programme de 14 EPR, avec une vraie capacité de construction en série et l'objectif d'atteindre un réacteur construit par an.","programme",""),
 ("q05","lepen",2,"Lancer le plan Marie Curie de relance du nucléaire (EPR, SMR, réacteurs à neutrons rapides)","programme","Programme RN de 2024."),
 ("q05","lisnard",2,"prolongation de la durée de vie des réacteurs jusqu’à 60 ans, construction d’EPR de nouvelle génération, déploiement de mini-réacteurs nucléaires","programme",""),
@@ -56,9 +56,9 @@ P=[
 ("q07","melenchon",-1,"Cela veut dire aussi la désobéissance aux règles bloquantes, chaque fois que cela sera nécessaire.","programme",""),
 ("q07","roussel",-1,"La construction capitaliste européenne, telle qu’elle est définie depuis sa création, depuis l’acte unique européen et dans les traités européens, est dans une situation de crise structurelle et d’impasse historique.","programme",""),
 ("q07","lisnard",-2,"la primauté du droit national en matière migratoire dans la Constitution afin de rendre inapplicables les décisions de la CJUE et de la CEDH contraires à l’intérêt national","programme","Limité à la matière migratoire."),
-("q07","nda",-2,"En finir avec cette Union Européenne technocratique et autoritaire pour reconstruire avec les États volontaires, une Europe des Nations libres","programme",""),
+("q07","nda",-2,"En finir avec cette Union européenne technocratique et autoritaire pour reconstruire avec les États volontaires une Europe des Nations libres","programme",""),
 ("q08","glucksmann",2,"Augmenter drastiquement l’aide militaire à l’Ukraine qui est notre première ligne de défense","programme",""),
-("q08","philippe",2,"Un soutien plein à l’Ukraine.","programme",""),
+("q08","philippe",2,"Soutenir pleinement l’Ukraine, qui a vocation à intégrer l’OTAN.","programme",""),
 ("q08","nda",-2,"Mettre fin aux aides à l’Ukraine (7 milliards d’euros par an en comptant les aides de la France et la quote-part des aides de l’UE dues par la France).","programme",""),
 ("q09","philippe",2,"il propose de diviser l’immigration par deux et d’instaurer une politique de quotas, pour que la France choisisse elle-même son immigration","programme",""),
 ("q09","attal",1,"L'immigration familiale doit être réduite au profit de l'immigration professionnelle, avec une « préférence travail » inscrite dans la Constitution et des quotas votés tous les deux ans par le Parlement.","programme","Réduction de l'immigration familiale, priorité à l'immigration de travail."),
@@ -76,10 +76,10 @@ P=[
 ("q11","lepen",2,"Mise en place des peines planchers pour les récidivistes, les atteintes aux personnes dépositaires d’une mission de services publics et le trafic de drogue","programme","Programme RN de 2024."),
 ("q11","lisnard",2,"rétablir les peines planchers pour les récidivistes","programme",""),
 ("q11","philippe",2,"Le rétablissement des peines planchers.","programme",""),
-("q11","nda",1,"Instaurer des peines planchers d’une implacable sévérité pour ceux qui violent les lois de la République et pratiquent des violences psychologiques, comme le mariage forcé ou la polygamie.","programme","Champ limité à certaines infractions."),
+("q11","nda",1,"Instaurer des peines plancher d’une implacable sévérité pour ceux qui violent les lois de la République et pratiquent des violences psychologiques, comme le mariage forcé ou la polygamie.","programme","Champ limité à certaines infractions."),
 ("q12","lepen",2,"Lancer enfin la construction effective des places de prison dont la France a besoin","programme","Programme RN de 2024."),
 ("q12","lisnard",2,"par l’augmentation des places de prison et par le recours plus effectif des peines alternatives à la prison","programme",""),
-("q12","philippe",2,"Une loi d’accélération de la construction de prisons.","programme",""),
+("q12","philippe",2,"Construire 30 000 places de prison pour les peines courtes, avec une loi d’accélération des prisons.","programme",""),
 ("q12","melenchon",-2,"Sortir de la logique du tout carcéral, respecter la dignité et les droits des personnes privées de liberté","programme",""),
 ("q12","glucksmann",-1,"Lutter contre la surpopulation carcérale en adaptant les peines aux profils des détenus, en investissant dans des prisons rénovées et dignes","programme",""),
 ("q12","roussel",-1,"construire des alternatives à un système carcéral aujourd’hui marqué par l’inhumanité et l’inefficacité","programme",""),
@@ -135,7 +135,7 @@ P=[
 ("q23","melenchon",2,"Se retirer immédiatement du commandement intégré de l’OTAN puis, par étapes, de l’organisation elle-même","programme",""),
 ("q23","roussel",2,"Par la sortie immédiate de l’OTAN, première étape vers sa dissolution","programme",""),
 ("q24","attal",2,"Créer un dôme de fer européen contre les missiles et les drones","programme",""),
-("q24","philippe",2,"Des armements « made in Europe » : au moins 1 % de la richesse nationale des pays européens de l’OTAN consacrée à des équipements fabriqués en Europe.","programme",""),
+("q24","philippe",2,"Des armements « made in Europe » : au moins 1 % de la richesse nationale des pays de l’Union européenne consacré à des équipements fabriqués en Europe, grâce à une vraie préférence européenne en matière d’armements.","programme",""),
 ("q24","glucksmann",2,"Proposer à nos partenaires de l’UE d’étendre la dissuasion nucléaire française aux autres pays de l’Union européenne, en conservant la souveraineté française sur la décision d’emploi","programme",""),
 ("q25","melenchon",2,"Régulariser les travailleurs, étudiants, parents d’enfants scolarisés sans papiers","programme",""),
 ("q25","roussel",2,"la régularisation des travailleuses et travailleurs sans papiers comme des familles dont les enfants sont scolarisés sur le sol français","programme",""),
@@ -161,7 +161,7 @@ P=[
 ("q28","attal",2,"la suppression du juge de l'application des peines","programme","Mentionnée dans la mesure sur le recrutement de magistrats."),
 ("q28","nda",1,"Mettre fin aux aménagements de peine pour les multirécidivistes","programme","Limité aux multirécidivistes."),
 ("q29","nda",2,"Rétablir un service national d’une durée de trois mois, incluant le passage du permis de conduire financé par l’État","programme",""),
-("q29","philippe",0,"Un service militaire volontaire de 50 000 jeunes par an et un objectif de 250 000 réservistes.","programme","Service volontaire, non obligatoire."),
+("q29","philippe",2,"Le rétablissement d’un service national obligatoire et universel, avec le choix entre une option militaire et plusieurs options civiles, et 250 000 réservistes.","programme","Programme mis à jour le 18 novembre 2026 : le service volontaire devient obligatoire et universel."),
 ("q29","melenchon",-1,"Le service national universel (SNU), mis en place par Emmanuel Macron, a été aussi coûteux qu’inutile.","programme","Le même passage propose une « conscription écologique »."),
 ("q30","melenchon",2,"refuser la gestation pour autrui (GPA)","programme",""),
 ("q30","nda",2,"Refuser catégoriquement la gestation pour autrui (GPA).","programme",""),
@@ -316,14 +316,14 @@ P=[
 ("q51","philippot",2,"Revaloriser la voie professionnelle et en finir avec le collège unique.","programme","Projet pour la France des Patriotes (2026)."),
 ("q15","mikolajczak",1,"L’Assemblée nationale associe représentation proportionnelle des forces politiques et ancrage territorial, grâce à un scrutin mixte.","programme","Programme synthétique d'Équinoxe (novembre 2026). Scrutin mixte."),
 ("q16","mikolajczak",1,"référendums d’initiative citoyenne, conventions citoyennes délibératives ou renforcement du référendum d’initiative partagée","programme","Programme synthétique d'Équinoxe (novembre 2026). Plusieurs pistes, sans choix arrêté."),
-("q34","mikolajczak",1,"Un protectionnisme stratégique est appliqué par de nombreux États et permet de garder un contrôle souverain","programme","Programme synthétique d'Équinoxe (novembre 2026)."),
+("q34","mikolajczak",2,"des prix minimum d’importation sont instaurés grâce à des droits de douane calés sur les coûts de production européens","programme","Programme synthétique d'Équinoxe (novembre 2026). Défense commerciale européenne plus réactive et clauses de sauvegarde."),
 ("q39","mikolajczak",2,"Les dérogations d’urgence accordées actuellement cessent","programme","Programme synthétique d'Équinoxe (novembre 2026). Fin des dérogations à l'interdiction de pesticides."),
 ("q54","mikolajczak",2,"Le nouvel échelon de proximité qui remplace le département et les intercommunalités.","programme","Programme synthétique d'Équinoxe (novembre 2026)."),
 ("q55","mikolajczak",2,"La présidence de la République fera l’objet d’un mandat unique de sept ans.","programme","Programme synthétique d'Équinoxe (novembre 2026)."),
 ("q01","branco",2,"Rétablissement de l’ISF avec un mécanisme de précompte sur les droits de succession.","programme","Projet des Ruches (Juan Branco)."),
 ("q02","branco",1,"Baisse des prélèvements obligatoires et des dépenses publiques","programme","Projet des Ruches (Juan Branco)."),
-("q04","branco",0,"Déconcentration du SMIC, avec réhaussement du seuil minimal national à 1500 euros net.","programme","Projet des Ruches (Juan Branco). Hausse limitée à 1 500 euros net."),
-("q07","branco",-1,"Sortie de l’Union Européenne, de l’euro, du Conseil de l’Europe et/ou de l’espace Schengen.","programme","Projet des Ruches (Juan Branco). Proposé par référendum."),
+("q04","branco",0,"Déconcentration du SMIC, avec rehaussement du seuil minimal national à 1500 euros net.","programme","Projet des Ruches (Juan Branco). Hausse limitée à 1 500 euros net."),
+("q07","branco",-1,"Sortie de l’Union européenne, de l’euro, du Conseil de l’Europe et/ou de l’espace Schengen.","programme","Projet des Ruches (Juan Branco). Proposé par référendum."),
 ("q08","branco",-2,"Arrêt des livraisons d’armes à l’Ukraine.","programme","Projet des Ruches (Juan Branco)."),
 ("q16","branco",2,"Création d’un RIC en toutes matières.","programme","Projet des Ruches (Juan Branco)."),
 ("q18","branco",1,"Fin des DMTG pour 90% des foyers fiscaux.","programme","Projet des Ruches (Juan Branco). Suppression des droits sur les transmissions pour 90 % des foyers, ISF rétabli par ailleurs."),
@@ -333,7 +333,7 @@ P=[
 ("q31","branco",2,"Abrogation des articles 49.3 et assimilés de la Constitution.","programme","Projet des Ruches (Juan Branco)."),
 ("q34","branco",1,"Blocage de négociations de traités de libre-échange.","programme","Projet des Ruches (Juan Branco)."),
 ("q39","branco",2,"Interdiction à horizon quinquennal des pesticides CMR de catégorie","programme","Projet des Ruches (Juan Branco)."),
-("q43","branco",1,"Sortie de l’Union Européenne, de l’euro, du Conseil de l’Europe et/ou de l’espace Schengen.","programme","Projet des Ruches (Juan Branco). Proposé par référendum."),
+("q43","branco",1,"Sortie de l’Union européenne, de l’euro, du Conseil de l’Europe et/ou de l’espace Schengen.","programme","Projet des Ruches (Juan Branco). Proposé par référendum."),
 ("q48","branco",-2,"accompagnée d’une dépénalisation de l’usage de toute drogue","programme","Projet des Ruches (Juan Branco)."),
 ("q53","branco",-2,"mettant fin à la décentralisation, renforçant la déconcentration","programme","Projet des Ruches (Juan Branco)."),
 ("q54","branco",2,"Suppression des régions et déconcentration des services de l’État","programme","Projet des Ruches (Juan Branco)."),
@@ -368,7 +368,7 @@ P=[
 ("q57","ruffin",2,"le conditionnement des aides et commandes publiques à des empreintes écologiques minimales","programme",""),
 ("q57","glucksmann",1,"de l’absence de conditionnement des aides publiques aux entreprises","programme","Critique de l'absence de conditions."),
 ("q57","kazib",2,"Suppression des aides publiques aux grandes entreprises.","programme","Va au-delà : suppression pour les grandes entreprises."),
-("q57","mikolajczak",1,"ne sont pas suffisamment efficaces ni fléchés vers la robustesse de notre économie","programme","Programme synthétique d'Équinoxe."),
+("q57","mikolajczak",2,"L’octroi d’aides publiques aux entreprises est soumis à des conditions ex ante (absence de condamnations pour atteintes à l’environnement, fraude fiscale, activités en France, etc.) et ex post pour les aides ciblées (atteinte des objectifs de création d’emploi, maintien d’une activité, dépôt de brevet, etc.)","programme","Programme synthétique d'Équinoxe (novembre 2026)."),
 ("q58","glucksmann",2,"Mise en place d’un mécanisme automatique de taxation des superprofits des multinationales et des profiteurs de guerre.","programme",""),
 ("q58","ruffin",2,"Mise en place d’une taxe de 4% sur les dividendes des entreprises pour financer la transition écologique","programme",""),
 ("q58","melenchon",1,"Interdire aux entreprises de distribuer un montant de dividendes supérieur à leurs bénéfices de l’année","programme","Plafonnement des dividendes plutôt que taxation."),
@@ -398,7 +398,7 @@ P=[
 ("q65","glucksmann",-2,"Refuser les méga-bassines au profit de solutions locales","programme",""),
 ("q65","melenchon",-2,"en instaurant un moratoire immédiat sur les méga-bassines","programme",""),
 ("q66","philippot",2,"La sortie de l’euro et l’instauration d’une nouvelle monnaie nationale est une condition absolue de notre bonne santé économique.","programme","Projet pour la France des Patriotes (2026)."),
-("q66","branco",1,"Sortie de l’Union Européenne, de l’euro, du Conseil de l’Europe et/ou de l’espace Schengen.","programme","Proposé par référendum."),
+("q66","branco",1,"Sortie de l’Union européenne, de l’euro, du Conseil de l’Europe et/ou de l’espace Schengen.","programme","Proposé par référendum."),
 ("q66","lisnard",-1,"Nous n’avons pas vocation à sortir de l’Europe.","candidat","Discours de Bayeux du 17 juin 2026 ; vise l'Union européenne en général."),
 ("q67","glucksmann",2,"Proposer à nos partenaires de l’UE d’étendre la dissuasion nucléaire française aux autres pays de l’Union européenne","programme",""),
 ("q67","lepen",-2,"Préserver la souveraineté pleine et entière sur notre dissuasion nucléaire","programme","Programme RN de 2024."),
@@ -480,7 +480,7 @@ P=[
 ("q88","melenchon",2,"un volet climatique visant à taxer les gros pollueurs","programme",""),
 ("q88","glucksmann",2,"taxation des plus gros pollueurs individuels (jets privés","programme",""),
 ("q88","tondelier",2,"un ISF climatique","programme","Projet des Écologistes, cité par l'AFP.","AFP, via La Gazette France"),
-("q89","philippe",2,"Créer un prix du carbone aux frontières européennes.","programme",""),
+("q89","philippe",2,"Renforcer le prix du carbone aux frontières européennes.","programme",""),
 ("q89","retailleau",2,"le mécanisme d’ajustement carbone aux frontières sera renforcé et étendu aux produits transformés","programme",""),
 ("q89","mikolajczak",2,"une taxation douanière selon leur empreinte carbone, en cohérence avec le mécanisme d’ajustement carbone aux frontières","programme","Programme synthétique d'Équinoxe."),
 ("q90","philippot",2,"Quitter le marché européen de l’électricité.","programme","Projet pour la France des Patriotes (2026)."),
@@ -533,7 +533,7 @@ P=[
 ("q104","kazib",-2,"Pas un euro pour la guerre","programme","Premières mesures de campagne."),
 ("q105","kazib",2,"Retrait des troupes françaises à l’étranger.","programme","Premières mesures de campagne."),
 ("q105","roussel",2,"Le PCF défend le retrait des bases militaires","programme","Texte du 40e congrès du PCF."),
-("q105","branco",1,"Achèvement du redéploiement de la présence militaire française sur le continent Africain.","programme","Redéploiement en Afrique plutôt que retrait général."),
+("q105","branco",1,"Achèvement du redéploiement de la présence militaire française sur le continent africain.","programme","Redéploiement en Afrique plutôt que retrait général."),
 ("q106","philippot",2,"les sanctions contre la Russie, qui se sont retournées contre nous","programme","Projet pour la France des Patriotes (2026)."),
 ("q106","nda",2,"nous réautoriserons les importations de gaz russe parce qu’il est bon marché","programme",""),
 ("q106","glucksmann",-1,"la guerre hybride que Vladimir Poutine et d’autres dictateurs mènent contre nos démocraties","programme","Position de fermeté face à la Russie."),
@@ -555,13 +555,13 @@ P=[
 ("q111","attal",-1,"Renforcer la PAC","programme",""),
 ("q111","glucksmann",-1,"Réformer la PAC pour soutenir l’emploi et le revenu agricole","programme",""),
 ("q112","lepen",2,"favoriser une préférence européenne dans les achats militaires effectués par les États européens","programme","Programme RN de 2024."),
-("q112","nda",2,"Conditionner la préférence européenne systématique dans les appels d’offres et contrats d’équipement lancés en matière militaire par les états européens.","programme",""),
-("q112","philippe",2,"Des armements « made in Europe » : au moins 1 % de la richesse nationale des pays européens de l’OTAN consacrée à des équipements fabriqués en Europe.","programme",""),
+("q112","nda",2,"Conditionner la préférence européenne systématique dans les appels d’offres et contrats d’équipement lancés en matière militaire par les États européens.","programme",""),
+("q112","philippe",2,"Des armements « made in Europe » : au moins 1 % de la richesse nationale des pays de l’Union européenne consacré à des équipements fabriqués en Europe, grâce à une vraie préférence européenne en matière d’armements.","programme",""),
 ("q112","attal",2,"Une préférence européenne dans la commande publique de défense","programme",""),
 ("q112","glucksmann",2,"réservant les investissements européens aux productions européennes (EDIP)","programme",""),
 ("q113","glucksmann",2,"nous ne pouvons plus compter sur le parapluie américain et que nous devons assurer nous-mêmes notre propre sécurité","programme",""),
 ("q113","attal",1,"Le parapluie américain s'effrite et les États-Unis tournent progressivement le dos à l'Europe.","programme","Constat à l'appui d'un « dôme de fer » européen."),
-("q114","philippe",2,"Un service militaire volontaire de 50 000 jeunes par an et un objectif de 250 000 réservistes.","programme",""),
+("q114","philippe",2,"Le rétablissement d’un service national obligatoire et universel, avec le choix entre une option militaire et plusieurs options civiles, et 250 000 réservistes.","programme",""),
 ("q114","nda",2,"Transformer la réserve opérationnelle en une véritable garde nationale de 100 000 réservistes.","programme",""),
 ("q114","melenchon",1,"Créer une garde nationale et régionale sous commandement civil","programme","Sous commandement civil, avec abrogation du service militaire volontaire."),
 ("q115","branco",2,"accompagnée d’une dépénalisation de l’usage de toute drogue","programme",""),
@@ -590,7 +590,7 @@ P=[
 ("q122","roussel",2,"l’extinction progressive du Concordat en Alsace-Moselle pour mettre fin au financement de certains cultes par l’argent public","programme","Texte du 40e congrès du PCF."),
 ("q122","branco",0,"Confirmation de la loi sur la laïcité ou établissement d’un régime concordataire.","programme","Choix renvoyé à un référendum d'une assemblée constituante."),
 ("q123","retailleau",2,"La neutralité de la loi de 2004 sera étendue aux accompagnateurs des sorties scolaires","programme","Livret École des Républicains."),
-("q124","nda",2,"Conditionner l’ouverture d’une mosquée à la signature du Serment de fidélité à la République Française par l’imam et le président de l’association cultuelle.","programme",""),
+("q124","nda",2,"Conditionner l’ouverture d’une mosquée à la signature du Serment de fidélité à la République française par l’imam et le président de l’association cultuelle.","programme",""),
 ("q125","lepen",2,"Marine Le Pen propose de baisser la TVA sur les carburants de 20 % à 5,5 %","candidat","Proposition reprise par Sud Radio.","Sud Radio, 16 septembre 2026"),
 ("q125","retailleau",2,"en supprimant les certificats d’économies d’énergie (CEE)","candidat","Baisse de 15 à 17 centimes par litre par suppression des CEE.","Sud Radio, 16 septembre 2026"),
 ("q125","lisnard",2,"Cette mesure est aussi défendue par David Lisnard.","candidat","Suppression des certificats d'économies d'énergie.","Sud Radio, 16 septembre 2026"),
@@ -601,7 +601,7 @@ P=[
 ("q125","melenchon",-1,"Il estime que la solution se trouve dans le blocage des prix à 1,70 euro par litre.","candidat","Préconise un blocage des prix plutôt qu'une baisse des taxes.","Sud Radio, 16 septembre 2026"),
 ("q126","lepen",2,"Mais financièrement, nous ne pouvons plus","candidat","Formation et matériel militaires maintenus, selon la même déclaration.","DH (dépêche AFP), 19 septembre 2026"),
 ("q126","attal",-2,"ne ferait qu'empirer la domination, et donc la menace, de la Russie","candidat","Réaction à la proposition du RN de « couper le robinet ».","DH (dépêche AFP), 19 septembre 2026"),
-("q126","philippe",-2,"Un soutien plein à l’Ukraine.","programme",""),
+("q126","philippe",-2,"Soutenir pleinement l’Ukraine, qui a vocation à intégrer l’OTAN.","programme",""),
 ("q126","glucksmann",-2,"Augmenter drastiquement l’aide militaire à l’Ukraine","programme",""),
 ("q126","nda",1,"Mettre fin aux aides à l’Ukraine (7 milliards d’euros par an en comptant les aides de la France et la quote-part des aides de l’UE dues par la France).","programme","Va plus loin : fin de toutes les aides."),
 ("q126","philippot",1,"Couper les financements de la guerre en Ukraine, qui disparaissent dans la corruption.","programme","Projet pour la France des Patriotes (2026). Va plus loin : fin de tous les financements."),
@@ -619,7 +619,7 @@ P=[
 # --- v1.10 : sujets très clivants, même avec peu de positions identifiées
 ("q129","nda",2,"Sortir de l’Union européenne pour rapatrier nos compétences au niveau national","programme",""),
 ("q129","philippot",2,"La France doit retrouver sa souveraineté nationale en quittant toutes les instances supranationales : UE, Euro, Schengen, CEDH, OTAN, OMS.","programme","Le Frexit est présenté comme la clé de voûte du projet."),
-("q129","branco",1,"Référendums sur l’appartenance à l’Union Européenne et à l’euro","programme","Propose de soumettre la sortie à référendum, sans la proposer lui-même."),
+("q129","branco",1,"Référendums sur l’appartenance à l’Union européenne et à l’euro","programme","Propose de soumettre la sortie à référendum, sans la proposer lui-même."),
 ("q129","egger",0,"si les Français décident que la France doit quitter l’Union européenne, ce qui est leur droit, le président respectera leur volonté et négociera la sortie dans leur intérêt","programme","Ne prend pas position sur la sortie ; s'engage à respecter un vote."),
 ("q130","nda",1,"soumettre à référendum le rétablissement de la peine de mort pour les meurtres d’enfants","programme","Rétablissement soumis à référendum et limité aux meurtres d'enfants."),
 ("q131","nda",2,"Instaurer une peine de perpétuité réelle et non modifiable","programme",""),
@@ -644,9 +644,60 @@ P=[
 ("q137","branco",1,"Reprise des instructions individuelles et publication quinquennale de celles-ci","programme","Instructions rétablies, avec publication différée."),
 ("q138","melenchon",2,"Collectiviser les EHPAD privés à but lucratif et les confier à des associations, coopératives, etc.","programme",""),
 ("q138","branco",2,"Étatisation progressive des EHPAD, MAS, FAM","programme",""),
+# Programme d'Édouard Philippe mis à jour le 18 novembre 2026 : positions explicites qui remplacent des déductions du silence (veille du 3 décembre 2026)
+("q36","philippe",1,"En cas d’échec, toute nouvelle installation dans les territoires où les médecins sont nombreux sera conditionnée au départ d’un confrère","programme","Seulement si un an de négociation avec les médecins n'aboutit pas."),
+("q40","philippe",-1,"Édouard Philippe veut un moratoire sur les paliers de la RE2020 et un moratoire sur l’interdiction de location des passoires thermiques pendant la durée du quinquennat.","programme","Moratoire pendant le quinquennat, sans suppression."),
+("q83","philippe",-1,"Il propose un prélèvement forfaitaire unique sur les revenus de la location longue durée, dans le neuf comme dans l’ancien","programme","Étend le prélèvement forfaitaire aux loyers, ce qui suppose de le maintenir sur les revenus du capital."),
+("q85","philippe",-1,"Édouard Philippe ne propose ni déremboursement général, ni hausse du reste à charge.","programme","Ni remboursement intégral, ni déremboursement."),
+("q94","philippe",1,"Sans revenir sur le droit du sol, Édouard Philippe veut que l’acquisition de la nationalité française ne soit plus jamais automatique.","programme","Fin de l'acquisition automatique, droit du sol maintenu."),
+# Programme de Gabriel Attal enrichi (fiches mesures) : positions explicites qui remplacent des déductions du silence (veille du 3 décembre 2026)
+("q25","attal",-1,"Gabriel Attal veut renforcer la coordination au sein de l'espace Schengen, pour qu'aucun État membre ne puisse plus décider seul de régularisations massives.","programme","Contre les régularisations massives décidées par un seul État ; rien sur les régularisations au cas par cas."),
+("q27","attal",1,"Gabriel Attal veut atténuer l'excuse de minorité pour les actes les plus graves et les récidives.","programme","Atténuation de l'excuse de minorité, sans abaissement de l'âge de la majorité pénale."),
+("q65","attal",1,"Soutenir les petites retenues d'eau agricoles","programme","Petites retenues d'eau ; rien sur les méga-bassines."),
+("q66","attal",-2,"Avec l'UE, nous avons fait le marché unique. Avec l'euro, la monnaie unique. Ce que je vous propose aujourd'hui, c'est de faire une économie unique","programme","Veut approfondir l'intégration économique européenne."),
+("q81","attal",1,"Gabriel Attal veut porter l'effort à 200 milliards d'euros, partagés à égalité entre financement public et privé.","programme","Plan France 2040 pour l'intelligence artificielle : investissement public et privé dans un cadre planifié."),
+# Question d'actualité q139 (revalorisation des pensions, budget 2027) : positions tirées des programmes (veille du 3 décembre 2026)
+("q139","nda",2,"Indexer les retraites à minima sur l’inflation pour augmenter les retraites chaque année de manière juste","programme",""),
+("q139","arthaud",2,"Nous devons imposer une augmentation massive des salaires, des allocations et des pensions et leur indexation sur la hausse des prix","programme",""),
+("q139","attal",-1,"année blanche en 2028 avec les petites retraites protégées","programme","Gel des pensions en 2028, petites retraites exclues."),
+# Question d'actualité q140 (reconnaissance faciale, débat sur l'IA du 4 décembre 2026) (veille du 7 décembre 2026)
+("q140","retailleau",1,"Bruno Retailleau et Marine Le Pen se sont retrouvés sur la reconnaissance faciale, qu'ils veulent davantage utiliser pour la sécurité.","candidat","Débat BFMTV du 4 décembre 2026. Son programme sur l'IA exclut la reconnaissance faciale en temps réel dans l'espace public à des fins de surveillance de masse.","Clubic, 5 décembre 2026"),
+("q140","lepen",1,"Bruno Retailleau et Marine Le Pen se sont retrouvés sur la reconnaissance faciale, qu'ils veulent davantage utiliser pour la sécurité.","candidat","Débat BFMTV du 4 décembre 2026.","Clubic, 5 décembre 2026"),
+("q140","philippe",1,"Édouard Philippe l’envisage dans le cadre de l’état d’urgence contre le narcotrafic et en cas d’émeutes, donc seulement dans les zones les plus touchées et pour une durée limitée.","programme","Usage ciblé, limité dans l'espace et dans le temps."),
+("q140","melenchon",-2,"Interdire la reconnaissance faciale et les dispositifs de « techno­police » reposant sur une surveillance biométrique généralisée dans les espaces publics, incompatibles avec les libertés publiques et le respect de la vie privée","programme",""),
+# Antoine Mikolajczak : positions complétées le 8 décembre 2026 (version 1.65), à partir du programme synthétique et du contre-budget 2027
+("q103","mikolajczak",2,"Le Sénat est composé de représentants tirés au sort parmi les élus locaux","programme","Programme synthétique d'Équinoxe (novembre 2026). Sénat « libéré des dynamiques partisanes »."),
+("q137","mikolajczak",-2,"les magistrats du parquet seront complètement indépendants du ministère de la Justice","programme","Programme synthétique d'Équinoxe (novembre 2026)."),
+("q53","mikolajczak",2,"Cela passe par un transfert réel de pouvoirs et de budgets vers les territoires","programme","Programme synthétique d'Équinoxe (novembre 2026). Dotations de l'État fondues en une dotation unique, libre d'emploi."),
+("q36","mikolajczak",2,"Dans chaque territoire, les installations de médecins libéraux sont conditionnées aux besoins prioritaires","programme","Programme synthétique d'Équinoxe (novembre 2026). Zonage des besoins par bassin de vie et par spécialité."),
+("q81","mikolajczak",1,"Une stratégie de relocalisation & maintien industriel est établie pour nos secteurs les plus stratégiques","programme","Programme synthétique d'Équinoxe (novembre 2026). Avec une Chambre citoyenne qui fixe les orientations écologiques ; le programme précise que « la liberté d'entreprendre est préservée »."),
+("q82","mikolajczak",1,"Moins de normes mais des normes plus stables, coercitives et alignées avec nos besoins.","programme","Programme synthétique d'Équinoxe (novembre 2026). Codes simplifiés « tout en préservant leurs objectifs fondamentaux » ; rien sur les règles qui vont au-delà du droit européen."),
+("q88","mikolajczak",1,"les plus grands consommateurs de carbone sont contributeurs nets","programme","Programme synthétique d'Équinoxe (novembre 2026). Par une taxe carbone dont 80 % sont reversés aux ménages, pas par un impôt sur les patrimoines ou les jets privés."),
+("q125","mikolajczak",-2,"Les énergies fossiles sont taxées selon leurs émissions de gaz à effet de serre, quel que soit leur utilisateur ou utilisatrice (entreprise, particulier, collectivité, etc.). Cela concerne le carburant, le fioul et le gaz","programme","Programme synthétique d'Équinoxe (novembre 2026). Taxe carbone d'au moins 100 euros la tonne en 2030, reversée aux ménages sous forme de revenu carbone."),
+("q112","mikolajczak",1,"La commande publique française et européenne privilégie la souveraineté, en particulier pour la défense","programme","Programme synthétique d'Équinoxe (novembre 2026). Préférence de souveraineté dans la commande publique, sans engagement chiffré sur les achats d'armement."),
+("q01","mikolajczak",2,"Nous rétablissons un ISF sur le patrimoine non professionnel, selon le barème d’avant 2018.","programme","Contre-budget 2027 d'Équinoxe (novembre 2026), mesures d'urgence pour l'année 2027. S'y ajoute une contribution de 0,3 % sur le patrimoine professionnel des très grandes fortunes."),
+("q18","mikolajczak",-2,"Taxer les grands héritages : +9,5 Mds d’euros (Équinoxe). Quatre réformes concernent les transmissions les plus élevées.","programme","Contre-budget 2027 d'Équinoxe (novembre 2026), mesures d'urgence pour l'année 2027."),
+("q41","mikolajczak",2,"une taxe sur les billets d’avion selon la classe et la distance, avec une exception pour l’outre-mer. Nous appliquerons aussi le taux normal de TVA aux billets.","programme","Contre-budget 2027 d'Équinoxe (novembre 2026), mesures d'urgence pour l'année 2027. « Mettre fin à l'exception fiscale aérienne »."),
+("q139","mikolajczak",-2,"Cette baisse des pensions s’appliquera sur l’ensemble des retraites de base, des complémentaires et des droits dérivés dont le montant total est supérieur à 1650€ net par mois.","programme","Contre-budget 2027 d'Équinoxe (novembre 2026), mesures d'urgence pour l'année 2027. Pensions indexées sur l'inflation jusqu'à 1 650 euros nets, en baisse progressive au-delà."),
+("q05","mikolajczak",2,"nous prêtons deux milliards d’euros à EDF pour les EPR2 et apportons 0,3 milliard aux petits réacteurs modulaires","programme","Contre-budget 2027 d'Équinoxe (novembre 2026), mesures d'urgence pour l'année 2027."),
+("q134","mikolajczak",-2,"nous prêtons deux milliards d’euros à EDF pour les EPR2 et apportons 0,3 milliard aux petits réacteurs modulaires","programme","Contre-budget 2027 d'Équinoxe (novembre 2026), mesures d'urgence pour l'année 2027. Finance de nouveaux réacteurs."),
+("q06","mikolajczak",1,"nous soutenons le solaire et l’éolien (0,8)","programme","Contre-budget 2027 d'Équinoxe (novembre 2026), mesures d'urgence pour l'année 2027. Avec 0,5 milliard de prêts à l'éolien et au solaire, à côté du nucléaire."),
+("q45","mikolajczak",-1,"0,4 milliard d’euros d’économies du PLF n’ont pas été repris dans notre contre-budget : 0,2 portant sur l’écologie et 0,2 sur l’aide médicale de l’État.","programme","Contre-budget 2027 d'Équinoxe (novembre 2026), mesures d'urgence pour l'année 2027. Refuse les économies sur l'aide médicale d'État prévues par le projet de budget du gouvernement."),
+("q98","mikolajczak",1,"en réduisant les dotations aux établissements privés sous contrat ne respectant pas la mixité obligatoire","programme","Contre-budget 2027 d'Équinoxe (novembre 2026), mesures d'urgence pour l'année 2027. Baisse limitée aux établissements qui ne respectent pas la mixité obligatoire."),
+("q20","mikolajczak",1,"Nous plafonnons le salaire de référence à environ 2,5 plafonds de la Sécurité sociale : l’allocation maximale passe de 8 000€ à 5 600€ par mois.","programme","Contre-budget 2027 d'Équinoxe (novembre 2026), mesures d'urgence pour l'année 2027. Durcissement limité aux plus hautes allocations."),
+("q128","mikolajczak",1,"Nous augmentons de 200€ net par mois (environ 250€ brut) les 366 000 enseignants du premier degré, public et privé sous contrat.","programme","Contre-budget 2027 d'Équinoxe (novembre 2026), mesures d'urgence pour l'année 2027. Hausse limitée aux enseignants du premier degré."),
+("q104","mikolajczak",1,"Notre contre-budget inclut l’augmentation des dépenses de défense prévue par la loi de programmation militaire de 6,4 milliards d’euros.","programme","Contre-budget 2027 d'Équinoxe (novembre 2026), mesures d'urgence pour l'année 2027. Reprend la hausse prévue, sans aller au-delà."),
+("q58","mikolajczak",1,"le prélèvement forfaitaire monte à 35% sur les dividendes exceptionnellement élevés","programme","Contre-budget 2027 d'Équinoxe (novembre 2026), mesures d'urgence pour l'année 2027. Aussi une contribution de 25 % sur la marge exceptionnelle des raffineurs en 2026. Mesures ciblées."),
+("q17","mikolajczak",1,"La contribution sociale de solidarité des sociétés (C3S) est un impôt sur le chiffre d’affaires, qui pèse sur les marges des entreprises industrielles. Nous passons son taux de 0,16% à 0,13% du chiffre d’affaires","programme","Contre-budget 2027 d'Équinoxe (novembre 2026), mesures d'urgence pour l'année 2027. Baisse d'un impôt de production, pour 1 milliard d'euros."),
+("q85","mikolajczak",-1,"la fin du remboursement des médicaments à service médical rendu (SMR) faible, un taux de remboursement ramené de 30% à 15% pour les SMR modérés et la fin de la prise en charge des cures thermales","programme","Contre-budget 2027 d'Équinoxe (novembre 2026), mesures d'urgence pour l'année 2027. Moins de remboursements ciblés, avec pour ligne rouge de « ne jamais faire payer les ménages modestes »."),
 ]
 # Candidats retirés tant que leur candidature n'est pas clairement déclarée (positions conservées ici pour un retour éventuel)
 EXCLUS={'bertrand','lassalle','ruffin'}
+# Positions modifiées après la relecture du 28 novembre 2026 : date de consultation propre ; apply_relecture.py ne leur applique pas
+# les décisions antérieures (elles repassent en relecture).
+CONSULTE={k:"2026-12-03" for k in [("q04","branco"), ("q07","branco"), ("q43","branco"), ("q66","branco"), ("q105","branco"), ("q129","branco"), ("q07","nda"), ("q11","nda"), ("q112","nda"), ("q02","philippe"), ("q04","philippe"), ("q08","philippe"), ("q126","philippe"), ("q12","philippe"), ("q24","philippe"), ("q112","philippe"), ("q89","philippe"), ("q29","philippe"), ("q114","philippe"), ("q36","philippe"), ("q40","philippe"), ("q83","philippe"), ("q85","philippe"), ("q94","philippe"), ("q25","attal"), ("q27","attal"), ("q65","attal"), ("q66","attal"), ("q81","attal"), ("q139","nda"), ("q139","arthaud"), ("q139","attal")]}
+CONSULTE.update({k:"2026-12-07" for k in [("q124","nda"), ("q140","retailleau"), ("q140","lepen"), ("q140","philippe"), ("q140","melenchon")]})
+CONSULTE.update({k:"2026-12-08" for k in [("q103","mikolajczak"), ("q137","mikolajczak"), ("q53","mikolajczak"), ("q36","mikolajczak"), ("q81","mikolajczak"), ("q82","mikolajczak"), ("q88","mikolajczak"), ("q125","mikolajczak"), ("q112","mikolajczak"), ("q01","mikolajczak"), ("q18","mikolajczak"), ("q41","mikolajczak"), ("q139","mikolajczak"), ("q05","mikolajczak"), ("q134","mikolajczak"), ("q06","mikolajczak"), ("q45","mikolajczak"), ("q98","mikolajczak"), ("q20","mikolajczak"), ("q128","mikolajczak"), ("q104","mikolajczak"), ("q58","mikolajczak"), ("q17","mikolajczak"), ("q85","mikolajczak"), ("q34","mikolajczak"), ("q57","mikolajczak")]})
 out=[];bad=0
 for row in P:
     q,c,s,quote,niv,note=row[:6]; media=row[6] if len(row)>6 else ''
@@ -656,7 +707,7 @@ for row in P:
         nb=norm(body); i=nb.find(nq)
         if i>=0: hit=(url,nb[i:i+len(nq)]); break
     if not hit: bad+=1; print("INTROUVABLE",q,c,quote[:70]); continue
-    out.append({"question":q,"candidat":c,"score":s,"citation":quote,"niveau":niv,"source":{"url":hit[0],"consulte":"2026-11-16"},"note":note,"statut":"propose"})
+    out.append({"question":q,"candidat":c,"score":s,"citation":quote,"niveau":niv,"source":{"url":hit[0],"consulte":CONSULTE.get((q,c),"2026-11-16")},"note":note,"statut":"propose"})
     if media: out[-1]["source"]["media"]=media
 # --- Positions déduites du silence (pilote v1.16)
 # Pour une question qui demande un CHANGEMENT (ex. quitter l'UE), un candidat dont le programme complet n'en parle nulle part
@@ -664,7 +715,8 @@ for row in P:
 # COMPLETS = candidats dont le texte du programme est complet dans le corpus (décision humaine). Ne jamais y mettre un
 # candidat dont on n'a qu'une brochure, un tract ou un programme thématique : le silence n'y prouve rien.
 import os, datetime, json as _json
-COMPLETS = {"nda","branco","philippot","retailleau","melenchon","roussel","lisnard","attal","philippe","glucksmann","mikolajczak"}
+# Retrait de Mikolajczak le 8 décembre 2026 (version 1.64) : programme synthétique, cinq déductions du silence rejetées en relecture.
+COMPLETS = {"nda","branco","philippot","retailleau","melenchon","roussel","lisnard","attal","philippe","glucksmann"}
 SILENCE = [
   ("q129", r"Frexit|quitter l.(?:Union européenne|UE)\b|sortir de l.(?:Union européenne|UE)\b|sortie de l.(?:Union européenne|UE)\b|article 50|retrait de l.(?:Union européenne|UE)\b|référendum sur (?:l.appartenance|la sortie)", "la sortie de l'Union européenne"),
 ]

@@ -206,7 +206,7 @@
   "id": "q25",
   "axe": "immigration",
   "sens": -1,
-  "enonce": "Les travailleurs sans papiers doivent pouvoir être régularisés.",
+  "enonce": "Les travailleurs sans papiers doivent être régularisés.",
   "contexte": "Aujourd'hui, la régularisation relève d'une décision du préfet, au cas par cas.",
   "serie": 3,
   "nature": "etabli",
@@ -1333,6 +1333,44 @@
   "theme": "Actualité",
   "serie": 18,
   "nature": "actuel"
+ },
+ {
+  "id": "q139",
+  "axe": null,
+  "sens": -1,
+  "enonce": "Toutes les pensions de retraite doivent être revalorisées chaque année au moins au niveau de l'inflation.",
+  "contexte": "Le projet de budget de la Sécurité sociale pour 2027 prévoyait de geler les pensions supérieures à 1 260 € par mois. Le Sénat a supprimé cette mesure dans la nuit du 16 au 17 novembre 2026, par 329 voix contre 0.",
+  "actualite": {
+   "depuis": "2026-11-17",
+   "jusqu_au": "2027-01-12",
+   "evenement": "Budget de la Sécurité sociale 2027 : le Sénat refuse le gel des pensions supérieures à 1 260 € par mois.",
+   "source": {
+    "titre": "Public Sénat, « Retraites : le Sénat vote l'indexation complète des pensions sur l'inflation en 2027 »",
+    "url": "https://www.publicsenat.fr/actualites/politique/retraites-le-senat-vote-lindexation-complete-des-pensions-sur-linflation-en-2027"
+   }
+  },
+  "nature": "actuel",
+  "theme": "Actualité",
+  "serie": 18
+ },
+ {
+  "id": "q140",
+  "axe": null,
+  "sens": 1,
+  "enonce": "La police doit pouvoir utiliser la reconnaissance faciale sur les caméras de surveillance de l'espace public.",
+  "contexte": "La loi interdit aujourd'hui la reconnaissance faciale sur les caméras de vidéosurveillance de l'espace public, y compris celles dites algorithmiques.",
+  "actualite": {
+   "depuis": "2026-12-04",
+   "jusqu_au": "2027-01-29",
+   "evenement": "Débat sur l'intelligence artificielle entre cinq candidats : désaccords sur la reconnaissance faciale.",
+   "source": {
+    "titre": "Clubic, « Quelle IA souveraine veulent les candidats à la présidentielle ? »",
+    "url": "https://www.clubic.com/actualite-642916-quelle-ia-souveraine-veulent-les-candidats-a-la-presidentielle.html"
+   }
+  },
+  "nature": "actuel",
+  "theme": "Actualité",
+  "serie": 18
  },
  {
   "id": "q129",
