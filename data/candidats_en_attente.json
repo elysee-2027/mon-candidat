@@ -34,5 +34,15 @@
   },
   "retrait": "Retrait annoncé le 21 novembre 2026 (« je prends acte de l'impasse » faute de primaire à gauche) ; ne soutient aucun candidat",
   "sourceRetrait": "https://www.letemps.ch/en/world/france/at-an-impasse-without-a-broad-left-wing-primary-francois-ruffin-pulls-out-of-the-race-for-the-elysee"
+ },
+ {
+  "id": "bouamrane",
+  "nom": "Karim Bouamrane",
+  "parti": "Parti socialiste",
+  "couleur": "#F06292",
+  "declaration": "Déclaré le 9 juin 2026",
+  "sourceDeclaration": "https://www.franceinfo.fr/elections/presidentielle/portraits-qui-sont-les-candidats-declares-a-l-election-presidentielle-de-2027_8208032.html",
+  "retrait": "Retrait annoncé le 3 décembre 2026 sur BFMTV et RMC ; soutient Raphaël Glucksmann, candidat investi par le Parti socialiste et Place publique",
+  "sourceRetrait": "https://lcp.fr/actualites/presidentielle-2027-karim-bouamrane-le-maire-ps-de-saint-ouen-retire-sa-candidature-et"
  }
 ]

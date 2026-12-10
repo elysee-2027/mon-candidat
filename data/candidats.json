@@ -60,14 +60,6 @@
   "sourceDeclaration": "https://www.franceinfo.fr/elections/presidentielle/portraits-qui-sont-les-candidats-declares-a-l-election-presidentielle-de-2027_8208032.html"
  },
  {
-  "id": "bouamrane",
-  "nom": "Karim Bouamrane",
-  "parti": "Parti socialiste",
-  "couleur": "#F06292",
-  "declaration": "Déclaré le 9 juin 2026",
-  "sourceDeclaration": "https://www.franceinfo.fr/elections/presidentielle/portraits-qui-sont-les-candidats-declares-a-l-election-presidentielle-de-2027_8208032.html"
- },
- {
   "id": "branco",
   "nom": "Juan Branco",
   "parti": "Les Ruches",
@@ -370,6 +362,10 @@
   "parti": "La France humaniste",
   "couleur": "#9B7EDE",
   "declaration": "Candidature officialisée le 20 novembre 2026",
-  "sourceDeclaration": "https://lcp.fr/actualites/presidentielle-2027-la-liste-des-candidats-declares-et-potentiels-444932"
+  "sourceDeclaration": "https://lcp.fr/actualites/presidentielle-2027-la-liste-des-candidats-declares-et-potentiels-444932",
+  "programme": {
+   "titre": "« Réussir à nouveau » : 258 propositions en 25 chapitres (20 novembre 2026)",
+   "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/"
+  }
  }
 ]

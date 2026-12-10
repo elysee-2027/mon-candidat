@@ -1456,5 +1456,19 @@
   "note": "Ne remet pas en cause le statu quo : aucune mention dans son programme complet. Ce n'est pas une position déclarée.",
   "statut": "valide",
   "motif": "Programme retiré de la liste des programmes complets le 8 décembre 2026 (version 1.64) : programme synthétique, le silence sur un sujet n'y vaut pas position."
+ },
+ {
+  "question": "q10",
+  "candidat": "villepin",
+  "score": -1,
+  "citation": "ni des préférences nationales qui changeraient le régime mais n’en ont pas, en réalité les moyens légaux",
+  "niveau": "programme",
+  "source": {
+   "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-2.html",
+   "consulte": "2026-12-10"
+  },
+  "note": "Programme « Réussir à nouveau », chapitre 2 : la préférence nationale est écartée comme impossible sans changer de régime.",
+  "statut": "propose",
+  "motif": ""
  }
 ]

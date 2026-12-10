@@ -1,8 +1,18 @@
 {
- "version": "1.66",
- "date": "2026-12-08",
- "statut": "Positions relues par l'éditeur le 8 décembre 2026",
+ "version": "1.68",
+ "date": "2026-12-10",
+ "statut": "Positions relues par l'éditeur le 10 décembre 2026, sauf 3 positions de Dominique de Villepin, en attente de relecture",
  "historique": [
+  {
+   "version": "1.68",
+   "date": "2026-12-10",
+   "resume": "Relecture des 45 positions de Dominique de Villepin : 32 validées, 9 corrigées (dont 8 relevées à +2 et la construction de places de prison ramenée à −1), 1 retirée (prestations sociales réservées aux Français), 3 encore en attente de relecture. Antoine Mikolajczak : deux positions relevées de +1 à +2 (q58, q81). David Lisnard : sa position déduite du silence sur la conditionnalité des aides aux entreprises passe à neutre."
+  },
+  {
+   "version": "1.67",
+   "date": "2026-12-10",
+   "resume": "Veille du 10 décembre 2026. Karim Bouamrane retiré de la liste : il a renoncé le 3 décembre et soutient Raphaël Glucksmann ; ses 2 positions sont retirées. 35 candidats. Dominique de Villepin : son programme « Réussir à nouveau » (258 propositions, publié le 20 novembre) est ajouté, avec 45 positions citées (impôt sur la fortune, nucléaire, vote à 16 ans, vote blanc, procureur indépendant de l'exécutif, soutien à l'Ukraine, nationalisation des autoroutes…). Ces 45 positions sont signalées en attente de relecture. Questions inchangées."
+  },
   {
    "version": "1.66",
    "date": "2026-12-08",

@@ -1,6 +1,6 @@
 {
  "version": 1,
- "exporte_le": "2026-12-08",
+ "exporte_le": "2026-12-10",
  "questions": {
   "q01": {
    "question": "ok",
@@ -48,6 +48,10 @@
     "mikolajczak": {
      "statut": "valide",
      "empreinte": "f38aa310"
+    },
+    "villepin": {
+     "statut": "valide",
+     "empreinte": "246b3289"
     }
    }
   },
@@ -100,6 +104,10 @@
     "riner": {
      "statut": "valide",
      "empreinte": "a6952eaf"
+    },
+    "villepin": {
+     "statut": "valide",
+     "empreinte": "e545c6f7"
     }
    }
   },
@@ -139,8 +147,7 @@
      "empreinte": "68dd170e"
     },
     "bouamrane": {
-     "statut": "valide",
-     "empreinte": "f670e955"
+     "statut": "valide"
     },
     "lepen": {
      "statut": "valide",
@@ -255,6 +262,10 @@
     "mikolajczak": {
      "statut": "valide",
      "empreinte": "aa0fe163"
+    },
+    "villepin": {
+     "statut": "valide",
+     "empreinte": "d9cf6098"
     }
    }
   },
@@ -292,6 +303,10 @@
     "mikolajczak": {
      "statut": "valide",
      "empreinte": "cd4af714"
+    },
+    "villepin": {
+     "statut": "valide",
+     "empreinte": "e41046ab"
     }
    }
   },
@@ -378,6 +393,10 @@
     "glucksmann": {
      "statut": "valide",
      "empreinte": "14accdb3"
+    },
+    "villepin": {
+     "statut": "valide",
+     "empreinte": "c4811d21"
     }
    }
   },
@@ -462,6 +481,10 @@
     "labib": {
      "statut": "valide",
      "empreinte": "646fc79d"
+    },
+    "villepin": {
+     "statut": "rejete",
+     "empreinte": "3d54ea49"
     }
    }
   },
@@ -565,6 +588,11 @@
     "glucksmann": {
      "statut": "valide",
      "empreinte": "99087dc7"
+    },
+    "villepin": {
+     "statut": "corrige",
+     "score": -1,
+     "empreinte": "41928c24"
     }
    }
   },
@@ -761,6 +789,10 @@
     "glucksmann": {
      "statut": "valide",
      "empreinte": "baeebcd0"
+    },
+    "villepin": {
+     "statut": "valide",
+     "empreinte": "ccfa9015"
     }
    }
   },
@@ -904,6 +936,10 @@
     "riner": {
      "statut": "valide",
      "empreinte": "72c42c11"
+    },
+    "villepin": {
+     "statut": "valide",
+     "empreinte": "cb9286cc"
     }
    }
   },
@@ -1101,6 +1137,10 @@
     "glucksmann": {
      "statut": "valide",
      "empreinte": "00cc30bb"
+    },
+    "villepin": {
+     "statut": "valide",
+     "empreinte": "dbc10beb"
     }
    }
   },
@@ -1318,6 +1358,10 @@
     "glucksmann": {
      "statut": "valide",
      "empreinte": "baeebcd0"
+    },
+    "villepin": {
+     "statut": "valide",
+     "empreinte": "414d0022"
     }
    }
   },
@@ -1551,6 +1595,10 @@
     "glucksmann": {
      "statut": "valide",
      "empreinte": "baeebcd0"
+    },
+    "villepin": {
+     "statut": "valide",
+     "empreinte": "8ed192d9"
     }
    }
   },
@@ -1641,6 +1689,10 @@
     "glucksmann": {
      "statut": "valide",
      "empreinte": "baeebcd0"
+    },
+    "villepin": {
+     "statut": "valide",
+     "empreinte": "fdb70ec0"
     }
    }
   },
@@ -1821,6 +1873,10 @@
     "glucksmann": {
      "statut": "valide",
      "empreinte": "f2fd5d85"
+    },
+    "villepin": {
+     "statut": "valide",
+     "empreinte": "3fbd6637"
     }
    }
   },
@@ -2335,6 +2391,10 @@
     "mikolajczak": {
      "statut": "valide",
      "empreinte": "00b0fdec"
+    },
+    "villepin": {
+     "statut": "valide",
+     "empreinte": "d3350d6e"
     }
    }
   },
@@ -2429,7 +2489,8 @@
      "empreinte": "f07d86ae"
     },
     "lisnard": {
-     "statut": "valide",
+     "statut": "corrige",
+     "score": 0,
      "empreinte": "baeebcd0"
     },
     "philippe": {
@@ -2455,6 +2516,10 @@
     "mikolajczak": {
      "statut": "valide",
      "empreinte": "45b515b6"
+    },
+    "villepin": {
+     "statut": "valide",
+     "empreinte": "ead5a880"
     }
    }
   },
@@ -2483,7 +2548,7 @@
     },
     "mikolajczak": {
      "statut": "corrige",
-     "score": 1,
+     "score": 2,
      "empreinte": "9dd2e6e9"
     }
    }
@@ -2494,6 +2559,10 @@
     "philippe": {
      "statut": "valide",
      "empreinte": "c0cbac4b"
+    },
+    "villepin": {
+     "statut": "valide",
+     "empreinte": "2c32d3f6"
     }
    }
   },
@@ -2671,6 +2740,10 @@
     "glucksmann": {
      "statut": "valide",
      "empreinte": "933d76e3"
+    },
+    "villepin": {
+     "statut": "valide",
+     "empreinte": "e3d326f0"
     }
    }
   },
@@ -2893,6 +2966,10 @@
     "nda": {
      "statut": "valide",
      "empreinte": "b52fc7e9"
+    },
+    "villepin": {
+     "statut": "valide",
+     "empreinte": "728197ee"
     }
    }
   },
@@ -3020,6 +3097,10 @@
     "glucksmann": {
      "statut": "valide",
      "empreinte": "90cdb07d"
+    },
+    "villepin": {
+     "statut": "valide",
+     "empreinte": "d35c67a6"
     }
    }
   },
@@ -3065,6 +3146,11 @@
     "glucksmann": {
      "statut": "valide",
      "empreinte": "d4b10671"
+    },
+    "villepin": {
+     "statut": "corrige",
+     "score": 2,
+     "empreinte": "7c409667"
     }
    }
   },
@@ -3078,6 +3164,10 @@
     "philippe": {
      "statut": "valide",
      "empreinte": "dd64dc68"
+    },
+    "villepin": {
+     "statut": "valide",
+     "empreinte": "bbb38348"
     }
    }
   },
@@ -3221,6 +3311,10 @@
     "glucksmann": {
      "statut": "valide",
      "empreinte": "bdb164b7"
+    },
+    "villepin": {
+     "statut": "valide",
+     "empreinte": "d92d88b8"
     }
    }
   },
@@ -3274,6 +3368,10 @@
     "glucksmann": {
      "statut": "valide",
      "empreinte": "baeebcd0"
+    },
+    "villepin": {
+     "statut": "valide",
+     "empreinte": "02313695"
     }
    }
   },
@@ -3359,8 +3457,12 @@
     },
     "mikolajczak": {
      "statut": "corrige",
-     "score": 1,
+     "score": 2,
      "empreinte": "637469bf"
+    },
+    "villepin": {
+     "statut": "valide",
+     "empreinte": "8a200c05"
     }
    }
   },
@@ -3390,6 +3492,11 @@
     "mikolajczak": {
      "statut": "valide",
      "empreinte": "86d4ff06"
+    },
+    "villepin": {
+     "statut": "corrige",
+     "score": 2,
+     "empreinte": "0581a62d"
     }
    }
   },
@@ -3501,6 +3608,10 @@
     "mikolajczak": {
      "statut": "valide",
      "empreinte": "c89b65b0"
+    },
+    "villepin": {
+     "statut": "valide",
+     "empreinte": "40223ba0"
     }
    }
   },
@@ -3563,6 +3674,11 @@
     "glucksmann": {
      "statut": "valide",
      "empreinte": "baeebcd0"
+    },
+    "villepin": {
+     "statut": "corrige",
+     "score": 2,
+     "empreinte": "8c334822"
     }
    }
   },
@@ -3630,6 +3746,10 @@
     "glucksmann": {
      "statut": "valide",
      "empreinte": "baeebcd0"
+    },
+    "villepin": {
+     "statut": "valide",
+     "empreinte": "710ce9c0"
     }
    }
   },
@@ -3679,6 +3799,11 @@
     "glucksmann": {
      "statut": "valide",
      "empreinte": "baeebcd0"
+    },
+    "villepin": {
+     "statut": "corrige",
+     "score": 2,
+     "empreinte": "b8d8fcfb"
     }
    }
   },
@@ -3692,6 +3817,11 @@
     "glucksmann": {
      "statut": "valide",
      "empreinte": "7c7743a1"
+    },
+    "villepin": {
+     "statut": "corrige",
+     "score": 2,
+     "empreinte": "73dffd1f"
     }
    }
   },
@@ -3988,6 +4118,10 @@
      "statut": "corrige",
      "score": 1,
      "empreinte": "6c1021e5"
+    },
+    "villepin": {
+     "statut": "valide",
+     "empreinte": "8f403193"
     }
    }
   },
@@ -4098,6 +4232,10 @@
     "glucksmann": {
      "statut": "valide",
      "empreinte": "6c9801f7"
+    },
+    "villepin": {
+     "statut": "valide",
+     "empreinte": "f79ef7e4"
     }
    }
   },
@@ -4164,6 +4302,10 @@
     "glucksmann": {
      "statut": "valide",
      "empreinte": "b8219756"
+    },
+    "villepin": {
+     "statut": "valide",
+     "empreinte": "255bf5cb"
     }
    }
   },
@@ -4234,6 +4376,10 @@
     "mikolajczak": {
      "statut": "valide",
      "empreinte": "bce07e7e"
+    },
+    "villepin": {
+     "statut": "valide",
+     "empreinte": "48d6981c"
     }
    }
   },
@@ -4333,6 +4479,10 @@
     "melenchon": {
      "statut": "valide",
      "empreinte": "4b7cebed"
+    },
+    "villepin": {
+     "statut": "valide",
+     "empreinte": "d266a475"
     }
    }
   },
@@ -4555,6 +4705,11 @@
     "glucksmann": {
      "statut": "valide",
      "empreinte": "60ba6e31"
+    },
+    "villepin": {
+     "statut": "corrige",
+     "score": 2,
+     "empreinte": "c18879f9"
     }
    }
   },
@@ -4588,6 +4743,11 @@
     "nda": {
      "statut": "valide",
      "empreinte": "59a171ac"
+    },
+    "villepin": {
+     "statut": "corrige",
+     "score": 2,
+     "empreinte": "b04644c2"
     }
    }
   },
@@ -5132,6 +5292,10 @@
     "glucksmann": {
      "statut": "valide",
      "empreinte": "467a5f6e"
+    },
+    "villepin": {
+     "statut": "valide",
+     "empreinte": "c4811d21"
     }
    }
   },
@@ -5186,6 +5350,11 @@
     "mikolajczak": {
      "statut": "valide",
      "empreinte": "db5f4d03"
+    },
+    "villepin": {
+     "statut": "corrige",
+     "score": 2,
+     "empreinte": "e20b9801"
     }
    }
   },
@@ -5404,6 +5573,10 @@
     "mikolajczak": {
      "statut": "valide",
      "empreinte": "aa0fe163"
+    },
+    "villepin": {
+     "statut": "valide",
+     "empreinte": "e8f91fa9"
     }
    }
   },
@@ -5511,6 +5684,10 @@
     "mikolajczak": {
      "statut": "valide",
      "empreinte": "b00a8c21"
+    },
+    "villepin": {
+     "statut": "valide",
+     "empreinte": "da2a163c"
     }
    }
   },

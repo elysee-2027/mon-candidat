@@ -3307,34 +3307,6 @@
   "statut": "valide"
  },
  {
-  "question": "q03",
-  "candidat": "bouamrane",
-  "score": -1,
-  "citation": "Il faut déconnecter le travail subi du travail voulu",
-  "niveau": "candidat",
-  "source": {
-   "url": "https://oumma.com/karim-bouamrane-defie-melenchon-et-vise-le-second-tour-de-la-presidentielle-2027/amp/",
-   "consulte": "2026-11-16",
-   "media": "Oumma"
-  },
-  "note": "Selon l'article, certains pourraient travailler jusqu'à 67, 68 ou 69 ans, les métiers pénibles partant beaucoup plus tôt.",
-  "statut": "valide"
- },
- {
-  "question": "q51",
-  "candidat": "bouamrane",
-  "score": -1,
-  "citation": "Le tronc commun, c’est l’école républicaine",
-  "niveau": "candidat",
-  "source": {
-   "url": "https://www.sudradio.fr/linvite-politique/karim-bouamrane-il-faut-arreter-de-regarder-melenchon-comme-le-superman-de-la-gauche",
-   "consulte": "2026-11-16",
-   "media": "Sud Radio"
-  },
-  "note": "Entretien sur Sud Radio.",
-  "statut": "valide"
- },
- {
   "question": "q34",
   "candidat": "polony",
   "score": 1,
@@ -10507,7 +10479,7 @@
  {
   "question": "q57",
   "candidat": "lisnard",
-  "score": -1,
+  "score": 0,
   "citation": null,
   "niveau": "silence",
   "source": {
@@ -17310,7 +17282,7 @@
  {
   "question": "q81",
   "candidat": "mikolajczak",
-  "score": 1,
+  "score": 2,
   "citation": "Une stratégie de relocalisation & maintien industriel est établie pour nos secteurs les plus stratégiques",
   "niveau": "programme",
   "source": {
@@ -17531,7 +17503,7 @@
  {
   "question": "q58",
   "candidat": "mikolajczak",
-  "score": 1,
+  "score": 2,
   "citation": "le prélèvement forfaitaire monte à 35% sur les dividendes exceptionnellement élevés",
   "niveau": "programme",
   "source": {
@@ -17565,6 +17537,578 @@
    "consulte": "2026-12-08"
   },
   "note": "Contre-budget 2027 d'Équinoxe (novembre 2026), mesures d'urgence pour l'année 2027. Moins de remboursements ciblés, avec pour ligne rouge de « ne jamais faire payer les ménages modestes ».",
+  "statut": "valide"
+ },
+ {
+  "question": "q01",
+  "candidat": "villepin",
+  "score": 2,
+  "citation": "En rétablissant l’Impôt sur la Fortune, suivant un barème proche de celui de 2016, dans le cadre d’un impôt unique sur le patrimoine qui visera à assurer la contribution des 1 % les plus riches",
+  "niveau": "programme",
+  "source": {
+   "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-1.html",
+   "consulte": "2026-12-10"
+  },
+  "note": "Programme « Réussir à nouveau » (258 propositions, publié le 20 novembre 2026), proposition 10. Biens professionnels exonérés.",
+  "statut": "valide"
+ },
+ {
+  "question": "q18",
+  "candidat": "villepin",
+  "score": 0,
+  "citation": "En exonérant jusqu’à un million d’euros les successions en ligne directe puis en assurant une forte progressivité à partir d’un million puis de cinq millions, de 50 à 60 %",
+  "niveau": "programme",
+  "source": {
+   "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-1.html",
+   "consulte": "2026-12-10"
+  },
+  "note": "Programme « Réussir à nouveau » (258 propositions, publié le 20 novembre 2026), proposition 9 : baisse pour les successions en ligne directe jusqu'à un million d'euros, hausse au-delà. Position mixte.",
+  "statut": "propose"
+ },
+ {
+  "question": "q05",
+  "candidat": "villepin",
+  "score": 1,
+  "citation": "Il faudra poursuivre le programme des six EPR2 mais prendre en compte l’ensemble des coûts et options avant de lancer les tranches suivantes.",
+  "niveau": "programme",
+  "source": {
+   "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-1.html",
+   "consulte": "2026-12-10"
+  },
+  "note": "Programme « Réussir à nouveau » (258 propositions, publié le 20 novembre 2026), proposition 6 : les six EPR2 prévus, sans engagement au-delà.",
+  "statut": "valide"
+ },
+ {
+  "question": "q134",
+  "candidat": "villepin",
+  "score": -2,
+  "citation": "Ce n’est pas nucléaire ou renouvelable. C’est nucléaire et renouvelable contre les énergies fossiles.",
+  "niveau": "programme",
+  "source": {
+   "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-1.html",
+   "consulte": "2026-12-10"
+  },
+  "note": "Programme « Réussir à nouveau » (258 propositions, publié le 20 novembre 2026), proposition 6.",
+  "statut": "valide"
+ },
+ {
+  "question": "q06",
+  "candidat": "villepin",
+  "score": 1,
+  "citation": "6 EPR2, éolien en mer industrialisé, électrification massive des usages, pour les ménages comme pour l’industrie.",
+  "niveau": "programme",
+  "source": {
+   "url": "https://lafrancehumaniste.fr/programme/economie.html",
+   "consulte": "2026-12-10"
+  },
+  "note": "Synthèse « Économie » du programme : éolien en mer, rien sur le solaire.",
+  "statut": "valide"
+ },
+ {
+  "question": "q59",
+  "candidat": "villepin",
+  "score": 1,
+  "citation": "En fixant par loi organique une règle pluriannuelle pour les déficits définissant une trajectoire de déficits pour les cinq années de la législature, obligeant les lois de finances annuelles à la conformité à la trajectoire et à la sincérité, sous la censure du Conseil Constitutionnel",
+  "niveau": "programme",
+  "source": {
+   "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-1.html",
+   "consulte": "2026-12-10"
+  },
+  "note": "Programme « Réussir à nouveau » (258 propositions, publié le 20 novembre 2026), proposition 1 : règle fixée par une loi organique, pas dans la Constitution ; dérogation possible à la majorité des trois cinquièmes.",
+  "statut": "valide"
+ },
+ {
+  "question": "q17",
+  "candidat": "villepin",
+  "score": 2,
+  "citation": "Supprimer les impôts de production dans le cadre de la simplification fiscale pour recréer les conditions fiscales d’une économie productive et les intégrer dans l’impôt sur les sociétés.",
+  "niveau": "programme",
+  "source": {
+   "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-23.html",
+   "consulte": "2026-12-10"
+  },
+  "note": "Programme « Réussir à nouveau » (258 propositions, publié le 20 novembre 2026), proposition 237.",
+  "statut": "propose"
+ },
+ {
+  "question": "q02",
+  "candidat": "villepin",
+  "score": -1,
+  "citation": "en stabilisant strictement le nombre de fonctionnaires des trois fonctions publiques et en réindexant le point d’indice sur l’inflation",
+  "niveau": "programme",
+  "source": {
+   "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-6.html",
+   "consulte": "2026-12-10"
+  },
+  "note": "Programme « Réussir à nouveau » (258 propositions, publié le 20 novembre 2026), proposition 63 : effectifs stabilisés, pas réduits. Le redressement passe surtout par l'extinction des niches fiscales et sociales (proposition 47).",
+  "statut": "valide"
+ },
+ {
+  "question": "q16",
+  "candidat": "villepin",
+  "score": 1,
+  "citation": "Créer le dispositif du référendum citoyen en permettant sur pétition d’une proportion significative d’électeurs validés par le Conseil Constitutionnel la tenue d’un référendum sur le périmètre de l’article 11 de la Constitution, hors révision de la Constitution.",
+  "niveau": "programme",
+  "source": {
+   "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-8.html",
+   "consulte": "2026-12-10"
+  },
+  "note": "Programme « Réussir à nouveau » (258 propositions, publié le 20 novembre 2026), proposition 74 : limité au champ de l'article 11, après un an de débat (experts, convention citoyenne, conférence sociale, Parlement).",
+  "statut": "valide"
+ },
+ {
+  "question": "q102",
+  "candidat": "villepin",
+  "score": 2,
+  "citation": "Abaisser le droit de vote à 16 ans",
+  "niveau": "programme",
+  "source": {
+   "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/",
+   "consulte": "2026-12-10"
+  },
+  "note": "Programme « Réussir à nouveau » (258 propositions, publié le 20 novembre 2026), proposition 75.",
+  "statut": "valide"
+ },
+ {
+  "question": "q79",
+  "candidat": "villepin",
+  "score": 2,
+  "citation": "Formuler le principe de l’obligation de vote, sans sanctions, assorti d’une reconnaissance et d’une comptabilisation du vote blanc qui à hauteur de 50 % oblige à organiser une nouvelle élection.",
+  "niveau": "programme",
+  "source": {
+   "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-8.html",
+   "consulte": "2026-12-10"
+  },
+  "note": "Programme « Réussir à nouveau » (258 propositions, publié le 20 novembre 2026), proposition 76.",
+  "statut": "valide"
+ },
+ {
+  "question": "q78",
+  "candidat": "villepin",
+  "score": 2,
+  "citation": "convention citoyenne tirée au sort chargée de proposer des éléments de législation complémentaires",
+  "niveau": "programme",
+  "source": {
+   "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-16.html",
+   "consulte": "2026-12-10"
+  },
+  "note": "Programme « Réussir à nouveau » (258 propositions, publié le 20 novembre 2026), proposition 161 (retraites). Conventions citoyennes aussi prévues pour l'immigration (56) et les référendums (17, 74).",
+  "statut": "valide"
+ },
+ {
+  "question": "q24",
+  "candidat": "villepin",
+  "score": 2,
+  "citation": "Réformer l’Organisation du Traité de l’Atlantique Nord pour y inscrire un pilier de défense européen, membre immédiat de l’Alliance, au sein duquel les États membres assureraient leur coordination, dans le cadre d’un état-major européen",
+  "niveau": "programme",
+  "source": {
+   "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-10.html",
+   "consulte": "2026-12-10"
+  },
+  "note": "Programme « Réussir à nouveau » (258 propositions, publié le 20 novembre 2026), proposition 88.",
+  "statut": "valide"
+ },
+ {
+  "question": "q113",
+  "candidat": "villepin",
+  "score": 2,
+  "citation": "assurer une interopérabilité de maîtrise strictement européenne pour toute mission sur le sol européen pour casser les chaines de dépendance actuelles",
+  "niveau": "programme",
+  "source": {
+   "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-10.html",
+   "consulte": "2026-12-10"
+  },
+  "note": "Programme « Réussir à nouveau » (258 propositions, publié le 20 novembre 2026), proposition 88 : un pilier européen au sein de l'OTAN, pas en dehors.",
+  "statut": "valide"
+ },
+ {
+  "question": "q104",
+  "candidat": "villepin",
+  "score": 2,
+  "citation": "préparer la LPM 2031-2036 visant les 3,5 % du PIB consacrés à la défense",
+  "niveau": "programme",
+  "source": {
+   "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-6.html",
+   "consulte": "2026-12-10"
+  },
+  "note": "Programme « Réussir à nouveau » (258 propositions, publié le 20 novembre 2026), proposition 50 : rythme conditionné à la croissance et au rétablissement des comptes publics.",
+  "statut": "valide"
+ },
+ {
+  "question": "q89",
+  "candidat": "villepin",
+  "score": 2,
+  "citation": "Augmenter graduellement l’extension et le niveau du Mécanisme d’Ajustement Carbone aux Frontières (MACF)",
+  "niveau": "programme",
+  "source": {
+   "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/",
+   "consulte": "2026-12-10"
+  },
+  "note": "Programme « Réussir à nouveau » (258 propositions, publié le 20 novembre 2026), proposition 90.",
+  "statut": "valide"
+ },
+ {
+  "question": "q91",
+  "candidat": "villepin",
+  "score": 2,
+  "citation": "la mobilisation d’emprunts européens pour atteindre une capacité d’action d’au moins 400 milliards d’euros au bout de cinq ans",
+  "niveau": "programme",
+  "source": {
+   "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-4.html",
+   "consulte": "2026-12-10"
+  },
+  "note": "Programme « Réussir à nouveau » (258 propositions, publié le 20 novembre 2026), proposition 39 : emprunt européen pour un consortium d'intelligence artificielle ; rien sur la défense.",
+  "statut": "valide"
+ },
+ {
+  "question": "q08",
+  "candidat": "villepin",
+  "score": 2,
+  "citation": "d’une pérennisation de l’effort de soutien financier et de défense à l’Ukraine",
+  "niveau": "programme",
+  "source": {
+   "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-11.html",
+   "consulte": "2026-12-10"
+  },
+  "note": "Programme « Réussir à nouveau » (258 propositions, publié le 20 novembre 2026), proposition 98.",
+  "statut": "valide"
+ },
+ {
+  "question": "q126",
+  "candidat": "villepin",
+  "score": -2,
+  "citation": "d’une pérennisation de l’effort de soutien financier et de défense à l’Ukraine",
+  "niveau": "programme",
+  "source": {
+   "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-11.html",
+   "consulte": "2026-12-10"
+  },
+  "note": "Programme « Réussir à nouveau » (258 propositions, publié le 20 novembre 2026), proposition 98 : le soutien financier est maintenu.",
+  "statut": "valide"
+ },
+ {
+  "question": "q107",
+  "candidat": "villepin",
+  "score": 1,
+  "citation": "en conditionnant le maintien des clauses de l’Accord d’Association UE-Israël aux avancées concrètes",
+  "niveau": "programme",
+  "source": {
+   "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-11.html",
+   "consulte": "2026-12-10"
+  },
+  "note": "Programme « Réussir à nouveau » (258 propositions, publié le 20 novembre 2026), proposition 97 : suspension conditionnelle, liée à une conférence de paix en Palestine.",
+  "statut": "valide"
+ },
+ {
+  "question": "q85",
+  "candidat": "villepin",
+  "score": 1,
+  "citation": "Plafonner le montant du reste à charge annuel des assurés selon leur niveau de revenu",
+  "niveau": "programme",
+  "source": {
+   "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/",
+   "consulte": "2026-12-10"
+  },
+  "note": "Programme « Réussir à nouveau » (258 propositions, publié le 20 novembre 2026), proposition 126 : plafond selon le revenu, pas de remboursement intégral.",
+  "statut": "valide"
+ },
+ {
+  "question": "q73",
+  "candidat": "villepin",
+  "score": 1,
+  "citation": "Créer une véritable politique de la sécurité de proximité en renforçant les polices municipales",
+  "niveau": "programme",
+  "source": {
+   "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-3.html",
+   "consulte": "2026-12-10"
+  },
+  "note": "Programme « Réussir à nouveau » (258 propositions, publié le 20 novembre 2026), proposition 38 : par les polices municipales et des contrats locaux avec l'État.",
+  "statut": "valide"
+ },
+ {
+  "question": "q74",
+  "candidat": "villepin",
+  "score": 2,
+  "citation": "en renforçant les polices municipales à travers des contrats locaux systématisés entre l’État et les collectivités et financés sur une base pluriannuelle, des filières de recrutement refondées et de nouvelles compétences pour les polices municipales",
+  "niveau": "programme",
+  "source": {
+   "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-3.html",
+   "consulte": "2026-12-10"
+  },
+  "note": "Programme « Réussir à nouveau » (258 propositions, publié le 20 novembre 2026), proposition 38 : compétences de police judiciaire à la demande des maires ; armement non évoqué.",
+  "statut": "valide"
+ },
+ {
+  "question": "q12",
+  "candidat": "villepin",
+  "score": -1,
+  "citation": "en systématisant les incarcérations courtes, dans le cadre de centres d’accueil pénitentiaires sous condition de sécurité réduite, en ouvrant des places en centres de semi-liberté",
+  "niveau": "programme",
+  "source": {
+   "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-3.html",
+   "consulte": "2026-12-10"
+  },
+  "note": "Programme « Réussir à nouveau » (258 propositions, publié le 20 novembre 2026), proposition 28 : places pour les courtes peines, en sécurité réduite et en semi-liberté.",
+  "statut": "valide"
+ },
+ {
+  "question": "q28",
+  "candidat": "villepin",
+  "score": 1,
+  "citation": "Assurer qu’il n’y ait plus de peine sans exécution, par une mise en œuvre effective des peines prononcées",
+  "niveau": "programme",
+  "source": {
+   "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-3.html",
+   "consulte": "2026-12-10"
+  },
+  "note": "Programme « Réussir à nouveau » (258 propositions, publié le 20 novembre 2026), proposition 28 : courtes peines exécutées en détention à sécurité réduite, bracelet électronique en complément.",
+  "statut": "valide"
+ },
+ {
+  "question": "q137",
+  "candidat": "villepin",
+  "score": -2,
+  "citation": "élection d’un Procureur Général de la Nation au suffrage universel indirect pour un mandat de 6 ans, indépendant de l’exécutif et en charge de la conduite de la politique pénale",
+  "niveau": "programme",
+  "source": {
+   "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-3.html",
+   "consulte": "2026-12-10"
+  },
+  "note": "Programme « Réussir à nouveau » (258 propositions, publié le 20 novembre 2026), proposition 24.",
+  "statut": "valide"
+ },
+ {
+  "question": "q114",
+  "candidat": "villepin",
+  "score": 2,
+  "citation": "à travers le développement des réserves opérationnelles notamment en s’appuyant sur la mobilisation de volontaires dans le cadre de la Réserve Citoyenne Nationale",
+  "niveau": "programme",
+  "source": {
+   "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-6.html",
+   "consulte": "2026-12-10"
+  },
+  "note": "Programme « Réussir à nouveau » (258 propositions, publié le 20 novembre 2026), proposition 52 ; service militaire volontaire porté de 1 600 à 5 000 places.",
+  "statut": "valide"
+ },
+ {
+  "question": "q35",
+  "candidat": "villepin",
+  "score": -2,
+  "citation": "Allouer une fraction constante de 4 % de l’impôt sur le revenu au financement de l’audiovisuel public",
+  "niveau": "programme",
+  "source": {
+   "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/",
+   "consulte": "2026-12-10"
+  },
+  "note": "Programme « Réussir à nouveau » (258 propositions, publié le 20 novembre 2026), proposition 33.",
+  "statut": "valide"
+ },
+ {
+  "question": "q53",
+  "candidat": "villepin",
+  "score": 2,
+  "citation": "Confier l’aménagement du territoire, y compris la délivrance de permis d’installation d’activités, aux régions",
+  "niveau": "programme",
+  "source": {
+   "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-8.html",
+   "consulte": "2026-12-10"
+  },
+  "note": "Programme « Réussir à nouveau » (258 propositions, publié le 20 novembre 2026), proposition 80 ; aussi politique d'intégration confiée aux départements (59) et autonomie fiscale des collectivités (77).",
+  "statut": "valide"
+ },
+ {
+  "question": "q82",
+  "candidat": "villepin",
+  "score": 2,
+  "citation": "réécrire les codes du quotidien (environnement, urbanisme, travail) en les divisant par quatre",
+  "niveau": "programme",
+  "source": {
+   "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-5.html",
+   "consulte": "2026-12-10"
+  },
+  "note": "Programme « Réussir à nouveau » (258 propositions, publié le 20 novembre 2026), proposition 49 ; rien sur la surtransposition des règles européennes.",
+  "statut": "valide"
+ },
+ {
+  "question": "q81",
+  "candidat": "villepin",
+  "score": 2,
+  "citation": "Créer un Fonds France, fonds national de souveraineté et de solidarité visant à réunir les actifs de l’État, de l’ordre de 1 200 à 1 600 milliards et à mobiliser 100 milliards supplémentaires pour l’investissement dans l’économie réelle",
+  "niveau": "programme",
+  "source": {
+   "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-19.html",
+   "consulte": "2026-12-10"
+  },
+  "note": "Programme « Réussir à nouveau » (258 propositions, publié le 20 novembre 2026), proposition 186 ; réforme du Plan (187) et contrats de long terme par filière agricole (120).",
+  "statut": "valide"
+ },
+ {
+  "question": "q90",
+  "candidat": "villepin",
+  "score": 2,
+  "citation": "garantir aux consommateurs pour 95 % de leur facture électrique des prix proches du coût de production du parc électrique français, nucléaire et renouvelable, au lieu de dépendre des prix du marché européen",
+  "niveau": "programme",
+  "source": {
+   "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-12.html",
+   "consulte": "2026-12-10"
+  },
+  "note": "Programme « Réussir à nouveau » (258 propositions, publié le 20 novembre 2026), proposition 116 : contrats pour différence, sans sortie du marché européen.",
+  "statut": "valide"
+ },
+ {
+  "question": "q87",
+  "candidat": "villepin",
+  "score": 2,
+  "citation": "En inscrivant l’objectif de la neutralité carbone en 2050 et de la limitation de l’empreinte carbone collective à 2t éqCO2 par habitant dans la Constitution",
+  "niveau": "programme",
+  "source": {
+   "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-1.html",
+   "consulte": "2026-12-10"
+  },
+  "note": "Programme « Réussir à nouveau » (258 propositions, publié le 20 novembre 2026), proposition 5 ; pas de calendrier de sortie du pétrole et du gaz, démantèlement planifié du réseau de gaz (250).",
+  "statut": "valide"
+ },
+ {
+  "question": "q19",
+  "candidat": "villepin",
+  "score": 2,
+  "citation": "un étage de solidarité nationale sous forme d’une retraite par capitalisation publique à rendement fixe dans le cadre du Fonds France",
+  "niveau": "programme",
+  "source": {
+   "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-16.html",
+   "consulte": "2026-12-10"
+  },
+  "note": "Programme « Réussir à nouveau » (258 propositions, publié le 20 novembre 2026), proposition 162 : capitalisation publique, 15 milliards d'euros par an.",
+  "statut": "valide"
+ },
+ {
+  "question": "q33",
+  "candidat": "villepin",
+  "score": 2,
+  "citation": "Nationaliser les autoroutes. Reprendre en régie directe les autoroutes à la fin des concessions entre 2031 et 2036",
+  "niveau": "programme",
+  "source": {
+   "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-23.html",
+   "consulte": "2026-12-10"
+  },
+  "note": "Programme « Réussir à nouveau » (258 propositions, publié le 20 novembre 2026), proposition 231.",
+  "statut": "valide"
+ },
+ {
+  "question": "q57",
+  "candidat": "villepin",
+  "score": 2,
+  "citation": "Nouer des Contrats d’Intérêt Général avec les entreprises de plus de 1 000 salariés, intégrant l’ensemble des aides à l’entreprise et les conditionnant à des engagements sociaux, économiques et environnementaux",
+  "niveau": "programme",
+  "source": {
+   "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-23.html",
+   "consulte": "2026-12-10"
+  },
+  "note": "Programme « Réussir à nouveau » (258 propositions, publié le 20 novembre 2026), proposition 240.",
+  "statut": "valide"
+ },
+ {
+  "question": "q39",
+  "candidat": "villepin",
+  "score": 2,
+  "citation": "Réduire de moitié l’usage des phytosanitaires d’ici 2030",
+  "niveau": "programme",
+  "source": {
+   "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/",
+   "consulte": "2026-12-10"
+  },
+  "note": "Programme « Réussir à nouveau » (258 propositions, publié le 20 novembre 2026), proposition 219 ; obligations phytosanitaires différenciées pour les exploitations exportatrices (224).",
+  "statut": "valide"
+ },
+ {
+  "question": "q64",
+  "candidat": "villepin",
+  "score": -1,
+  "citation": "Assurer la mise en œuvre effective et solidaire de l’objectif « zéro artificialisation nette » en créant un marché intercommunal des droits à artificialiser",
+  "niveau": "programme",
+  "source": {
+   "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-22.html",
+   "consulte": "2026-12-10"
+  },
+  "note": "Programme « Réussir à nouveau » (258 propositions, publié le 20 novembre 2026), proposition 221 : objectif maintenu, droits échangeables entre communes.",
+  "statut": "valide"
+ },
+ {
+  "question": "q75",
+  "candidat": "villepin",
+  "score": 2,
+  "citation": "l’interdiction effective des téléphones portables dans l’enceinte des établissements",
+  "niveau": "programme",
+  "source": {
+   "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-20.html",
+   "consulte": "2026-12-10"
+  },
+  "note": "Programme « Réussir à nouveau » (258 propositions, publié le 20 novembre 2026), proposition 193.",
+  "statut": "valide"
+ },
+ {
+  "question": "q98",
+  "candidat": "villepin",
+  "score": 1,
+  "citation": "moduler la prise en charge publique en fonction de la condition sociale des élèves et des publics accueillis",
+  "niveau": "programme",
+  "source": {
+   "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-20.html",
+   "consulte": "2026-12-10"
+  },
+  "note": "Programme « Réussir à nouveau » (258 propositions, publié le 20 novembre 2026), proposition 194 : financement modulé selon la mixité sociale, pas de baisse générale.",
+  "statut": "valide"
+ },
+ {
+  "question": "q128",
+  "candidat": "villepin",
+  "score": 2,
+  "citation": "Revaloriser les métiers pédagogiques d’au moins 10 %",
+  "niveau": "programme",
+  "source": {
+   "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/",
+   "consulte": "2026-12-10"
+  },
+  "note": "Programme « Réussir à nouveau » (258 propositions, publié le 20 novembre 2026), proposition 189.",
+  "statut": "valide"
+ },
+ {
+  "question": "q100",
+  "candidat": "villepin",
+  "score": -2,
+  "citation": "pas d’inventer des ordonnances imaginaires, des VIe République qui ne peuvent pas advenir dans le cadre actuel de nos institutions, sans un coup de force",
+  "niveau": "programme",
+  "source": {
+   "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-2.html",
+   "consulte": "2026-12-10"
+  },
+  "note": "Programme « Réussir à nouveau », chapitre 2.",
+  "statut": "valide"
+ },
+ {
+  "question": "q26",
+  "candidat": "villepin",
+  "score": -1,
+  "citation": "L’hospitalité, c’est l’identité profonde et universelle de notre nation, fondée sur le droit du sol",
+  "niveau": "programme",
+  "source": {
+   "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-6.html",
+   "consulte": "2026-12-10"
+  },
+  "note": "Programme « Réussir à nouveau », chapitre 6 : pas de proposition sur le droit du sol, présenté comme fondateur.",
+  "statut": "propose"
+ },
+ {
+  "question": "q70",
+  "candidat": "villepin",
+  "score": 1,
+  "citation": "en priorisant l’expulsion des personnes sous OQTF considérées comme représentant un Trouble à l’Ordre Public",
+  "niveau": "programme",
+  "source": {
+   "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-6.html",
+   "consulte": "2026-12-10"
+  },
+  "note": "Programme « Réussir à nouveau » (258 propositions, publié le 20 novembre 2026), proposition 53 : expulsion prioritaire par des accords de réadmission, pas systématique.",
   "statut": "valide"
  }
 ]
