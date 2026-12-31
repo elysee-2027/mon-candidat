@@ -8449,19 +8449,14 @@
  {
   "question": "q23",
   "candidat": "retailleau",
-  "score": -1,
-  "citation": null,
-  "niveau": "silence",
+  "score": -2,
+  "citation": "qui repose d’abord sur des armées nationales qui coopèrent entre elles, ainsi qu’au sein de l’UE et de l’Otan",
+  "niveau": "candidat",
   "source": {
-   "url": "https://www.avecretailleau.fr/projet",
-   "consulte": "2026-12-24"
+   "url": "https://www.avecretailleau.fr/presse/communiques/la-dissuasion-nucleaire-francaise-ne-se-partage-pas",
+   "consulte": "2026-12-31"
   },
-  "recherche": {
-   "sujet": "",
-   "fichiers": 11,
-   "caracteres": 522050
-  },
-  "note": "Ne propose pas ce changement : aucune mention dans son programme complet. Ce n'est pas une position déclarée.",
+  "note": "Communiqué « La dissuasion nucléaire française ne se partage pas » : coopération au sein de l'Otan, commandement intégré non évoqué ; remplace une déduction du silence.",
   "statut": "valide"
  },
  {
@@ -8503,19 +8498,14 @@
  {
   "question": "q24",
   "candidat": "retailleau",
-  "score": -1,
-  "citation": null,
-  "niveau": "silence",
+  "score": 2,
+  "citation": "il permet de renforcer la défense européenne, qui repose d’abord sur des armées nationales qui coopèrent entre elles",
+  "niveau": "candidat",
   "source": {
-   "url": "https://www.avecretailleau.fr/projet",
-   "consulte": "2026-12-24"
+   "url": "https://www.avecretailleau.fr/presse/communiques/la-dissuasion-nucleaire-francaise-ne-se-partage-pas",
+   "consulte": "2026-12-31"
   },
-  "recherche": {
-   "sujet": "",
-   "fichiers": 11,
-   "caracteres": 522050
-  },
-  "note": "Ne propose pas ce changement : aucune mention dans son programme complet. Ce n'est pas une position déclarée.",
+  "note": "Communiqué « La dissuasion nucléaire française ne se partage pas » : coopérations européennes encadrées, dissuasion non partagée ; remplace une déduction du silence.",
   "statut": "valide"
  },
  {
@@ -9314,18 +9304,14 @@
   "question": "q35",
   "candidat": "lisnard",
   "score": 1,
-  "citation": null,
-  "niveau": "silence",
+  "citation": "Il y a des chaînes qui doivent être fermées, d'autres fusionnées, d'autres qui peuvent être vendues.",
+  "niveau": "candidat",
   "source": {
-   "url": "https://www.unenouvelleenergie.fr/notre-programme/",
-   "consulte": "2026-11-16"
+   "url": "https://www.unenouvelleenergie.fr/questions/david-lisnard-veut-il-privatiser-les-services-publics/",
+   "consulte": "2026-12-31",
+   "media": "franceinfo, 7 mai 2026"
   },
-  "recherche": {
-   "sujet": "",
-   "fichiers": 14,
-   "caracteres": 239461
-  },
-  "note": "Ne propose pas ce changement : aucune mention dans son programme complet. Ce n'est pas une position déclarée.",
+  "note": "Cité sur son site de campagne (franceinfo, 7 mai 2026), qui mentionne aussi la privatisation de France 2 ; il y aurait renoncé dans une vidéo du 22 décembre (rapporté par des blogs), d'où +1 ; remplace une déduction du silence.",
   "statut": "valide"
  },
  {
@@ -9676,19 +9662,14 @@
  {
   "question": "q42",
   "candidat": "philippe",
-  "score": -1,
-  "citation": null,
-  "niveau": "silence",
+  "score": -2,
+  "citation": "ils ne sont pas sortis de la Convention européenne des droits de l'homme, ils ne sont pas sortis des traités européens. Eh bien nous ferons comme eux",
+  "niveau": "candidat",
   "source": {
-   "url": "https://www.edouardphilippe.fr/programme",
-   "consulte": "2026-11-16"
+   "url": "https://www.edouardphilippe.fr/actualites/grand-meeting-edouard-philippe-adidas-arena",
+   "consulte": "2026-12-31"
   },
-  "recherche": {
-   "sujet": "",
-   "fichiers": 18,
-   "caracteres": 147763
-  },
-  "note": "Ne propose pas ce changement : aucune mention dans son programme complet. Ce n'est pas une position déclarée.",
+  "note": "Discours du grand meeting de l'Adidas Arena publié sur son site : contrôle de l'immigration sans révision constitutionnelle ni sortie de la Convention ; remplace une déduction du silence.",
   "statut": "valide"
  },
  {
@@ -10950,19 +10931,14 @@
  {
   "question": "q68",
   "candidat": "philippe",
-  "score": -1,
-  "citation": null,
-  "niveau": "silence",
+  "score": -2,
+  "citation": "revenir unilatéralement sur les engagements budgétaires de la France et sur la contribution française au budget européen reviendrait à rompre la parole donnée",
+  "niveau": "candidat",
   "source": {
-   "url": "https://www.edouardphilippe.fr/programme",
-   "consulte": "2026-11-16"
+   "url": "https://www.edouardphilippe.fr/actualites/a-barcelone-edouard-philippe-defend-une-europe-plus-forte-pour-proteger-les-francais",
+   "consulte": "2026-12-31"
   },
-  "recherche": {
-   "sujet": "",
-   "fichiers": 18,
-   "caracteres": 147763
-  },
-  "note": "Ne propose pas ce changement : aucune mention dans son programme complet. Ce n'est pas une position déclarée.",
+  "note": "Site de campagne, déplacement à Barcelone : rejette une réduction unilatérale ; remplace une déduction du silence.",
   "statut": "valide"
  },
  {
@@ -11313,19 +11289,15 @@
  {
   "question": "q74",
   "candidat": "philippe",
-  "score": -1,
-  "citation": null,
-  "niveau": "silence",
+  "score": 1,
+  "citation": "Édouard Philippe veut étendre les pouvoirs des policiers municipaux",
+  "niveau": "candidat",
   "source": {
-   "url": "https://www.edouardphilippe.fr/programme",
-   "consulte": "2026-11-16"
+   "url": "https://www.edouardphilippe.fr/actualites/sur-france-2-edouard-philippe-veut-donner-plus-de-pouvoirs-aux-policiers",
+   "consulte": "2026-12-31",
+   "media": "France 2, Les 4 Vérités, 21 octobre 2026"
   },
-  "recherche": {
-   "sujet": "",
-   "fichiers": 18,
-   "caracteres": 147763
-  },
-  "note": "Ne propose pas ce changement : aucune mention dans son programme complet. Ce n'est pas une position déclarée.",
+  "note": "Site de campagne : davantage de pouvoirs d'intervention et de sanction, sans armement ni obligation évoqués ; remplace une déduction du silence.",
   "statut": "valide"
  },
  {
@@ -12360,19 +12332,14 @@
  {
   "question": "q87",
   "candidat": "glucksmann",
-  "score": -1,
-  "citation": null,
-  "niveau": "silence",
+  "score": 2,
+  "citation": "Prenons enfin conscience de notre dépendance au pétrole, et sortons-en.",
+  "niveau": "proche",
   "source": {
-   "url": "https://place-publique.eu/document/6J8wjk3EW8dBCLwKxa7J96/projet-placepublique-acte1.pdf",
-   "consulte": "2026-11-16"
+   "url": "https://www.place-publique.eu/posts/3du4OvEBze6BGy4StDcR5M/guerre-en-iran-face-a-la-dependance-au-petrole-changeons-nos-usages",
+   "consulte": "2026-12-31"
   },
-  "recherche": {
-   "sujet": "",
-   "fichiers": 3,
-   "caracteres": 124452
-  },
-  "note": "Ne propose pas ce changement : aucune mention dans son programme complet. Ce n'est pas une position déclarée.",
+  "note": "Communiqué de Place publique (11 mars 2026) : sortir de la dépendance au pétrole par l'électrification, sans calendrier ; remplace une déduction du silence.",
   "statut": "valide"
  },
  {
@@ -13070,19 +13037,14 @@
  {
   "question": "q95",
   "candidat": "glucksmann",
-  "score": -1,
-  "citation": null,
-  "niveau": "silence",
+  "score": -2,
+  "citation": "Place Publique appelle les députés à rejeter ce texte dangereux, qui fragilise la confiance entre citoyens, police et justice.",
+  "niveau": "proche",
   "source": {
-   "url": "https://place-publique.eu/document/6J8wjk3EW8dBCLwKxa7J96/projet-placepublique-acte1.pdf",
-   "consulte": "2026-11-16"
+   "url": "https://www.place-publique.eu/posts/4zKz1ZPU9oSzKXxjYsCo9q/loi-sur-la-presomption-de-legitime-defense-un-texte-qui-fragilise-la-confiance-entre-citoyens-police-et-justice",
+   "consulte": "2026-12-31"
   },
-  "recherche": {
-   "sujet": "",
-   "fichiers": 3,
-   "caracteres": 124452
-  },
-  "note": "Ne propose pas ce changement : aucune mention dans son programme complet. Ce n'est pas une position déclarée.",
+  "note": "Communiqué de Place publique du 7 juillet 2026 sur la proposition de loi ; remplace une déduction du silence.",
   "statut": "valide"
  },
  {
@@ -16634,19 +16596,14 @@
  {
   "question": "q20",
   "candidat": "lisnard",
-  "score": -1,
-  "citation": null,
-  "niveau": "silence",
+  "score": 1,
+  "citation": "En 2024, il s’est déclaré favorable à la dégressivité des allocations, associée à une vraie formation des demandeurs d’emploi.",
+  "niveau": "candidat",
   "source": {
-   "url": "https://www.unenouvelleenergie.fr/notre-programme/",
-   "consulte": "2026-11-16"
+   "url": "https://www.unenouvelleenergie.fr/questions/quel-candidat-veut-reformer-l-assurance-chomage/",
+   "consulte": "2026-12-31"
   },
-  "recherche": {
-   "sujet": "le durcissement de l'indemnisation du chômage",
-   "fichiers": 14,
-   "caracteres": 239461
-  },
-  "note": "Ne propose pas le durcissement de l'indemnisation du chômage : aucune mention dans son programme complet. Ce n'est pas une position déclarée.",
+  "note": "Site de campagne, réponse mise à jour le 27 novembre 2026 : critique les modalités de la réforme de 2021, pas son principe ; remplace une déduction du silence.",
   "statut": "valide"
  },
  {
@@ -16773,19 +16730,14 @@
  {
   "question": "q64",
   "candidat": "philippe",
-  "score": -1,
-  "citation": null,
-  "niveau": "silence",
+  "score": 1,
+  "citation": "Édouard Philippe propose aussi de sortir l’industrie du zéro artificialisation nette.",
+  "niveau": "candidat",
   "source": {
-   "url": "https://www.edouardphilippe.fr/programme",
-   "consulte": "2026-11-16"
+   "url": "https://www.edouardphilippe.fr/actualites/devant-france-industrie-edouard-philippe-veut-redonner-aux-industriels-un-cadre-stable-et-favorable",
+   "consulte": "2026-12-31"
   },
-  "recherche": {
-   "sujet": "l'assouplissement ou la suppression du ZAN",
-   "fichiers": 18,
-   "caracteres": 147763
-  },
-  "note": "Ne propose pas l'assouplissement ou la suppression du ZAN : aucune mention dans son programme complet. Ce n'est pas une position déclarée.",
+  "note": "Site de campagne, discours devant France Industrie : assouplissement limité à l'industrie ; remplace une déduction du silence.",
   "statut": "valide"
  },
  {

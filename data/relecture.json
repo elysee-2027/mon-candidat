@@ -1010,10 +1010,6 @@
      "statut": "valide",
      "empreinte": "0419bd16"
     },
-    "lisnard": {
-     "statut": "valide",
-     "empreinte": "baeebcd0"
-    },
     "philippe": {
      "statut": "valide",
      "empreinte": "ca5aa12b"
@@ -1049,6 +1045,10 @@
     "mikolajczak": {
      "statut": "valide",
      "empreinte": "23851d37"
+    },
+    "lisnard": {
+     "statut": "valide",
+     "empreinte": "d26db883"
     }
    }
   },
@@ -1133,10 +1133,6 @@
   "q23": {
    "question": "ok",
    "positions": {
-    "retailleau": {
-     "statut": "valide",
-     "empreinte": "baeebcd0"
-    },
     "roussel": {
      "statut": "valide",
      "empreinte": "91c3e347"
@@ -1165,16 +1161,17 @@
      "statut": "corrige",
      "score": 2,
      "empreinte": "9f65be7c"
+    },
+    "retailleau": {
+     "statut": "corrige",
+     "score": -2,
+     "empreinte": "761c68ab"
     }
    }
   },
   "q24": {
    "question": "ok",
    "positions": {
-    "retailleau": {
-     "statut": "valide",
-     "empreinte": "baeebcd0"
-    },
     "philippe": {
      "statut": "valide",
      "empreinte": "e4ccbac5"
@@ -1206,6 +1203,11 @@
     "melenchon": {
      "statut": "valide",
      "empreinte": "cc3e9c0c"
+    },
+    "retailleau": {
+     "statut": "corrige",
+     "score": 2,
+     "empreinte": "53889bb4"
     }
    }
   },
@@ -1723,11 +1725,6 @@
      "statut": "valide",
      "empreinte": "baeebcd0"
     },
-    "lisnard": {
-     "statut": "corrige",
-     "score": 1,
-     "empreinte": "baeebcd0"
-    },
     "philippe": {
      "statut": "valide",
      "empreinte": "baeebcd0"
@@ -1767,6 +1764,10 @@
     "attal": {
      "statut": "valide",
      "empreinte": "53554f11"
+    },
+    "lisnard": {
+     "statut": "valide",
+     "empreinte": "017b9257"
     }
    }
   },
@@ -2052,10 +2053,6 @@
      "statut": "valide",
      "empreinte": "00e7df59"
     },
-    "philippe": {
-     "statut": "valide",
-     "empreinte": "baeebcd0"
-    },
     "roussel": {
      "statut": "valide",
      "empreinte": "baeebcd0"
@@ -2084,6 +2081,10 @@
      "statut": "corrige",
      "score": 2,
      "empreinte": "2546ab0b"
+    },
+    "philippe": {
+     "statut": "valide",
+     "empreinte": "243396c6"
     }
    }
   },
@@ -2868,10 +2869,6 @@
      "statut": "valide",
      "empreinte": "db7f0c0b"
     },
-    "philippe": {
-     "statut": "valide",
-     "empreinte": "baeebcd0"
-    },
     "attal": {
      "statut": "valide",
      "empreinte": "baeebcd0"
@@ -2895,6 +2892,10 @@
     "villepin": {
      "statut": "valide",
      "empreinte": "e3d326f0"
+    },
+    "philippe": {
+     "statut": "valide",
+     "empreinte": "168e736d"
     }
    }
   },
@@ -3024,10 +3025,6 @@
      "statut": "valide",
      "empreinte": "baeebcd0"
     },
-    "philippe": {
-     "statut": "valide",
-     "empreinte": "baeebcd0"
-    },
     "roussel": {
      "statut": "valide",
      "empreinte": "baeebcd0"
@@ -3051,6 +3048,11 @@
     "nda": {
      "statut": "valide",
      "empreinte": "5256c534"
+    },
+    "philippe": {
+     "statut": "corrige",
+     "score": -2,
+     "empreinte": "4ffb8c55"
     }
    }
   },
@@ -3291,10 +3293,6 @@
      "statut": "valide",
      "empreinte": "400f4f59"
     },
-    "philippe": {
-     "statut": "valide",
-     "empreinte": "baeebcd0"
-    },
     "roussel": {
      "statut": "valide",
      "empreinte": "fde43fe2"
@@ -3323,6 +3321,10 @@
     "attal": {
      "statut": "valide",
      "empreinte": "21499b20"
+    },
+    "philippe": {
+     "statut": "valide",
+     "empreinte": "d147cdd7"
     }
    }
   },
@@ -3851,10 +3853,6 @@
      "statut": "valide",
      "empreinte": "ca68db33"
     },
-    "glucksmann": {
-     "statut": "valide",
-     "empreinte": "baeebcd0"
-    },
     "villepin": {
      "statut": "corrige",
      "score": 2,
@@ -3863,6 +3861,11 @@
     "attal": {
      "statut": "valide",
      "empreinte": "69adcd20"
+    },
+    "glucksmann": {
+     "statut": "corrige",
+     "score": 2,
+     "empreinte": "d6a20ccf"
     }
    }
   },
@@ -4205,7 +4208,7 @@
     },
     "glucksmann": {
      "statut": "valide",
-     "empreinte": "baeebcd0"
+     "empreinte": "8446e6de"
     }
    }
   },

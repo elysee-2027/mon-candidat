@@ -861,6 +861,18 @@ P=[
 ("q129","lisnard",-2,"Nous n’avons pas vocation à sortir de l’Europe.","candidat","Discours de Bayeux du 17 juin 2026, publié par le parti ; remplace une déduction du silence."),
 ("q129","philippe",-2,"L’appartenance à l’Union européenne : moi, je suis un Européen convaincu, même si parfois il m’arrive de critiquer l’Europe.","candidat","Réponse à « La chose sur laquelle tu ne transigeras jamais ? » (page À propos de son site) ; remplace une déduction du silence."),
 ("q129","roussel",-1,"La bataille pour une nouvelle construction européenne doit s’appuyer sur les luttes.","programme","Texte du 40e congrès du PCF : réorienter l'Union, pas la quitter ; le congrès renvoie à un débat interne sur le positionnement envers l'UE d'ici 2028, d'où -1 et non -2 ; remplace une déduction du silence."),
+# Examen du 31 décembre 2026 des déductions du silence publiées dont le sujet apparaît dans le corpus élargi (sites complets) :
+# 10 remplacées par une citation ; les 27 autres mentions sont incidentes (liste MENTION_INCIDENTE plus bas).
+("q87","glucksmann",2,"Prenons enfin conscience de notre dépendance au pétrole, et sortons-en.","proche","Communiqué de Place publique (11 mars 2026) : sortir de la dépendance au pétrole par l'électrification, sans calendrier (+2 retenu en relecture) ; remplace une déduction du silence."),
+("q95","glucksmann",-2,"Place Publique appelle les députés à rejeter ce texte dangereux, qui fragilise la confiance entre citoyens, police et justice.","proche","Communiqué de Place publique du 7 juillet 2026 sur la proposition de loi ; remplace une déduction du silence."),
+("q20","lisnard",1,"En 2024, il s’est déclaré favorable à la dégressivité des allocations, associée à une vraie formation des demandeurs d’emploi.","candidat","Site de campagne, réponse mise à jour le 27 novembre 2026 : critique les modalités de la réforme de 2021, pas son principe ; remplace une déduction du silence."),
+("q35","lisnard",1,"Il y a des chaînes qui doivent être fermées, d'autres fusionnées, d'autres qui peuvent être vendues.","candidat","Cité sur son site de campagne (franceinfo, 7 mai 2026), qui mentionne aussi la privatisation de France 2 ; il y aurait renoncé dans une vidéo du 22 décembre (rapporté par des blogs), d'où +1 ; remplace une déduction du silence.","franceinfo, 7 mai 2026"),
+("q42","philippe",-2,"ils ne sont pas sortis de la Convention européenne des droits de l'homme, ils ne sont pas sortis des traités européens. Eh bien nous ferons comme eux","candidat","Discours du grand meeting de l'Adidas Arena publié sur son site : contrôle de l'immigration sans révision constitutionnelle ni sortie de la Convention ; remplace une déduction du silence."),
+("q64","philippe",1,"Édouard Philippe propose aussi de sortir l’industrie du zéro artificialisation nette.","candidat","Site de campagne, discours devant France Industrie : assouplissement limité à l'industrie ; remplace une déduction du silence."),
+("q68","philippe",-2,"revenir unilatéralement sur les engagements budgétaires de la France et sur la contribution française au budget européen reviendrait à rompre la parole donnée","candidat","Site de campagne, déplacement à Barcelone : rejette une réduction unilatérale ; remplace une déduction du silence."),
+("q74","philippe",1,"Édouard Philippe veut étendre les pouvoirs des policiers municipaux","candidat","Site de campagne : davantage de pouvoirs d'intervention et de sanction, sans armement ni obligation évoqués ; remplace une déduction du silence.","France 2, Les 4 Vérités, 21 octobre 2026"),
+("q23","retailleau",-2,"qui repose d’abord sur des armées nationales qui coopèrent entre elles, ainsi qu’au sein de l’UE et de l’Otan","candidat","Communiqué « La dissuasion nucléaire française ne se partage pas » : coopération au sein de l'Otan, commandement intégré non évoqué ; remplace une déduction du silence."),
+("q24","retailleau",2,"il permet de renforcer la défense européenne, qui repose d’abord sur des armées nationales qui coopèrent entre elles","candidat","Communiqué « La dissuasion nucléaire française ne se partage pas » : coopérations européennes encadrées, dissuasion non partagée ; remplace une déduction du silence."),
 ]
 # Candidats retirés tant que leur candidature n'est pas clairement déclarée (positions conservées ici pour un retour éventuel)
 EXCLUS={'bertrand','lassalle','ruffin','bouamrane','tondelier'}  # Bouamrane : retrait le 3 décembre 2026 (version 1.67) ; Tondelier : retrait le 13 décembre 2026 (version 1.70)
@@ -877,6 +889,7 @@ CONSULTE.update({k:"2026-12-24" for k in [("q03","mikolajczak"), ("q19","mikolaj
 CONSULTE.update({k:"2026-12-28" for k in [("q54","attal"), ("q131","attal"), ("q65","attal"), ("q103","attal"), ("q46","attal"), ("q98","branco"), ("q143","lepen"), ("q143","melenchon"), ("q143","branco"), ("q143","mikolajczak")]})
 CONSULTE.update({k:"2026-12-31" for k in [("q54","attal"), ("q131","attal"), ("q65","attal"), ("q103","attal"), ("q135","attal"), ("q35","attal"), ("q11","attal"), ("q53","attal")]})
 CONSULTE.update({k:"2026-12-31" for k in [("q134","attal"), ("q134","branco"), ("q134","glucksmann"), ("q134","lisnard"), ("q134","philippe"), ("q134","philippot"), ("q134","retailleau"), ("q134","roussel"), ("q129","attal"), ("q129","glucksmann"), ("q129","lisnard"), ("q129","philippe"), ("q129","roussel")]})
+CONSULTE.update({k:"2026-12-31" for k in [("q87","glucksmann"), ("q95","glucksmann"), ("q20","lisnard"), ("q35","lisnard"), ("q42","philippe"), ("q64","philippe"), ("q68","philippe"), ("q74","philippe"), ("q23","retailleau"), ("q24","retailleau")]})
 out=[];bad=0
 for row in P:
     q,c,s,quote,niv,note=row[:6]; media=row[6] if len(row)>6 else ''
@@ -910,6 +923,54 @@ def _fichier(rel):
     sys.exit(f"{rel} introuvable : lancer gen.py depuis le dépôt, ou définir ELYSEE_DEPOT=<chemin du dépôt>")
 _cand={c["id"]:c for c in _json.load(open(_fichier("data/candidats.json"),encoding="utf-8"))}
 have={(o["question"],o["candidat"]) for o in out}
+# Déductions du silence maintenues bien que le sujet apparaisse dans le corpus : chaque mention a été lue et jugée incidente
+# (homonyme, autre sens, page sans rapport). Examen du 31 décembre 2026 ; à revoir si le corpus change.
+MENTION_INCIDENTE={
+  ("q14","branco"):"« dévoiler », page de bibliothèque",
+  ("q19","branco"):"capitalisation boursière, page de bibliothèque",
+  ("q24","branco"):"vidéothèque (faux positif « PESCO »)",
+  ("q32","branco"):"page d'une ruche locale sur le RIC",
+  ("q71","branco"):"films et livres datés de 1968, guerre d'Algérie",
+  ("q92","branco"):"biographie (charges contre le candidat)",
+  ("q119","branco"):"extrait de livre, pas l'enseignement",
+  ("q124","branco"):"référendum sur le régime des cultes, pas l'ouverture des lieux de culte",
+  ("q130","branco"):"film de la bibliothèque",
+  ("q23","glucksmann"):"Pyrénées-Atlantiques",
+  ("q26","glucksmann"):"conditions d'adhésion et de don",
+  ("q33","glucksmann"):"« nationalismes »",
+  ("q43","glucksmann"):"charte, héritage européen",
+  ("q55","glucksmann"):"durée du mandat des instances du parti",
+  ("q66","glucksmann"):"euro numérique",
+  ("q71","glucksmann"):"biographie (Algérie)",
+  ("q109","glucksmann"):"élargissement de la protection sociale",
+  ("q124","glucksmann"):"« charte des principes » du parti",
+  ("q118","lisnard"):"publicité de Sud Radio pour un cirque",
+  ("q10","philippe"):"santé des femmes « priorité nationale »",
+  ("q14","philippe"):"bateau à voile, titres d'émissions",
+  ("q21","philippe"):"passoires thermiques, échéances 2035 sans rapport",
+  ("q66","philippe"):"« Franc Jeu », « franc »",
+  ("q78","philippe"):"tirage au sort d'avant Parcoursup",
+  ("q102","philippe"):"âge de sa fille",
+  ("q109","philippe"):"élargissement des pouvoirs des policiers municipaux",
+  ("q118","philippe"):"cirques de La Réunion (relief)",
+  ("q07","retailleau"):"transfert de compétence aux régions",
+  ("q41","retailleau"):"frappes aériennes, avions",
+  ("q79","retailleau"):"vote obligatoire aux élections universitaires",
+  ("q84","retailleau"):"minimum vieillesse des étrangers (durée de résidence)",
+  ("q121","retailleau"):"prostitution des mineurs placés",
+  ("q55","melenchon"):"article de presse sur un autre candidat",
+  ("q103","melenchon"):"article de presse sur le budget",
+  ("q13","attal"):"examiné à la veille du 31 décembre 2026 (mention incidente)",
+  ("q23","attal"):"examiné à la veille du 31 décembre 2026 (mention incidente)",
+  ("q38","attal"):"examiné à la veille du 31 décembre 2026 (mention incidente)",
+  ("q40","attal"):"examiné à la veille du 31 décembre 2026 (mention incidente)",
+  ("q52","attal"):"examiné à la veille du 31 décembre 2026 (mention incidente)",
+  ("q60","attal"):"examiné à la veille du 31 décembre 2026 (mention incidente)",
+  ("q78","attal"):"examiné à la veille du 31 décembre 2026 (mention incidente)",
+  ("q85","attal"):"examiné à la veille du 31 décembre 2026 (mention incidente)",
+  ("q97","attal"):"examiné à la veille du 31 décembre 2026 (mention incidente)",
+  ("q102","attal"):"examiné à la veille du 31 décembre 2026 (mention incidente)",
+}
 # Règles de silence : q129 (pilote, validé à part) puis tools/silence_propositions.json (variante INFO validée) avec garde-fou
 # de couverture : si le thème général est à peine abordé dans le corpus du candidat, le silence ne prouve rien.
 _nature={x["id"]:x.get("nature","etabli") for x in _json.load(open(_fichier("data/questions.json"),encoding="utf-8"))}
@@ -926,7 +987,8 @@ for R in _rules:
         for f in files:
             t=open(f,encoding="utf-8",errors="replace").read(); b=re.sub(r"\s+"," ",t); n+=1; chars+=len(b); last=max(last,os.path.getmtime(f))
             hits+=len(r.findall(b)); cov+=len(cv.findall(b)) if cv else 0
-        if hits: _nex+=1; print("À EXAMINER (mentionne le sujet)",q,c,hits,"occurrence(s)"); continue
+        if hits and (q,c) not in MENTION_INCIDENTE: _nex+=1; print("À EXAMINER (mentionne le sujet)",q,c,hits,"occurrence(s)"); continue
+        if hits: print("MAINTENU (mention incidente)",q,c,"-",MENTION_INCIDENTE[(q,c)])
         if cv and cov<R.get("couverture_min",0): _ngap+=1; print("CORPUS INSUFFISANT",q,c,"(thème abordé",cov,"fois)"); continue
         _nsil+=1
         out.append({"question":q,"candidat":c,"score":sc,"citation":None,"niveau":"silence",

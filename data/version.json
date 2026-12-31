@@ -1,8 +1,18 @@
 {
- "version": "1.79",
+ "version": "1.81",
  "date": "2026-12-31",
  "statut": "Positions relues par l'éditeur le 31 décembre 2026",
  "historique": [
+  {
+   "version": "1.81",
+   "date": "2026-12-31",
+   "resume": "Relecture des 10 citations de la version 1.80 : 6 validées, 4 corrigées vers un score plus marqué (Retailleau à −2 sur la sortie du commandement intégré de l'OTAN et à +2 sur la défense européenne, Philippe à −2 sur la réduction de la contribution au budget européen, Glucksmann à +2 sur la sortie du pétrole et du gaz). 143 questions, 1 232 positions, toutes validées."
+  },
+  {
+   "version": "1.80",
+   "date": "2026-12-31",
+   "resume": "Examen des 37 déductions du silence dont le sujet apparaît dans les sites complets des candidats. 10 sont remplacées par une citation, à relire : Glucksmann sur la sortie du pétrole (q87, +1) et la présomption de légitime défense (q95, −2) ; Lisnard sur l'assurance chômage (q20, +1) et l'audiovisuel public (q35, +1) ; Philippe sur la Convention européenne des droits de l'homme (q42, −2), le ZAN (q64, +1), la contribution au budget européen (q68, −1) et les polices municipales (q74, +1) ; Retailleau sur l'OTAN (q23, −1) et la défense européenne (q24, +1). Les 27 autres mentions sont incidentes : déductions maintenues. 143 questions, 1 232 positions."
+  },
   {
    "version": "1.79",
    "date": "2026-12-31",
