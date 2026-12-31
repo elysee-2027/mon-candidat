@@ -44,5 +44,15 @@
   "sourceDeclaration": "https://www.franceinfo.fr/elections/presidentielle/portraits-qui-sont-les-candidats-declares-a-l-election-presidentielle-de-2027_8208032.html",
   "retrait": "Retrait annoncé le 3 décembre 2026 sur BFMTV et RMC ; soutient Raphaël Glucksmann, candidat investi par le Parti socialiste et Place publique",
   "sourceRetrait": "https://lcp.fr/actualites/presidentielle-2027-karim-bouamrane-le-maire-ps-de-saint-ouen-retire-sa-candidature-et"
+ },
+ {
+  "id": "tondelier",
+  "nom": "Marine Tondelier",
+  "parti": "Les Écologistes",
+  "couleur": "#3DBE5B",
+  "declaration": "Déclarée le 22 octobre 2025",
+  "sourceDeclaration": "https://www.franceinfo.fr/elections/presidentielle/portraits-qui-sont-les-candidats-declares-a-l-election-presidentielle-de-2027_8208032.html",
+  "retrait": "Retrait le 13 décembre 2026 : les adhérents des Écologistes ont approuvé à 67 % (participation de 75 %) l'accord de coalition avec La France insoumise, qui prévoit qu'elle renonce à se présenter et que Les Écologistes soutiennent Jean-Luc Mélenchon",
+  "sourceRetrait": "https://www.publicsenat.fr/actualites/politique/presidentielle-67-des-adherents-ecologistes-approuvent-la-coalition-avec-lfi-et-jean-luc-melenchon"
  }
 ]

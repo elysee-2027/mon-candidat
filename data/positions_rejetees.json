@@ -1470,5 +1470,138 @@
   "note": "Programme « Réussir à nouveau », chapitre 2 : la préférence nationale est écartée comme impossible sans changer de régime.",
   "statut": "propose",
   "motif": ""
+ },
+ {
+  "question": "q63",
+  "candidat": "glucksmann",
+  "score": -1,
+  "citation": null,
+  "niveau": "silence",
+  "source": {
+   "url": "https://place-publique.eu/document/6J8wjk3EW8dBCLwKxa7J96/projet-placepublique-acte1.pdf",
+   "consulte": "2026-11-16"
+  },
+  "recherche": {
+   "sujet": "",
+   "fichiers": 3,
+   "caracteres": 124452
+  },
+  "note": "Ne propose pas ce changement : aucune mention dans son programme complet. Ce n'est pas une position déclarée.",
+  "statut": "valide",
+  "motif": ""
+ },
+ {
+  "question": "q131",
+  "candidat": "branco",
+  "score": -1,
+  "citation": null,
+  "niveau": "silence",
+  "source": {
+   "url": "https://ruches.org/le-projet",
+   "consulte": "2026-11-16"
+  },
+  "recherche": {
+   "sujet": "",
+   "fichiers": 2,
+   "caracteres": 280867
+  },
+  "note": "Ne propose pas ce changement : aucune mention dans son programme complet. Ce n'est pas une position déclarée.",
+  "statut": "valide",
+  "motif": ""
+ },
+ {
+  "question": "q131",
+  "candidat": "glucksmann",
+  "score": -1,
+  "citation": null,
+  "niveau": "silence",
+  "source": {
+   "url": "https://place-publique.eu/document/6J8wjk3EW8dBCLwKxa7J96/projet-placepublique-acte1.pdf",
+   "consulte": "2026-11-16"
+  },
+  "recherche": {
+   "sujet": "",
+   "fichiers": 3,
+   "caracteres": 124452
+  },
+  "note": "Ne propose pas ce changement : aucune mention dans son programme complet. Ce n'est pas une position déclarée.",
+  "statut": "valide",
+  "motif": ""
+ },
+ {
+  "question": "q131",
+  "candidat": "lisnard",
+  "score": -1,
+  "citation": null,
+  "niveau": "silence",
+  "source": {
+   "url": "https://www.unenouvelleenergie.fr/notre-programme/",
+   "consulte": "2026-11-16"
+  },
+  "recherche": {
+   "sujet": "",
+   "fichiers": 14,
+   "caracteres": 239461
+  },
+  "note": "Ne propose pas ce changement : aucune mention dans son programme complet. Ce n'est pas une position déclarée.",
+  "statut": "valide",
+  "motif": ""
+ },
+ {
+  "question": "q131",
+  "candidat": "melenchon",
+  "score": -1,
+  "citation": null,
+  "niveau": "silence",
+  "source": {
+   "url": "https://melenchon2027.fr/programme/livre/",
+   "consulte": "2026-11-25"
+  },
+  "recherche": {
+   "sujet": "",
+   "fichiers": 33,
+   "caracteres": 374196
+  },
+  "note": "Ne propose pas ce changement : aucune mention dans son programme complet. Ce n'est pas une position déclarée.",
+  "statut": "valide",
+  "motif": ""
+ },
+ {
+  "question": "q131",
+  "candidat": "philippot",
+  "score": -1,
+  "citation": null,
+  "niveau": "silence",
+  "source": {
+   "url": "https://les-patriotes.fr/wp-content/uploads/2026/09/Projet-pour-la-France-2026-v2.pdf",
+   "consulte": "2026-11-16"
+  },
+  "recherche": {
+   "sujet": "",
+   "fichiers": 2,
+   "caracteres": 82460
+  },
+  "note": "Ne propose pas ce changement : aucune mention dans son programme complet. Ce n'est pas une position déclarée.",
+  "statut": "valide",
+  "motif": ""
+ },
+ {
+  "question": "q131",
+  "candidat": "roussel",
+  "score": -1,
+  "citation": null,
+  "niveau": "silence",
+  "source": {
+   "url": "https://assets.nationbuilder.com/pcf/pages/42499/attachments/original/1784128307/document_1095_CommunisteS_40e_Congre%CC%80s.pdf",
+   "consulte": "2026-11-16"
+  },
+  "recherche": {
+   "sujet": "",
+   "fichiers": 1,
+   "caracteres": 243911
+  },
+  "note": "Ne propose pas ce changement : aucune mention dans son programme complet. Ce n'est pas une position déclarée.",
+  "statut": "valide",
+  "motif": ""
  }
 ]

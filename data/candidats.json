@@ -27,7 +27,7 @@
   "declaration": "Déclaré le 22 mai 2026",
   "sourceDeclaration": "https://www.franceinfo.fr/elections/presidentielle/portraits-qui-sont-les-candidats-declares-a-l-election-presidentielle-de-2027_8208032.html",
   "programme": {
-   "titre": "Programme en ligne « Mes chantiers capitaux »",
+   "titre": "Programme en ligne « Mon programme pour la présidentielle » (224 fiches mesures)",
    "url": "https://attalpresident.fr/programme"
   }
  },
@@ -168,7 +168,7 @@
   "nom": "Marine Le Pen",
   "parti": "Rassemblement national",
   "couleur": "#4F6FD0",
-  "declaration": "Candidature confirmée le 7 juillet 2026 ; pourvoi en cassation en cours",
+  "declaration": "Candidature confirmée le 7 juillet 2026 ; pourvoi en cassation en cours, examen prévu le 4 mars 2027",
   "sourceDeclaration": "https://www.franceinfo.fr/elections/presidentielle/portraits-qui-sont-les-candidats-declares-a-l-election-presidentielle-de-2027_8208032.html",
   "programme": {
    "titre": "Programme du RN pour les législatives de 2024",
@@ -248,6 +248,14 @@
   "sourceDeclaration": "https://www.franceinfo.fr/elections/presidentielle/portraits-qui-sont-les-candidats-declares-a-l-election-presidentielle-de-2027_8208032.html"
  },
  {
+  "id": "petit",
+  "nom": "Philippe Petit",
+  "parti": "Union des démocrates et écologistes de Martinique",
+  "couleur": "#9AA3B2",
+  "declaration": "",
+  "sourceDeclaration": "https://www.franceinfo.fr/elections/presidentielle/portraits-qui-sont-les-candidats-declares-a-l-election-presidentielle-de-2027_8208032.html"
+ },
+ {
   "id": "philippe",
   "nom": "Édouard Philippe",
   "parti": "Horizons",
@@ -299,8 +307,8 @@
   "declaration": "Désigné par les adhérents le 19 avril 2026",
   "sourceDeclaration": "https://www.franceinfo.fr/elections/presidentielle/portraits-qui-sont-les-candidats-declares-a-l-election-presidentielle-de-2027_8208032.html",
   "programme": {
-   "titre": "Livrets thématiques des Républicains",
-   "url": "https://republicains.fr/nos-propositions/"
+   "titre": "Mon projet pour la France",
+   "url": "https://www.avecretailleau.fr/projet"
   }
  },
  {
@@ -329,19 +337,6 @@
   "programme": {
    "titre": "Texte du 40e congrès du PCF",
    "url": "https://assets.nationbuilder.com/pcf/pages/42499/attachments/original/1784128307/document_1095_CommunisteS_40e_Congre%CC%80s.pdf"
-  }
- },
- {
-  "id": "tondelier",
-  "nom": "Marine Tondelier",
-  "parti": "Les Écologistes",
-  "couleur": "#3DBE5B",
-  "declaration": "Déclarée le 22 octobre 2025 ; le 30 novembre 2026, accord annoncé avec La France insoumise pour soutenir Jean-Luc Mélenchon : retrait prévu si les adhérents des Écologistes l'approuvent (vote du 10 au 13 décembre)",
-  "sourceStatut": "https://www.franceinfo.fr/elections/marine-tondelier-annonce-que-les-ecologistes-ont-conclu-un-accord-avec-lfi-et-souhaite-faire-campagne-pour-que-jean-luc-melenchon-gagne-l-election-presidentielle_8307546.html",
-  "sourceDeclaration": "https://www.franceinfo.fr/elections/presidentielle/portraits-qui-sont-les-candidats-declares-a-l-election-presidentielle-de-2027_8208032.html",
-  "programme": {
-   "titre": "Programme des Écologistes ; positions tirées de la presse",
-   "url": "https://lesecologistes.fr/"
   }
  },
  {

@@ -132,6 +132,9 @@ new = [
     ("q137", "institutions", -1, "Le ministre de la Justice doit pouvoir donner des instructions individuelles aux procureurs.", "Depuis 2013, la loi interdit au garde des Sceaux d'adresser des instructions dans des affaires individuelles ; il peut seulement fixer des orientations générales de politique pénale."),
     ("q140", None, 1, "La police doit pouvoir utiliser la reconnaissance faciale sur les caméras de surveillance de l'espace public.", "La loi interdit aujourd'hui la reconnaissance faciale sur les caméras de vidéosurveillance de l'espace public, y compris celles dites algorithmiques."),
     ("q139", None, -1, "Toutes les pensions de retraite doivent être revalorisées chaque année au moins au niveau de l'inflation.", "Le projet de budget de la Sécurité sociale pour 2027 prévoyait de geler les pensions supérieures à 1 260 € par mois. Le Sénat a supprimé cette mesure dans la nuit du 16 au 17 novembre 2026, par 329 voix contre 0."),
+    ("q141", None, 1, "L'intelligence artificielle doit permettre de réduire le nombre de fonctionnaires.", "Lors du débat télévisé du 4 décembre 2026 consacré à l'intelligence artificielle, les candidats ont débattu de l'usage des gains de productivité de l'IA dans les administrations et de leurs effets sur les effectifs de la fonction publique."),
+    ("q142", None, 1, "Le principe de précaution doit être retiré de la Constitution.", "Inscrit en 2005 dans la Charte de l'environnement, qui a valeur constitutionnelle, il impose aux autorités publiques, face à un risque de dommage grave et irréversible pour l'environnement, d'évaluer ce risque et de prendre des mesures provisoires et proportionnées, même sans certitude scientifique."),
+    ("q143", None, 1, "L'abattement fiscal de 10 % dont bénéficient les retraités doit être réduit ou supprimé.", "Cet abattement réduit de 10 % le montant des pensions pris en compte dans l'impôt sur le revenu. Le budget 2027 abaisse son plafond de 4 439 à 1 000 euros par foyer pour les retraités déjà imposables."),
     ("q138", "social", 1, "Les maisons de retraite (EHPAD) privées à but lucratif doivent être supprimées ou reprises par le secteur public ou associatif.", "Les EHPAD sont gérés par le secteur public, le secteur associatif ou le secteur privé commercial, qui en gère environ un quart des places."),
 ]
 for i, a, s, e, c in new:
@@ -154,7 +157,8 @@ HORS = {"q05": "Énergie", "q63": "Énergie", "q53": "Territoires et pouvoirs", 
         "q14": "Laïcité", "q99": "Laïcité", "q117": "Laïcité", "q98": "Laïcité",
         "q122": "Laïcité", "q123": "Laïcité", "q124": "Laïcité",
         "q133": "Territoires et pouvoirs", "q134": "Énergie", "q135": "Santé", "q136": "École", "q137": "Justice", "q138": "Santé",
-        "q125": "Actualité", "q126": "Actualité", "q127": "Actualité", "q128": "Actualité", "q139": "Actualité", "q140": "Actualité"}
+        "q125": "Actualité", "q126": "Actualité", "q127": "Actualité", "q128": "Actualité", "q139": "Actualité", "q140": "Actualité",
+        "q141": "Actualité", "q142": "Actualité", "q143": "Actualité"}
 
 # Questions d'actualité : liées à un événement récent qui a fait réagir plusieurs candidats.
 # Elles sont retirées automatiquement après `jusqu_au` (les positions restent dans positions.json).
@@ -171,6 +175,12 @@ ACTU = {
              "source": {"titre": "Public Sénat, « Retraites : le Sénat vote l'indexation complète des pensions sur l'inflation en 2027 »", "url": "https://www.publicsenat.fr/actualites/politique/retraites-le-senat-vote-lindexation-complete-des-pensions-sur-linflation-en-2027"}},
     "q140": {"depuis": "2026-12-04", "jusqu_au": "2027-01-29", "evenement": "Débat sur l'intelligence artificielle entre cinq candidats : désaccords sur la reconnaissance faciale.",
              "source": {"titre": "Clubic, « Quelle IA souveraine veulent les candidats à la présidentielle ? »", "url": "https://www.clubic.com/actualite-642916-quelle-ia-souveraine-veulent-les-candidats-a-la-presidentielle.html"}},
+    "q141": {"depuis": "2026-12-04", "jusqu_au": "2027-01-29", "evenement": "Débat sur l'intelligence artificielle entre cinq candidats : désaccords sur la réduction du nombre de fonctionnaires.",
+             "source": {"titre": "LCP, « Intelligence artificielle : fonction publique, modèle social, Europe… Ce qu'il faut retenir du débat présidentiel sur l'IA »", "url": "https://lcp.fr/actualites/intelligence-artificielle-fonction-publique-modele-social-europe-ce-qu-il-faut-retenir"}},
+    "q142": {"depuis": "2026-12-04", "jusqu_au": "2027-01-29", "evenement": "Débat sur l'intelligence artificielle : Marine Le Pen et Bruno Retailleau proposent de supprimer le principe de précaution.",
+             "source": {"titre": "LCP, « Intelligence artificielle : fonction publique, modèle social, Europe… Ce qu'il faut retenir du débat présidentiel sur l'IA »", "url": "https://lcp.fr/actualites/intelligence-artificielle-fonction-publique-modele-social-europe-ce-qu-il-faut-retenir"}},
+    "q143": {"depuis": "2026-12-08", "jusqu_au": "2027-02-01", "evenement": "Budget 2027 : le plafond de l'abattement fiscal des retraités ramené à 1 000 euros ; Marine Le Pen promet de le rétablir, d'autres candidats proposent de le supprimer.",
+             "source": {"titre": "LCP, « Budget 2027 : abattement fiscal de 10 % en faveur des retraités, de quoi parle-t-on ? »", "url": "https://lcp.fr/actualites/budget-2027-abattement-fiscal-de-10-en-faveur-des-retraites-de-quoi-parle-t-on-446631"}},
 }
 for qid, meta in ACTU.items():
     Q[qid]["actualite"] = meta
@@ -184,7 +194,7 @@ for qid in CLIVANT:
 #  - établi : un candidat dont le programme complet n'en parle pas valide le statu quo (voir tools/gen.py et tools/silence_propositions.json) ;
 #    `statuquo` vaut -1 si l'affirmation demande un changement, +1 si elle défend l'existant.
 #  - actuel : se taire n'exprime aucun avis (aucune position n'est déduite).
-ACTUEL = {"q49", "q56", "q59", "q75", "q88", "q91", "q107", "q113", "q125", "q126", "q127", "q128", "q132", "q133", "q136", "q139", "q140"}
+ACTUEL = {"q49", "q56", "q59", "q75", "q88", "q91", "q107", "q113", "q125", "q126", "q127", "q128", "q132", "q133", "q136", "q139", "q140", "q141", "q142", "q143"}
 RULES = {r["question"]: r.get("score", -1) for r in json.load(open(root / "tools/silence_propositions.json", encoding="utf-8"))}
 RULES["q129"] = -1
 for qid in Q:
@@ -217,7 +227,7 @@ waves = [
     ["q109", "q110", "q111", "q112", "q113", "q114"],
     ["q115", "q116", "q117", "q118", "q119", "q120", "q121"],
     ["q122", "q123", "q124"],
-    ["q125", "q126", "q127", "q128", "q139", "q140"],
+    ["q125", "q126", "q127", "q128", "q139", "q140", "q141", "q142", "q143"],
     ["q129", "q130", "q131", "q132", "q133", "q134"],
     ["q135", "q136", "q137", "q138"],
 ]

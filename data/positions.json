@@ -315,13 +315,13 @@
   "question": "q05",
   "candidat": "attal",
   "score": 2,
-  "citation": "Gabriel Attal veut sécuriser le programme de 14 EPR, avec une vraie capacité de construction en série et l'objectif d'atteindre un réacteur construit par an.",
+  "citation": "Gabriel Attal veut confirmer la commande des 14 EPR 2, accélérer leur production et sécuriser le programme, avec une vraie capacité de construction en série et l'objectif d'atteindre un réacteur construit par an.",
   "niveau": "programme",
   "source": {
    "url": "https://attalpresident.fr/programme/mesures/plan-messmer-2",
-   "consulte": "2026-11-16"
+   "consulte": "2026-12-14"
   },
-  "note": "",
+  "note": "Fiche mesure modifiée le 12 décembre 2026.",
   "statut": "valide"
  },
  {
@@ -1485,13 +1485,13 @@
   "question": "q23",
   "candidat": "melenchon",
   "score": 2,
-  "citation": "Se retirer immédiatement du commandement intégré de l’OTAN puis, par étapes, de l’organisation elle-même",
+  "citation": "À mesure qu’elle bâtit avec ses partenaires européens des capacités autonomes et crédibles de défense et grâce aux précisions apportées à la clause de défense mutuelle prévue par le traité de fonctionnement de l’Union européenne pour garantir son effectivité, la France organisera une sortie graduelle de l’OTAN. La France commencera dans un premier temps par celle du commandement intégré.",
   "niveau": "programme",
   "source": {
-   "url": "https://melenchon2027.fr/programme/livre/un-monde-ordonne/chapitre2",
-   "consulte": "2026-11-16"
+   "url": "https://melenchon2027.fr/programme/les-accords-de-coalition/",
+   "consulte": "2026-12-17"
   },
-  "note": "",
+  "note": "Accord de coalition LFI-Écologistes : sortie graduelle, conditionnée à des capacités européennes de défense, l'Assemblée devant se prononcer. L'Avenir en commun prévoyait un retrait immédiat du commandement intégré.",
   "statut": "valide"
  },
  {
@@ -2006,15 +2006,53 @@
  {
   "question": "q03",
   "candidat": "retailleau",
-  "score": -2,
-  "citation": "lier par une équation proportionnelle, l'âge de la retraite et l'espérance de vie",
-  "niveau": "candidat",
+  "score": -1,
+  "citation": "Partir dès 63 ans sera un droit, et chacun connaîtra à l'avance le montant de sa pension selon l'âge qu'il choisit.",
+  "niveau": "programme",
   "source": {
-   "url": "https://lcp.fr/actualites/presidentielle-2027-ce-qu-il-faut-retenir-du-premier-debat-entre-les-candidats-440670",
-   "consulte": "2026-11-16",
-   "media": "LCP, 27 août 2026"
+   "url": "https://www.avecretailleau.fr/projet/mesure/d",
+   "consulte": "2026-12-21"
   },
-  "note": "Débat du Medef : âge de départ indexé sur l'espérance de vie.",
+  "note": "Projet de campagne, mesure 107 : départ possible dès 63 ans, taux plein garanti à 65 ans ; pas de retour à 62 ans.",
+  "statut": "valide"
+ },
+ {
+  "question": "q03",
+  "candidat": "mikolajczak",
+  "score": -1,
+  "citation": "Âge minimum : 63 ans. Personne ne peut partir avant, sauf départ anticipé pour raison de santé ou d’usure professionnelle, qui relève de la solidarité (proposition 2).",
+  "niveau": "programme",
+  "source": {
+   "url": "https://parti-equinoxe.fr/reforme-retraites/",
+   "consulte": "2026-12-24"
+  },
+  "note": "Page « Réforme des retraites » d'Équinoxe : âge minimum 63 ans, âge de référence porté de 64 à 66 ans.",
+  "statut": "valide"
+ },
+ {
+  "question": "q19",
+  "candidat": "mikolajczak",
+  "score": 2,
+  "citation": "Pour respecter ce plafond tout en versant les pensions dues, un fonds de réserve capitalisé, détenu collectivement, verse la différence.",
+  "niveau": "programme",
+  "source": {
+   "url": "https://parti-equinoxe.fr/reforme-retraites/",
+   "consulte": "2026-12-24"
+  },
+  "note": "Page « Réforme des retraites » : fonds de réserve capitalisé collectif ; les pensions restent versées par répartition.",
+  "statut": "valide"
+ },
+ {
+  "question": "q84",
+  "candidat": "mikolajczak",
+  "score": 1,
+  "citation": "Les petites pensions reçoivent un complément qui monte progressivement jusqu’à 200 € par mois en 2032, puis diminue à mesure que la pension augmente.",
+  "niveau": "programme",
+  "source": {
+   "url": "https://parti-equinoxe.fr/reforme-retraites/",
+   "consulte": "2026-12-24"
+  },
+  "note": "Page « Réforme des retraites » : complément pour les petites pensions.",
   "statut": "valide"
  },
  {
@@ -2043,90 +2081,6 @@
    "media": "LCP, 27 août 2026"
   },
   "note": "Financement par une hausse des droits de succession, selon LCP.",
-  "statut": "valide"
- },
- {
-  "question": "q04",
-  "candidat": "tondelier",
-  "score": 1,
-  "citation": "un Smic à 2.000 euros brut",
-  "niveau": "candidat",
-  "source": {
-   "url": "https://lcp.fr/actualites/presidentielle-2027-ce-qu-il-faut-retenir-du-premier-debat-entre-les-candidats-440670",
-   "consulte": "2026-11-16",
-   "media": "LCP, 27 août 2026"
-  },
-  "note": "Montant exprimé en brut, soit un peu moins de 1 600 euros net.",
-  "statut": "valide"
- },
- {
-  "question": "q01",
-  "candidat": "tondelier",
-  "score": 2,
-  "citation": "un ISF climatique",
-  "niveau": "programme",
-  "source": {
-   "url": "https://www.lagazettefrance.fr/article/2027-les-ecologistes-veulent-instaurer-la-premiere-republique-ecologique-et-citoyenne",
-   "consulte": "2026-11-16",
-   "media": "AFP, via La Gazette France"
-  },
-  "note": "Projet des Écologistes, cité par l'AFP.",
-  "statut": "valide"
- },
- {
-  "question": "q25",
-  "candidat": "tondelier",
-  "score": 2,
-  "citation": "la restauration de la police de proximité ou encore la régularisation des travailleurs sans-papiers",
-  "niveau": "candidat",
-  "source": {
-   "url": "https://www.lagazettefrance.fr/article/presidentielle-tondelier-propose-un-socle-programmatique-aux-autres-partis-de-gauche",
-   "consulte": "2026-11-16",
-   "media": "AFP, via La Gazette France"
-  },
-  "note": "« Socle » de propositions soumis aux partis de gauche, rapporté par l'AFP.",
-  "statut": "valide"
- },
- {
-  "question": "q03",
-  "candidat": "tondelier",
-  "score": 2,
-  "citation": "le retour de l’âge légal de départ à la retraite à 62 ans",
-  "niveau": "programme",
-  "source": {
-   "url": "https://entrevue.fr/elections/presidentielle-2027-marine-tondelier-veut-simposer-comme-la-candidate-de-lecologie-et-du-rassemblement/",
-   "consulte": "2026-11-16",
-   "media": "Entrevue"
-  },
-  "note": "Résumé du programme par le journaliste.",
-  "statut": "valide"
- },
- {
-  "question": "q05",
-  "candidat": "tondelier",
-  "score": -2,
-  "citation": "Son programme défend notamment la sortie du nucléaire",
-  "niveau": "programme",
-  "source": {
-   "url": "https://entrevue.fr/elections/presidentielle-2027-marine-tondelier-veut-simposer-comme-la-candidate-de-lecologie-et-du-rassemblement/",
-   "consulte": "2026-11-16",
-   "media": "Entrevue"
-  },
-  "note": "Résumé du programme par le journaliste.",
-  "statut": "valide"
- },
- {
-  "question": "q12",
-  "candidat": "tondelier",
-  "score": -1,
-  "citation": "Il y a des personnes qui sont en prison et qui n'ont rien à y faire",
-  "niveau": "candidat",
-  "source": {
-   "url": "https://www.franceinfo.fr/elections/presidentielle/presidentielle-marine-tondelier-promet-l-ouverture-de-2-000-centres-de-sante-d-ici-2030-en-france_8279639.html",
-   "consulte": "2026-11-16",
-   "media": "franceinfo"
-  },
-  "note": "Veut plafonner le taux d'occupation des prisons à 100 %.",
   "statut": "valide"
  },
  {
@@ -2209,20 +2163,6 @@
  },
  {
   "question": "q34",
-  "candidat": "tondelier",
-  "score": 1,
-  "citation": "Au salon du Made in France, Tondelier défend hausse des salaires et protectionnisme",
-  "niveau": "candidat",
-  "source": {
-   "url": "https://www.lagazettefrance.fr/article/au-salon-du-made-in-france-tondelier-defend-hausse-des-salaires-et-protectionnisme",
-   "consulte": "2026-11-16",
-   "media": "AFP, via La Gazette France"
-  },
-  "note": "Titre de la dépêche.",
-  "statut": "valide"
- },
- {
-  "question": "q34",
   "candidat": "arthaud",
   "score": -2,
   "citation": "Tous les partis politiques prétendent avoir la solution contre le chômage et les fermetures d’entreprises, dont ils rendent responsable la concurrence internationale",
@@ -2282,20 +2222,6 @@
   "source": {
    "url": "https://melenchon2027.fr/programme/livre/fonder-la-6e-republique/chapitre1",
    "consulte": "2026-11-16"
-  },
-  "note": "",
-  "statut": "valide"
- },
- {
-  "question": "q36",
-  "candidat": "tondelier",
-  "score": 2,
-  "citation": "s'il veut s'installer dans une zone surdotée, alors ce sera conditionné à un départ à la retraite",
-  "niveau": "candidat",
-  "source": {
-   "url": "https://www.franceinfo.fr/elections/presidentielle/presidentielle-marine-tondelier-promet-l-ouverture-de-2-000-centres-de-sante-d-ici-2030-en-france_8279639.html",
-   "consulte": "2026-11-16",
-   "media": "franceinfo"
   },
   "note": "",
   "statut": "valide"
@@ -2446,14 +2372,14 @@
  {
   "question": "q39",
   "candidat": "melenchon",
-  "score": 1,
-  "citation": "Interdire l’exportation de pesticides interdits en Europe",
+  "score": 2,
+  "citation": "la fin des pesticides les plus dangereux, à commencer par l’acétamipride et le flupyradifurone",
   "niveau": "programme",
   "source": {
-   "url": "https://melenchon2027.fr/programme/livre/un-monde-ordonne/chapitre3",
-   "consulte": "2026-11-16"
+   "url": "https://melenchon2027.fr/programme/les-accords-de-coalition/",
+   "consulte": "2026-12-17"
   },
-  "note": "Limité aux exportations.",
+  "note": "Accord de coalition LFI-Écologistes.",
   "statut": "valide"
  },
  {
@@ -2467,20 +2393,6 @@
    "consulte": "2026-11-16"
   },
   "note": "Critique du modèle agricole actuel.",
-  "statut": "valide"
- },
- {
-  "question": "q39",
-  "candidat": "tondelier",
-  "score": 1,
-  "citation": "agir contre ce qui nous rend malade: pollutions, pesticides, malbouffe",
-  "niveau": "candidat",
-  "source": {
-   "url": "https://www.lagazettefrance.fr/article/presidentielle-tondelier-propose-un-socle-programmatique-aux-autres-partis-de-gauche",
-   "consulte": "2026-11-16",
-   "media": "AFP, via La Gazette France"
-  },
-  "note": "Orientation générale, sans mesure précise.",
   "statut": "valide"
  },
  {
@@ -2559,20 +2471,6 @@
    "consulte": "2026-11-16"
   },
   "note": "",
-  "statut": "valide"
- },
- {
-  "question": "q41",
-  "candidat": "tondelier",
-  "score": 2,
-  "citation": "en augmentant le prix des billets d'avion et en réduisant le coût du ferroviaire",
-  "niveau": "programme",
-  "source": {
-   "url": "https://www.lagazettefrance.fr/article/2027-les-ecologistes-veulent-instaurer-la-premiere-republique-ecologique-et-citoyenne",
-   "consulte": "2026-11-16",
-   "media": "AFP, via La Gazette France"
-  },
-  "note": "Projet des Écologistes, cité par l'AFP.",
   "statut": "valide"
  },
  {
@@ -2916,14 +2814,14 @@
  {
   "question": "q49",
   "candidat": "retailleau",
-  "score": 0,
-  "citation": "interdiction de la reconnaissance faciale en temps réel dans l’espace public à des fins de surveillance de masse",
+  "score": 1,
+  "citation": "Autoriser dans un cadre légal et contrôlé l'usage de la vision par ordinateur pour la sécurité intérieure, avec interdiction expresse de la reconnaissance faciale en temps réel dans l'espace public à des fins de surveillance de masse.",
   "niveau": "programme",
   "source": {
-   "url": "https://republicains.fr/wp-content/uploads/2026/07/LR_IA.pdf",
-   "consulte": "2026-11-16"
+   "url": "https://www.avecretailleau.fr/projet/mesure/repondre-a-la-guerre-informationnelle",
+   "consulte": "2026-12-21"
   },
-  "note": "Garde-fous proposés, sans rejet de principe de ces technologies.",
+  "note": "Projet de campagne, mesure 106 : vision par ordinateur autorisée, reconnaissance faciale en temps réel exclue.",
   "statut": "valide"
  },
  {
@@ -3073,11 +2971,11 @@
   "question": "q54",
   "candidat": "attal",
   "score": 2,
-  "citation": "Supprimer un échelon de collectivité pour lutter contre les doublons administratifs",
+  "citation": "Supprimer une strate de collectivités, clarifier les compétences selon le principe",
   "niveau": "programme",
   "source": {
-   "url": "https://attalpresident.fr/programme",
-   "consulte": "2026-11-16"
+   "url": "https://attalpresident.fr/programme/autre-presidence/simplifier",
+   "consulte": "2026-12-31"
   },
   "note": "",
   "statut": "valide"
@@ -3323,15 +3221,15 @@
  {
   "question": "q16",
   "candidat": "polony",
-  "score": 1,
-  "citation": "Une France où le peuple est consulté et où le résultat d’un référendum est respecté.",
-  "niveau": "candidat",
+  "score": 2,
+  "citation": "Inspiré du modèle suisse, le référendum d’initiative citoyenne leur permettra de proposer une modification de la Constitution avec un million de signatures en dix-huit mois",
+  "niveau": "programme",
   "source": {
-   "url": "https://natachapolony2027.fr/natacha-polony/ma-vision",
-   "consulte": "2026-11-16",
+   "url": "https://natachapolony2027.fr/projet/mesures",
+   "consulte": "2026-12-24",
    "media": "Site de campagne"
   },
-  "note": "Texte « Ma vision pour la France » ; pas de mention explicite du RIC.",
+  "note": "« 15 mesures pour changer la France », mesure 9 : RIC constitutionnel, législatif et abrogatoire ; lois budgétaires exclues.",
   "statut": "valide"
  },
  {
@@ -4017,7 +3915,7 @@
   "citation": "Répartition du travail pour une semaine de 28h sans baisse de salaire.",
   "niveau": "programme",
   "source": {
-   "url": "https://anasse2027.fr/programme",
+   "url": "https://anasse2027.fr/programme/depliant-anasse-2027.pdf",
    "consulte": "2026-11-16"
   },
   "note": "Premières mesures publiées sur le site de campagne ; programme 2027 en cours d'élaboration.",
@@ -4257,20 +4155,6 @@
  },
  {
   "question": "q57",
-  "candidat": "tondelier",
-  "score": 2,
-  "citation": "conditionner toutes les exonérations, toutes les aides d'état",
-  "niveau": "candidat",
-  "source": {
-   "url": "https://www.lagazettefrance.fr/article/au-salon-du-made-in-france-tondelier-defend-hausse-des-salaires-et-protectionnisme",
-   "consulte": "2026-11-16",
-   "media": "AFP, via La Gazette France"
-  },
-  "note": "Conditionnées à une hausse des salaires.",
-  "statut": "valide"
- },
- {
-  "question": "q57",
   "candidat": "glucksmann",
   "score": 1,
   "citation": "de l’absence de conditionnement des aides publiques aux entreprises",
@@ -4436,20 +4320,6 @@
    "consulte": "2026-11-16"
   },
   "note": "Critique, sans mesure précise dans cet extrait.",
-  "statut": "valide"
- },
- {
-  "question": "q62",
-  "candidat": "tondelier",
-  "score": 1,
-  "citation": "ce sont des prestations sans dépassements d'honoraires",
-  "niveau": "candidat",
-  "source": {
-   "url": "https://www.franceinfo.fr/elections/presidentielle/presidentielle-marine-tondelier-promet-l-ouverture-de-2-000-centres-de-sante-d-ici-2030-en-france_8279639.html",
-   "consulte": "2026-11-16",
-   "media": "franceinfo"
-  },
-  "note": "Argument en faveur des centres de santé.",
   "statut": "valide"
  },
  {
@@ -4793,14 +4663,14 @@
  {
   "question": "q69",
   "candidat": "attal",
-  "score": 1,
-  "citation": "Gabriel Attal veut durcir les exigences de revenus, de logement et de durée de résidence pour demander le regroupement familial.",
+  "score": 2,
+  "citation": "Gabriel Attal veut durcir le regroupement familial : 24 mois de présence au lieu de 18, la maîtrise du français, des conditions de logement et de ressources renforcées.",
   "niveau": "programme",
   "source": {
    "url": "https://attalpresident.fr/programme/mesures/durcir-regroupement-familial",
-   "consulte": "2026-11-16"
+   "consulte": "2026-12-14"
   },
-  "note": "",
+  "note": "Fiche mesure modifiée le 12 décembre 2026 : conditions durcies, sans suspension.",
   "statut": "valide"
  },
  {
@@ -5035,20 +4905,6 @@
    "consulte": "2026-11-16"
   },
   "note": "",
-  "statut": "valide"
- },
- {
-  "question": "q73",
-  "candidat": "tondelier",
-  "score": 2,
-  "citation": "la restauration de la police de proximité ou encore la régularisation des travailleurs sans-papiers",
-  "niveau": "candidat",
-  "source": {
-   "url": "https://www.lagazettefrance.fr/article/presidentielle-tondelier-propose-un-socle-programmatique-aux-autres-partis-de-gauche",
-   "consulte": "2026-11-16",
-   "media": "AFP, via La Gazette France"
-  },
-  "note": "« Socle » de propositions soumis aux partis de gauche, rapporté par l'AFP.",
   "statut": "valide"
  },
  {
@@ -5664,20 +5520,6 @@
   "statut": "valide"
  },
  {
-  "question": "q88",
-  "candidat": "tondelier",
-  "score": 2,
-  "citation": "un ISF climatique",
-  "niveau": "programme",
-  "source": {
-   "url": "https://www.lagazettefrance.fr/article/2027-les-ecologistes-veulent-instaurer-la-premiere-republique-ecologique-et-citoyenne",
-   "consulte": "2026-11-16",
-   "media": "AFP, via La Gazette France"
-  },
-  "note": "Projet des Écologistes, cité par l'AFP.",
-  "statut": "valide"
- },
- {
   "question": "q89",
   "candidat": "philippe",
   "score": 2,
@@ -6110,20 +5952,6 @@
  },
  {
   "question": "q100",
-  "candidat": "tondelier",
-  "score": 1,
-  "citation": "Les Ecologistes entendent mettre fin au \"présidentialisme\"",
-  "niveau": "programme",
-  "source": {
-   "url": "https://www.lagazettefrance.fr/article/2027-les-ecologistes-veulent-instaurer-la-premiere-republique-ecologique-et-citoyenne",
-   "consulte": "2026-11-16",
-   "media": "AFP, via La Gazette France"
-  },
-  "note": "Projet des Écologistes, rapporté par l'AFP.",
-  "statut": "valide"
- },
- {
-  "question": "q100",
   "candidat": "nda",
   "score": -1,
   "citation": "L’esprit de la Ve République a été trahi par les partis.",
@@ -6468,7 +6296,7 @@
   "citation": "démantèlement de la machine de guerre française, 2ème exportateur d'armes mondial",
   "niveau": "programme",
   "source": {
-   "url": "https://anasse2027.fr/programme",
+   "url": "https://anasse2027.fr/programme/depliant-anasse-2027.pdf",
    "consulte": "2026-11-16"
   },
   "note": "Premières mesures de campagne.",
@@ -6776,14 +6604,14 @@
  {
   "question": "q115",
   "candidat": "melenchon",
-  "score": 1,
-  "citation": "C’est une affaire de santé publique ! L’heure est venue de changer de stratégie",
+  "score": 2,
+  "citation": "Nous légaliserons et encadrerons la consommation, la production et la vente de cannabis dans des conditions permettant de lutter contre l’addiction.",
   "niveau": "programme",
   "source": {
-   "url": "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre4",
-   "consulte": "2026-11-16"
+   "url": "https://melenchon2027.fr/programme/les-accords-de-coalition/",
+   "consulte": "2026-12-17"
   },
-  "note": "Approche de santé publique, sans légalisation explicite dans cet extrait.",
+  "note": "Accord de coalition LFI-Écologistes.",
   "statut": "valide"
  },
  {
@@ -7184,20 +7012,6 @@
  },
  {
   "question": "q125",
-  "candidat": "tondelier",
-  "score": -2,
-  "citation": "L’écologiste Marine Tondelier soutient le même projet.",
-  "niveau": "candidat",
-  "source": {
-   "url": "https://www.sudradio.fr/politique/presidentielle-2027-que-proposent-les-candidats-pour-lutter-contre-la-flambee-des-prix-du-carburant",
-   "consulte": "2026-11-16",
-   "media": "Sud Radio, 16 septembre 2026"
-  },
-  "note": "Aide ciblée financée par une taxation des superprofits.",
-  "statut": "valide"
- },
- {
-  "question": "q125",
   "candidat": "melenchon",
   "score": -1,
   "citation": "Il estime que la solution se trouve dans le blocage des prix à 1,70 euro par litre.",
@@ -7370,20 +7184,6 @@
  },
  {
   "question": "q128",
-  "candidat": "tondelier",
-  "score": 2,
-  "citation": "l'augmentation du salaire des enseignants de 15% sur le quinquennat",
-  "niveau": "candidat",
-  "source": {
-   "url": "https://www.lagazettefrance.fr/article/presidentielle-tondelier-propose-un-socle-programmatique-aux-autres-partis-de-gauche",
-   "consulte": "2026-11-16",
-   "media": "AFP, via La Gazette France"
-  },
-  "note": "« Socle » de propositions soumis aux partis de gauche, rapporté par l'AFP.",
-  "statut": "valide"
- },
- {
-  "question": "q128",
   "candidat": "retailleau",
   "score": 2,
   "citation": "revaloriser nettement le salaire de nos professeurs",
@@ -7463,7 +7263,7 @@
  {
   "question": "q129",
   "candidat": "egger",
-  "score": 0,
+  "score": 1,
   "citation": "si les Français décident que la France doit quitter l’Union européenne, ce qui est leur droit, le président respectera leur volonté et négociera la sortie dans leur intérêt",
   "niveau": "programme",
   "source": {
@@ -7502,12 +7302,12 @@
  {
   "question": "q131",
   "candidat": "attal",
-  "score": 1,
-  "citation": "Instaurer la perpétuité réelle pour les prédateurs sexuels en série",
+  "score": 2,
+  "citation": "et la perpétuité réelle, sans aménagement possible, pour les auteurs de viols en série et les prédateurs sexuels les plus dangereux.",
   "niveau": "programme",
   "source": {
-   "url": "https://attalpresident.fr/programme",
-   "consulte": "2026-11-16"
+   "url": "https://attalpresident.fr/programme/france-puissante/en-finir-avec-l-impunite",
+   "consulte": "2026-12-31"
   },
   "note": "Limitée aux prédateurs sexuels en série.",
   "statut": "valide"
@@ -7553,29 +7353,15 @@
  },
  {
   "question": "q134",
-  "candidat": "tondelier",
-  "score": 2,
-  "citation": "Son programme défend notamment la sortie du nucléaire",
-  "niveau": "candidat",
-  "source": {
-   "url": "https://entrevue.fr/elections/presidentielle-2027-marine-tondelier-veut-simposer-comme-la-candidate-de-lecologie-et-du-rassemblement/",
-   "consulte": "2026-11-16",
-   "media": "Entrevue"
-  },
-  "note": "Description du programme par la presse, pas une citation de la candidate.",
-  "statut": "valide"
- },
- {
-  "question": "q134",
   "candidat": "melenchon",
-  "score": 1,
-  "citation": "Le nucléaire n’est pas non plus une solution d’avenir.",
+  "score": 2,
+  "citation": "Nous planifierons la sortie du nucléaire, avec l’arrêt progressif du parc constitué de centrales vieillissantes, et la fin des nouveaux programmes EPR-2 et des petits réacteurs modulaires (SMR).",
   "niveau": "programme",
   "source": {
-   "url": "https://melenchon2027.fr/programme/livre/pour-une-bifurcation-ecologique-et-sociale/chapitre3",
-   "consulte": "2026-11-16"
+   "url": "https://melenchon2027.fr/programme/les-accords-de-coalition/",
+   "consulte": "2026-12-17"
   },
-  "note": "Le programme prévoit 100 % d'énergies renouvelables.",
+  "note": "Accord de coalition LFI-Écologistes.",
   "statut": "valide"
  },
  {
@@ -7620,14 +7406,14 @@
  {
   "question": "q135",
   "candidat": "nda",
-  "score": 2,
-  "citation": "Mettre fin à la tarification à l’acte de soins pour les établissements de santé",
+  "score": 1,
+  "citation": "Mettre fin à la domination de la tarification à l’activité, qui a parfois conduit à privilégier le volume des actes et la logique de facturation au détriment de la qualité et de la continuité des soins.",
   "niveau": "programme",
   "source": {
    "url": "https://www.debout-la-france.fr/projet/sante/",
-   "consulte": "2026-11-16"
+   "consulte": "2026-12-24"
   },
-  "note": "Remplacée par un financement reposant sur un panier de critères objectifs.",
+  "note": "Chapitre santé réécrit (décembre 2026) : financement reposant sur un panier de critères objectifs ; la T2A n'est plus supprimée mais cesse de dominer.",
   "statut": "valide"
  },
  {
@@ -7830,61 +7616,46 @@
  {
   "question": "q129",
   "candidat": "attal",
-  "score": -1,
-  "citation": null,
-  "niveau": "silence",
+  "score": -2,
+  "citation": "Bâtir les États-Unis d'Europe",
+  "niveau": "programme",
   "source": {
    "url": "https://attalpresident.fr/programme",
-   "consulte": "2026-11-16"
+   "consulte": "2026-12-31"
   },
-  "recherche": {
-   "sujet": "la sortie de l'Union européenne",
-   "fichiers": 121,
-   "caracteres": 238138
-  },
-  "note": "Ne propose pas la sortie de l'Union européenne : aucune mention dans son programme complet. Ce n'est pas une position déclarée.",
+  "note": "Programme : intégration européenne renforcée, retour du Royaume-Uni dans l'UE ; remplace une déduction du silence.",
   "statut": "valide"
  },
  {
   "question": "q129",
   "candidat": "glucksmann",
-  "score": -1,
-  "citation": null,
-  "niveau": "silence",
+  "score": -2,
+  "citation": "nous assumerons un bond en avant de la construction politique européenne",
+  "niveau": "programme",
   "source": {
-   "url": "https://place-publique.eu/document/6J8wjk3EW8dBCLwKxa7J96/projet-placepublique-acte1.pdf",
-   "consulte": "2026-11-16"
+   "url": "https://www.place-publique.eu/pages/59EfFYTpFlj2lJhQ92PXsy/les-combats",
+   "consulte": "2026-12-31"
   },
-  "recherche": {
-   "sujet": "la sortie de l'Union européenne",
-   "fichiers": 3,
-   "caracteres": 124452
-  },
-  "note": "Ne propose pas la sortie de l'Union européenne : aucune mention dans son programme complet. Ce n'est pas une position déclarée.",
+  "note": "Place publique, « Les combats » : ambition fédérale pour l'Europe ; remplace une déduction du silence.",
   "statut": "valide"
  },
  {
   "question": "q129",
   "candidat": "lisnard",
-  "score": -1,
-  "citation": null,
-  "niveau": "silence",
+  "score": -2,
+  "citation": "Nous n’avons pas vocation à sortir de l’Europe.",
+  "niveau": "candidat",
   "source": {
-   "url": "https://www.unenouvelleenergie.fr/notre-programme/",
-   "consulte": "2026-11-16"
+   "url": "https://nouvelle-energie-media-prod.s3.fr-par.scw.cloud/media/legacy/2026/06/Discours-de-David-Lisnard-a-Bayeux-17062026.pdf",
+   "consulte": "2026-12-31"
   },
-  "recherche": {
-   "sujet": "la sortie de l'Union européenne",
-   "fichiers": 14,
-   "caracteres": 239461
-  },
-  "note": "Ne propose pas la sortie de l'Union européenne : aucune mention dans son programme complet. Ce n'est pas une position déclarée.",
+  "note": "Discours de Bayeux du 17 juin 2026, publié par le parti ; remplace une déduction du silence.",
   "statut": "valide"
  },
  {
   "question": "q129",
   "candidat": "melenchon",
-  "score": -1,
+  "score": 1,
   "citation": null,
   "niveau": "silence",
   "source": {
@@ -7902,55 +7673,54 @@
  {
   "question": "q129",
   "candidat": "philippe",
-  "score": -1,
-  "citation": null,
-  "niveau": "silence",
+  "score": -2,
+  "citation": "L’appartenance à l’Union européenne : moi, je suis un Européen convaincu, même si parfois il m’arrive de critiquer l’Europe.",
+  "niveau": "candidat",
   "source": {
-   "url": "https://www.edouardphilippe.fr/programme",
-   "consulte": "2026-11-16"
+   "url": "https://www.edouardphilippe.fr/a-propos",
+   "consulte": "2026-12-31"
   },
-  "recherche": {
-   "sujet": "la sortie de l'Union européenne",
-   "fichiers": 18,
-   "caracteres": 147763
-  },
-  "note": "Ne propose pas la sortie de l'Union européenne : aucune mention dans son programme complet. Ce n'est pas une position déclarée.",
+  "note": "Réponse à « La chose sur laquelle tu ne transigeras jamais ? » (page À propos de son site) ; remplace une déduction du silence.",
   "statut": "valide"
  },
  {
   "question": "q129",
   "candidat": "retailleau",
-  "score": -1,
-  "citation": null,
-  "niveau": "silence",
+  "score": -2,
+  "citation": "Le droit de l'Union restera au-dessus de nos lois, faute de quoi ce serait un Frexit juridique dont nous ne voulons pas.",
+  "niveau": "programme",
   "source": {
-   "url": "https://republicains.fr/nos-propositions/",
-   "consulte": "2026-11-16"
+   "url": "https://www.avecretailleau.fr/projet/mesure/investir-toutes-les-autorites-publiques-francaises-du",
+   "consulte": "2026-12-24"
   },
-  "recherche": {
-   "sujet": "la sortie de l'Union européenne",
-   "fichiers": 11,
-   "caracteres": 522050
+  "note": "Projet de campagne, mesure sur la primauté de la Constitution : rejette explicitement le Frexit, y compris juridique ; remplace la déduction du silence.",
+  "statut": "valide"
+ },
+ {
+  "question": "q125",
+  "candidat": "polony",
+  "score": 1,
+  "citation": "La France pourrait remettre en place une TICPE flottante, comme je le propose depuis des mois.",
+  "niveau": "candidat",
+  "source": {
+   "url": "https://natachapolony2027.fr/projet/carburants",
+   "consulte": "2026-12-24",
+   "media": "Site de campagne"
   },
-  "note": "Ne propose pas la sortie de l'Union européenne : aucune mention dans son programme complet. Ce n'est pas une position déclarée.",
+  "note": "Proposition « Carburants » (vidéo du 23 septembre 2026) : la taxe baisse quand le prix hors taxe monte ; rien sur les aides ciblées.",
   "statut": "valide"
  },
  {
   "question": "q129",
   "candidat": "roussel",
   "score": -1,
-  "citation": null,
-  "niveau": "silence",
+  "citation": "La bataille pour une nouvelle construction européenne doit s’appuyer sur les luttes.",
+  "niveau": "programme",
   "source": {
    "url": "https://assets.nationbuilder.com/pcf/pages/42499/attachments/original/1784128307/document_1095_CommunisteS_40e_Congre%CC%80s.pdf",
-   "consulte": "2026-11-16"
+   "consulte": "2026-12-31"
   },
-  "recherche": {
-   "sujet": "la sortie de l'Union européenne",
-   "fichiers": 1,
-   "caracteres": 243911
-  },
-  "note": "Ne propose pas la sortie de l'Union européenne : aucune mention dans son programme complet. Ce n'est pas une position déclarée.",
+  "note": "Texte du 40e congrès du PCF : réorienter l'Union, pas la quitter ; le congrès renvoie à un débat interne sur le positionnement envers l'UE d'ici 2028, d'où -1 et non -2 ; remplace une déduction du silence.",
   "statut": "valide"
  },
  {
@@ -7978,8 +7748,8 @@
   "citation": null,
   "niveau": "silence",
   "source": {
-   "url": "https://republicains.fr/nos-propositions/",
-   "consulte": "2026-11-16"
+   "url": "https://www.avecretailleau.fr/projet",
+   "consulte": "2026-12-24"
   },
   "recherche": {
    "sujet": "",
@@ -8010,19 +7780,27 @@
  {
   "question": "q11",
   "candidat": "attal",
-  "score": -1,
-  "citation": null,
-  "niveau": "silence",
+  "score": 1,
+  "citation": "Réduire à quatre les types de peines avec des seuils minimaux.",
+  "niveau": "programme",
   "source": {
-   "url": "https://attalpresident.fr/programme",
-   "consulte": "2026-11-16"
+   "url": "https://doc.attal.app/programme.pdf",
+   "consulte": "2026-12-31"
   },
-  "recherche": {
-   "sujet": "",
-   "fichiers": 121,
-   "caracteres": 238138
+  "note": "Livret programme de décembre 2026 : seuils minimaux pour toutes les peines, sans mention propre aux récidivistes ; remplace une déduction du silence.",
+  "statut": "valide"
+ },
+ {
+  "question": "q53",
+  "candidat": "attal",
+  "score": 2,
+  "citation": "Faire du maire l’élu le plus puissant de France : un droit de veto sur la fermeture d’un service public dans sa commune, la maîtrise de l’urbanisme et des logements sociaux, des pouvoirs de police renforcés.",
+  "niveau": "programme",
+  "source": {
+   "url": "https://doc.attal.app/programme.pdf",
+   "consulte": "2026-12-31"
   },
-  "note": "Ne propose pas ce changement : aucune mention dans son programme complet. Ce n'est pas une position déclarée.",
+  "note": "Livret programme de décembre 2026, partie « Un fédéralisme à la française ».",
   "statut": "valide"
  },
  {
@@ -8176,8 +7954,8 @@
   "citation": null,
   "niveau": "silence",
   "source": {
-   "url": "https://republicains.fr/nos-propositions/",
-   "consulte": "2026-11-16"
+   "url": "https://www.avecretailleau.fr/projet",
+   "consulte": "2026-12-24"
   },
   "recherche": {
    "sujet": "",
@@ -8280,19 +8058,14 @@
  {
   "question": "q14",
   "candidat": "retailleau",
-  "score": -1,
-  "citation": null,
-  "niveau": "silence",
+  "score": 2,
+  "citation": "Étendre à l'université la laïcité de la loi de 2004, interdire les signes religieux ostensibles",
+  "niveau": "programme",
   "source": {
-   "url": "https://republicains.fr/nos-propositions/",
-   "consulte": "2026-11-16"
+   "url": "https://www.avecretailleau.fr/projet/mesure/ancrer-la-republique-dans-les-amphitheatres-assurer-le",
+   "consulte": "2026-12-21"
   },
-  "recherche": {
-   "sujet": "",
-   "fichiers": 11,
-   "caracteres": 522050
-  },
-  "note": "Ne propose pas ce changement : aucune mention dans son programme complet. Ce n'est pas une position déclarée.",
+  "note": "Projet de campagne, mesure 137 : charte de la laïcité contraignante dans chaque université.",
   "statut": "valide"
  },
  {
@@ -8428,8 +8201,8 @@
   "citation": null,
   "niveau": "silence",
   "source": {
-   "url": "https://republicains.fr/nos-propositions/",
-   "consulte": "2026-11-16"
+   "url": "https://www.avecretailleau.fr/projet",
+   "consulte": "2026-12-24"
   },
   "recherche": {
    "sujet": "",
@@ -8608,8 +8381,8 @@
   "citation": null,
   "niveau": "silence",
   "source": {
-   "url": "https://republicains.fr/nos-propositions/",
-   "consulte": "2026-11-16"
+   "url": "https://www.avecretailleau.fr/projet",
+   "consulte": "2026-12-24"
   },
   "recherche": {
    "sujet": "",
@@ -8680,8 +8453,8 @@
   "citation": null,
   "niveau": "silence",
   "source": {
-   "url": "https://republicains.fr/nos-propositions/",
-   "consulte": "2026-11-16"
+   "url": "https://www.avecretailleau.fr/projet",
+   "consulte": "2026-12-24"
   },
   "recherche": {
    "sujet": "",
@@ -8734,8 +8507,8 @@
   "citation": null,
   "niveau": "silence",
   "source": {
-   "url": "https://republicains.fr/nos-propositions/",
-   "consulte": "2026-11-16"
+   "url": "https://www.avecretailleau.fr/projet",
+   "consulte": "2026-12-24"
   },
   "recherche": {
    "sujet": "",
@@ -8780,13 +8553,13 @@
   "question": "q27",
   "candidat": "attal",
   "score": 1,
-  "citation": "Gabriel Attal veut atténuer l'excuse de minorité pour les actes les plus graves et les récidives.",
+  "citation": "Gabriel Attal veut que l'excuse de minorité ne soit plus automatique.",
   "niveau": "programme",
   "source": {
    "url": "https://attalpresident.fr/programme/mesures/excuse-de-minorite-attenuee",
-   "consulte": "2026-12-03"
+   "consulte": "2026-12-14"
   },
-  "note": "Atténuation de l'excuse de minorité, sans abaissement de l'âge de la majorité pénale.",
+  "note": "Fiche mesure modifiée le 12 décembre 2026 : fin du caractère automatique de l'excuse de minorité, sans abaissement de l'âge de la majorité pénale.",
   "statut": "valide"
  },
  {
@@ -8846,19 +8619,196 @@
  {
   "question": "q27",
   "candidat": "retailleau",
-  "score": -1,
-  "citation": null,
-  "niveau": "silence",
+  "score": 1,
+  "citation": "Les peines plancher, la réforme de l'excuse de minorité et la rétention des étrangers dangereux sont impossibles sans révision constitutionnelle.",
+  "niveau": "programme",
   "source": {
-   "url": "https://republicains.fr/nos-propositions/",
-   "consulte": "2026-11-16"
+   "url": "https://www.avecretailleau.fr/projet/mesure/inscrire-le-droit-a-la-securite-dans-la-constitution",
+   "consulte": "2026-12-21"
   },
-  "recherche": {
-   "sujet": "",
-   "fichiers": 11,
-   "caracteres": 522050
+  "note": "Contexte de la mesure 7 : réforme de l'excuse de minorité, sans abaissement annoncé de l'âge de la majorité pénale. Le volet Justice du projet est annoncé « à venir ».",
+  "statut": "valide"
+ },
+ {
+  "question": "q10",
+  "candidat": "retailleau",
+  "score": 1,
+  "citation": "Conditionner l'accès des étrangers aux prestations sociales à cinq ans de séjour régulier et de travail en France",
+  "niveau": "programme",
+  "source": {
+   "url": "https://www.avecretailleau.fr/projet/mesure/conditionner-les-prestations-sociales-a-cinq-ans-de-sejour",
+   "consulte": "2026-12-21"
   },
-  "note": "Ne propose pas ce changement : aucune mention dans son programme complet. Ce n'est pas une position déclarée.",
+  "note": "Projet de campagne, mesure 10 : condition de durée imposée aux étrangers, inscrite dans la Constitution, sans réserver les prestations aux Français.",
+  "statut": "valide"
+ },
+ {
+  "question": "q09",
+  "candidat": "retailleau",
+  "score": 2,
+  "citation": "Faire fixer par la loi des quotas de visas et de titres de séjour",
+  "niveau": "programme",
+  "source": {
+   "url": "https://www.avecretailleau.fr/projet/mesure/faire-fixer-par-la-loi-des-quotas-migratoires",
+   "consulte": "2026-12-21"
+  },
+  "note": "Projet de campagne, mesures 9, 125, 126 et 128 : quotas votés par le Parlement, immigration de travail « strictement » limitée, flux d'étudiants étrangers divisé par deux, immigration familiale rendue « exceptionnelle ».",
+  "statut": "valide"
+ },
+ {
+  "question": "q46",
+  "candidat": "retailleau",
+  "score": 2,
+  "citation": "maintenir en rétention jusqu'à 24 mois les sortants de prison et profils dangereux",
+  "niveau": "programme",
+  "source": {
+   "url": "https://www.avecretailleau.fr/projet/mesure/faire-du-depart-force-et-immediat-la-regle",
+   "consulte": "2026-12-21"
+  },
+  "note": "Projet de campagne, mesure 124 : rétention allongée pour certains profils, moyens de la lutte contre l'immigration irrégulière portés à environ 4 milliards d'euros par an ; rien sur le nombre de centres de rétention.",
+  "statut": "valide"
+ },
+ {
+  "question": "q70",
+  "candidat": "retailleau",
+  "score": 2,
+  "citation": "Rendre obligatoire l'expulsion de tout étranger condamné pénalement ou menaçant l'ordre public, sans qu'aucune norme puisse y faire obstacle.",
+  "niveau": "programme",
+  "source": {
+   "url": "https://www.avecretailleau.fr/projet/mesure/rendre-a-la-france-la-maitrise-de-son-immigration",
+   "consulte": "2026-12-21"
+  },
+  "note": "Projet de campagne, mesure 8 : principe inscrit dans la Constitution.",
+  "statut": "valide"
+ },
+ {
+  "question": "q93",
+  "candidat": "retailleau",
+  "score": -2,
+  "citation": "Limiter strictement l'immigration de travail aux talents et saisonniers",
+  "niveau": "programme",
+  "source": {
+   "url": "https://www.avecretailleau.fr/projet/mesure/limiter-strictement-l-immigration-de-travail-a-nos-besoins",
+   "consulte": "2026-12-21"
+  },
+  "note": "Projet de campagne, mesure 125 : système à points, titres temporaires sans droit à l'installation.",
+  "statut": "valide"
+ },
+ {
+  "question": "q25",
+  "candidat": "retailleau",
+  "score": -2,
+  "citation": "Supprimer l'admission exceptionnelle au séjour et le mécanisme des métiers en tension",
+  "niveau": "programme",
+  "source": {
+   "url": "https://www.avecretailleau.fr/projet/mesure/interdire-les-regularisations-automatiques",
+   "consulte": "2026-12-21"
+  },
+  "note": "Projet de campagne, mesures 125 et 130 : fin des régularisations par le travail.",
+  "statut": "valide"
+ },
+ {
+  "question": "q59",
+  "candidat": "retailleau",
+  "score": 2,
+  "citation": "soumettre immédiatement au référendum, par l'article 89 de la Constitution, le projet de loi constitutionnelle relatif à l'équilibre des finances publiques",
+  "niveau": "programme",
+  "source": {
+   "url": "https://www.avecretailleau.fr/projet/mesure/la-regle-d-or-de-2011",
+   "consulte": "2026-12-21"
+  },
+  "note": "Projet de campagne, mesure 114 : texte adopté par les deux assemblées en 2011.",
+  "statut": "valide"
+ },
+ {
+  "question": "q86",
+  "candidat": "retailleau",
+  "score": 2,
+  "citation": "un Revenu familial de 240 euros par enfant, versé chaque mois à tous, dès le premier enfant, de la naissance à dix-huit ans",
+  "niveau": "programme",
+  "source": {
+   "url": "https://www.avecretailleau.fr/projet/mesure/verser-240-euros-par-mois-par-enfant-mineur",
+   "consulte": "2026-12-21"
+  },
+  "note": "Projet de campagne, mesure 74 : versement conditionné à la résidence régulière et à cinq ans d'activité professionnelle.",
+  "statut": "valide"
+ },
+ {
+  "question": "q18",
+  "candidat": "retailleau",
+  "score": 1,
+  "citation": "don familial exonéré jusqu'à 150 000 euros par donateur pour un bénéficiaire de moins de 30 ans",
+  "niveau": "programme",
+  "source": {
+   "url": "https://www.avecretailleau.fr/projet/mesure/debloquer-la-transmission-entre-generations",
+   "consulte": "2026-12-21"
+  },
+  "note": "Projet de campagne, mesures 65 et 81 : exonération des dons familiaux pendant trois ans ; mesure 32 : droits différés pour les entreprises transmises. Pas de suppression générale.",
+  "statut": "valide"
+ },
+ {
+  "question": "q40",
+  "candidat": "retailleau",
+  "score": -2,
+  "citation": "il ne pourra plus fonder une interdiction administrative de louer",
+  "niveau": "programme",
+  "source": {
+   "url": "https://www.avecretailleau.fr/projet/mesure/lever-les-interdictions-de-louer-liees-au-dpe",
+   "consulte": "2026-12-21"
+  },
+  "note": "Projet de campagne, mesure 66 : le DPE redevient informatif.",
+  "statut": "valide"
+ },
+ {
+  "question": "q98",
+  "candidat": "retailleau",
+  "score": -2,
+  "citation": "mettre fin à la règle non écrite du 80-20, qui bride depuis quarante ans un enseignement de plus en plus demandé",
+  "niveau": "programme",
+  "source": {
+   "url": "https://www.avecretailleau.fr/projet/mesure/instaurer-une-veritable-gestion-des-ressources-humaines-et",
+   "consulte": "2026-12-21"
+  },
+  "note": "Projet de campagne, mesure 13 : la règle du « 80-20 » répartit les postes d'enseignants entre public et privé sous contrat ; la supprimer ouvre l'extension du privé sous contrat.",
+  "statut": "valide"
+ },
+ {
+  "question": "q119",
+  "candidat": "retailleau",
+  "score": 2,
+  "citation": "Recentrer les programmes du primaire sur le lire, écrire, compter, ainsi que sur l'histoire et la géographie de la France.",
+  "niveau": "programme",
+  "source": {
+   "url": "https://www.avecretailleau.fr/projet/mesure/liberer-les-etablissements-et-rendre-aux-familles-la",
+   "consulte": "2026-12-21"
+  },
+  "note": "Projet de campagne, mesure 18 : priorité aux savoirs fondamentaux et à l'histoire de France ; pas de mention d'un récit national.",
+  "statut": "valide"
+ },
+ {
+  "question": "q53",
+  "candidat": "retailleau",
+  "score": 1,
+  "citation": "Retirer la voie professionnelle du giron de l'Éducation nationale. Les régions planifient la carte des formations par bassin d'emploi",
+  "niveau": "programme",
+  "source": {
+   "url": "https://www.avecretailleau.fr/projet/mesure/confier-la-voie-professionnelle-aux-regions-et-aux-branches",
+   "consulte": "2026-12-21"
+  },
+  "note": "Projet de campagne, mesure 34 : transfert ciblé aux régions ; en matière de logement, le préfet devient le pivot de la politique de construction (mesure 59).",
+  "statut": "valide"
+ },
+ {
+  "question": "q112",
+  "candidat": "retailleau",
+  "score": 2,
+  "citation": "Commander en priorité aux entreprises françaises et européennes les briques critiques de défense fondées sur l'IA",
+  "niveau": "programme",
+  "source": {
+   "url": "https://www.avecretailleau.fr/projet/mesure/multiplier-par-cinq-les-moyens-de-l-ia-de-defense",
+   "consulte": "2026-12-21"
+  },
+  "note": "Projet de campagne, mesure 104 : limité à l'intelligence artificielle de défense ; le projet n'a pas de chapitre Défense.",
   "statut": "valide"
  },
  {
@@ -8958,8 +8908,8 @@
   "citation": null,
   "niveau": "silence",
   "source": {
-   "url": "https://republicains.fr/nos-propositions/",
-   "consulte": "2026-11-16"
+   "url": "https://www.avecretailleau.fr/projet",
+   "consulte": "2026-12-24"
   },
   "recherche": {
    "sujet": "",
@@ -9048,8 +8998,8 @@
   "citation": null,
   "niveau": "silence",
   "source": {
-   "url": "https://republicains.fr/nos-propositions/",
-   "consulte": "2026-11-16"
+   "url": "https://www.avecretailleau.fr/projet",
+   "consulte": "2026-12-24"
   },
   "recherche": {
    "sujet": "",
@@ -9174,31 +9124,13 @@
   "citation": null,
   "niveau": "silence",
   "source": {
-   "url": "https://republicains.fr/nos-propositions/",
-   "consulte": "2026-11-16"
+   "url": "https://www.avecretailleau.fr/projet",
+   "consulte": "2026-12-24"
   },
   "recherche": {
    "sujet": "",
    "fichiers": 11,
    "caracteres": 522050
-  },
-  "note": "Ne propose pas ce changement : aucune mention dans son programme complet. Ce n'est pas une position déclarée.",
-  "statut": "valide"
- },
- {
-  "question": "q32",
-  "candidat": "attal",
-  "score": -1,
-  "citation": null,
-  "niveau": "silence",
-  "source": {
-   "url": "https://attalpresident.fr/programme",
-   "consulte": "2026-11-16"
-  },
-  "recherche": {
-   "sujet": "",
-   "fichiers": 121,
-   "caracteres": 238138
   },
   "note": "Ne propose pas ce changement : aucune mention dans son programme complet. Ce n'est pas une position déclarée.",
   "statut": "valide"
@@ -9264,8 +9196,8 @@
   "citation": null,
   "niveau": "silence",
   "source": {
-   "url": "https://republicains.fr/nos-propositions/",
-   "consulte": "2026-11-16"
+   "url": "https://www.avecretailleau.fr/projet",
+   "consulte": "2026-12-24"
   },
   "recherche": {
    "sujet": "",
@@ -9350,19 +9282,14 @@
  {
   "question": "q35",
   "candidat": "attal",
-  "score": -1,
-  "citation": null,
-  "niveau": "silence",
+  "score": -2,
+  "citation": "défendre l’exception culturelle française et assumer un audiovisuel public fort.",
+  "niveau": "programme",
   "source": {
-   "url": "https://attalpresident.fr/programme",
-   "consulte": "2026-11-16"
+   "url": "https://doc.attal.app/programme.pdf",
+   "consulte": "2026-12-31"
   },
-  "recherche": {
-   "sujet": "",
-   "fichiers": 121,
-   "caracteres": 238138
-  },
-  "note": "Ne propose pas ce changement : aucune mention dans son programme complet. Ce n'est pas une position déclarée.",
+  "note": "Livret programme de décembre 2026 : défend l'audiovisuel public ; remplace une déduction du silence.",
   "statut": "valide"
  },
  {
@@ -9386,7 +9313,7 @@
  {
   "question": "q35",
   "candidat": "lisnard",
-  "score": -1,
+  "score": 1,
   "citation": null,
   "niveau": "silence",
   "source": {
@@ -9489,19 +9416,27 @@
  {
   "question": "q36",
   "candidat": "retailleau",
-  "score": -1,
-  "citation": null,
-  "niveau": "silence",
+  "score": 1,
+  "citation": "Le projet mise sur la régulation de l'installation là où l'offre manque",
+  "niveau": "programme",
   "source": {
-   "url": "https://republicains.fr/nos-propositions/",
-   "consulte": "2026-11-16"
+   "url": "https://www.avecretailleau.fr/projet/faq",
+   "consulte": "2026-12-21"
   },
-  "recherche": {
-   "sujet": "",
-   "fichiers": 11,
-   "caracteres": 522050
+  "note": "FAQ du projet de campagne ; la formulation ne précise pas de contrainte dans les zones déjà bien dotées. Le thème Santé est annoncé « à venir ».",
+  "statut": "valide"
+ },
+ {
+  "question": "q11",
+  "candidat": "retailleau",
+  "score": 1,
+  "citation": "Les peines plancher, la réforme de l'excuse de minorité et la rétention des étrangers dangereux sont impossibles sans révision constitutionnelle.",
+  "niveau": "programme",
+  "source": {
+   "url": "https://www.avecretailleau.fr/projet/mesure/inscrire-le-droit-a-la-securite-dans-la-constitution",
+   "consulte": "2026-12-21"
   },
-  "note": "Ne propose pas ce changement : aucune mention dans son programme complet. Ce n'est pas une position déclarée.",
+  "note": "Contexte de la mesure 7 (droit à la sécurité dans la Constitution) : les peines plancher sont présentées comme un objectif que la révision doit rendre possible. Le volet Justice du projet est annoncé « à venir ».",
   "statut": "valide"
  },
  {
@@ -9673,8 +9608,8 @@
   "citation": null,
   "niveau": "silence",
   "source": {
-   "url": "https://republicains.fr/nos-propositions/",
-   "consulte": "2026-11-16"
+   "url": "https://www.avecretailleau.fr/projet",
+   "consulte": "2026-12-24"
   },
   "recherche": {
    "sujet": "",
@@ -9759,19 +9694,14 @@
  {
   "question": "q42",
   "candidat": "retailleau",
-  "score": -1,
-  "citation": null,
-  "niveau": "silence",
+  "score": 2,
+  "citation": "Lorsqu'une interprétation jurisprudentielle d'un traité international fera obstacle à une loi que les Français ont souhaitée, le peuple par référendum, ou le Parlement par une loi organique, pourra faire primer la loi française sur cette interprétation.",
+  "niveau": "programme",
   "source": {
-   "url": "https://republicains.fr/nos-propositions/",
-   "consulte": "2026-11-16"
+   "url": "https://www.avecretailleau.fr/projet/mesure/introduire-dans-la-constitution-une-clause-de-sauvegarde",
+   "consulte": "2026-12-21"
   },
-  "recherche": {
-   "sujet": "",
-   "fichiers": 11,
-   "caracteres": 522050
-  },
-  "note": "Ne propose pas ce changement : aucune mention dans son programme complet. Ce n'est pas une position déclarée.",
+  "note": "Projet de campagne, mesure 3 (clause de sauvegarde nationale) ; la FAQ du projet écarte une sortie de la Convention européenne des droits de l'homme.",
   "statut": "valide"
  },
  {
@@ -9788,24 +9718,6 @@
    "sujet": "",
    "fichiers": 1,
    "caracteres": 243911
-  },
-  "note": "Ne propose pas ce changement : aucune mention dans son programme complet. Ce n'est pas une position déclarée.",
-  "statut": "valide"
- },
- {
-  "question": "q43",
-  "candidat": "attal",
-  "score": -1,
-  "citation": null,
-  "niveau": "silence",
-  "source": {
-   "url": "https://attalpresident.fr/programme",
-   "consulte": "2026-11-16"
-  },
-  "recherche": {
-   "sujet": "",
-   "fichiers": 121,
-   "caracteres": 238138
   },
   "note": "Ne propose pas ce changement : aucune mention dans son programme complet. Ce n'est pas une position déclarée.",
   "statut": "valide"
@@ -9867,19 +9779,14 @@
  {
   "question": "q43",
   "candidat": "retailleau",
-  "score": -1,
-  "citation": null,
-  "niveau": "silence",
+  "score": 2,
+  "citation": "Cette maîtrise de l'entrée sur le territoire s'accompagnera de contrôles aux frontières intérieures sans limitation de temps.",
+  "niveau": "programme",
   "source": {
-   "url": "https://republicains.fr/nos-propositions/",
-   "consulte": "2026-11-16"
+   "url": "https://www.avecretailleau.fr/projet/mesure/faire-fixer-par-la-loi-des-quotas-migratoires",
+   "consulte": "2026-12-21"
   },
-  "recherche": {
-   "sujet": "",
-   "fichiers": 11,
-   "caracteres": 522050
-  },
-  "note": "Ne propose pas ce changement : aucune mention dans son programme complet. Ce n'est pas une position déclarée.",
+  "note": "Projet de campagne, mesure 9.",
   "statut": "valide"
  },
  {
@@ -9961,8 +9868,8 @@
   "citation": null,
   "niveau": "silence",
   "source": {
-   "url": "https://republicains.fr/nos-propositions/",
-   "consulte": "2026-11-16"
+   "url": "https://www.avecretailleau.fr/projet",
+   "consulte": "2026-12-24"
   },
   "recherche": {
    "sujet": "",
@@ -10065,19 +9972,14 @@
  {
   "question": "q45",
   "candidat": "retailleau",
-  "score": -1,
-  "citation": null,
-  "niveau": "silence",
+  "score": 2,
+  "citation": "fermer les droits au départ durable, supprimer l'AME",
+  "niveau": "programme",
   "source": {
-   "url": "https://republicains.fr/nos-propositions/",
-   "consulte": "2026-11-16"
+   "url": "https://www.avecretailleau.fr/projet/mesure/reduire-les-aides-sociales-accessibles-aux-etrangers",
+   "consulte": "2026-12-21"
   },
-  "recherche": {
-   "sujet": "",
-   "fichiers": 11,
-   "caracteres": 522050
-  },
-  "note": "Ne propose pas ce changement : aucune mention dans son programme complet. Ce n'est pas une position déclarée.",
+  "note": "Projet de campagne, mesure 121.",
   "statut": "valide"
  },
  {
@@ -10101,37 +10003,27 @@
  {
   "question": "q46",
   "candidat": "attal",
-  "score": -1,
-  "citation": null,
-  "niveau": "silence",
+  "score": 2,
+  "citation": "Gabriel Attal veut créer 3 000 places de rétention supplémentaires d'ici 2030.",
+  "niveau": "programme",
   "source": {
-   "url": "https://attalpresident.fr/programme",
-   "consulte": "2026-11-16"
+   "url": "https://attalpresident.fr/programme/mesures/places-de-retention-3-000-en-plus-2030",
+   "consulte": "2026-12-28"
   },
-  "recherche": {
-   "sujet": "",
-   "fichiers": 121,
-   "caracteres": 238138
-  },
-  "note": "Ne propose pas ce changement : aucune mention dans son programme complet. Ce n'est pas une position déclarée.",
+  "note": "Plus de places de rétention ; rien sur la durée de rétention.",
   "statut": "valide"
  },
  {
   "question": "q47",
   "candidat": "retailleau",
-  "score": -1,
-  "citation": null,
-  "niveau": "silence",
+  "score": 2,
+  "citation": "Accélérer les procédures d'asile, limiter les réexamens payants, héberger là où l'État le décide, instaurer un réexamen permanent des protections, resserrer la protection subsidiaire, et transférer les demandes vers les pays tiers sûrs",
+  "niveau": "programme",
   "source": {
-   "url": "https://republicains.fr/nos-propositions/",
-   "consulte": "2026-11-16"
+   "url": "https://www.avecretailleau.fr/projet/mesure/mettre-fin-au-devoiement-du-droit-d-asile-et-examiner-les",
+   "consulte": "2026-12-21"
   },
-  "recherche": {
-   "sujet": "",
-   "fichiers": 11,
-   "caracteres": 522050
-  },
-  "note": "Ne propose pas ce changement : aucune mention dans son programme complet. Ce n'est pas une position déclarée.",
+  "note": "Projet de campagne, mesure 127 ; demandeurs d'asile retenus aux frontières (mesure 122).",
   "statut": "valide"
  },
  {
@@ -10159,8 +10051,8 @@
   "citation": null,
   "niveau": "silence",
   "source": {
-   "url": "https://republicains.fr/nos-propositions/",
-   "consulte": "2026-11-16"
+   "url": "https://www.avecretailleau.fr/projet",
+   "consulte": "2026-12-24"
   },
   "recherche": {
    "sujet": "",
@@ -10267,8 +10159,8 @@
   "citation": null,
   "niveau": "silence",
   "source": {
-   "url": "https://republicains.fr/nos-propositions/",
-   "consulte": "2026-11-16"
+   "url": "https://www.avecretailleau.fr/projet",
+   "consulte": "2026-12-24"
   },
   "recherche": {
    "sujet": "",
@@ -10447,8 +10339,8 @@
   "citation": null,
   "niveau": "silence",
   "source": {
-   "url": "https://republicains.fr/nos-propositions/",
-   "consulte": "2026-11-16"
+   "url": "https://www.avecretailleau.fr/projet",
+   "consulte": "2026-12-24"
   },
   "recherche": {
    "sujet": "",
@@ -10749,19 +10641,14 @@
  {
   "question": "q62",
   "candidat": "philippe",
-  "score": -1,
-  "citation": null,
-  "niveau": "silence",
+  "score": 2,
+  "citation": "Je mettrai fin aux dérives des dépassements d'honoraires. Ils seront plafonnés.",
+  "niveau": "candidat",
   "source": {
-   "url": "https://www.edouardphilippe.fr/programme",
-   "consulte": "2026-11-16"
+   "url": "https://www.edouardphilippe.fr/questions-reponses/sante",
+   "consulte": "2026-12-24"
   },
-  "recherche": {
-   "sujet": "",
-   "fichiers": 18,
-   "caracteres": 147763
-  },
-  "note": "Ne propose pas ce changement : aucune mention dans son programme complet. Ce n'est pas une position déclarée.",
+  "note": "Questions-réponses santé du site de campagne (décembre 2026).",
   "statut": "valide"
  },
  {
@@ -10789,8 +10676,8 @@
   "citation": null,
   "niveau": "silence",
   "source": {
-   "url": "https://republicains.fr/nos-propositions/",
-   "consulte": "2026-11-16"
+   "url": "https://www.avecretailleau.fr/projet",
+   "consulte": "2026-12-24"
   },
   "recherche": {
    "sujet": "",
@@ -10838,24 +10725,6 @@
  },
  {
   "question": "q63",
-  "candidat": "glucksmann",
-  "score": -1,
-  "citation": null,
-  "niveau": "silence",
-  "source": {
-   "url": "https://place-publique.eu/document/6J8wjk3EW8dBCLwKxa7J96/projet-placepublique-acte1.pdf",
-   "consulte": "2026-11-16"
-  },
-  "recherche": {
-   "sujet": "",
-   "fichiers": 3,
-   "caracteres": 124452
-  },
-  "note": "Ne propose pas ce changement : aucune mention dans son programme complet. Ce n'est pas une position déclarée.",
-  "statut": "valide"
- },
- {
-  "question": "q63",
   "candidat": "philippe",
   "score": -1,
   "citation": null,
@@ -10876,11 +10745,11 @@
   "question": "q65",
   "candidat": "attal",
   "score": 1,
-  "citation": "Soutenir les petites retenues d'eau agricoles",
+  "citation": "Planifier et accélérer les petites retenues d'eau multi-usages, intégrées au paysage, et créer des stockages d'eau partagés pour sécuriser l'accès à l'eau.",
   "niveau": "programme",
   "source": {
-   "url": "https://attalpresident.fr/programme",
-   "consulte": "2026-12-03"
+   "url": "https://attalpresident.fr/programme/urgences/et-la-dette-climatique",
+   "consulte": "2026-12-31"
   },
   "note": "Petites retenues d'eau ; rien sur les méga-bassines.",
   "statut": "valide"
@@ -11153,19 +11022,14 @@
  {
   "question": "q69",
   "candidat": "retailleau",
-  "score": -1,
-  "citation": null,
-  "niveau": "silence",
+  "score": 2,
+  "citation": "Rendre l'immigration familiale exceptionnelle",
+  "niveau": "programme",
   "source": {
-   "url": "https://republicains.fr/nos-propositions/",
-   "consulte": "2026-11-16"
+   "url": "https://www.avecretailleau.fr/projet/theme/immigration",
+   "consulte": "2026-12-21"
   },
-  "recherche": {
-   "sujet": "",
-   "fichiers": 11,
-   "caracteres": 522050
-  },
-  "note": "Ne propose pas ce changement : aucune mention dans son programme complet. Ce n'est pas une position déclarée.",
+  "note": "Projet de campagne, mesure 128 : deux ans de présence avant de faire venir sa famille, ressources relevées, conjoints de Français soumis aux mêmes règles.",
   "statut": "valide"
  },
  {
@@ -11261,19 +11125,14 @@
  {
   "question": "q71",
   "candidat": "retailleau",
-  "score": -1,
-  "citation": null,
-  "niveau": "silence",
+  "score": 2,
+  "citation": "dénonciation de l'accord franco-algérien de 1968",
+  "niveau": "programme",
   "source": {
-   "url": "https://republicains.fr/nos-propositions/",
-   "consulte": "2026-11-16"
+   "url": "https://www.avecretailleau.fr/projet/mesure/rendre-l-immigration-familiale-exceptionnelle",
+   "consulte": "2026-12-21"
   },
-  "recherche": {
-   "sujet": "",
-   "fichiers": 11,
-   "caracteres": 522050
-  },
-  "note": "Ne propose pas ce changement : aucune mention dans son programme complet. Ce n'est pas une position déclarée.",
+  "note": "Projet de campagne, mesure 128 ; la mesure 129 parle d'accords « dénoncés ou mis en renégociation » dans les cent premiers jours.",
   "statut": "valide"
  },
  {
@@ -11314,24 +11173,6 @@
  },
  {
   "question": "q72",
-  "candidat": "retailleau",
-  "score": -1,
-  "citation": null,
-  "niveau": "silence",
-  "source": {
-   "url": "https://republicains.fr/nos-propositions/",
-   "consulte": "2026-11-16"
-  },
-  "recherche": {
-   "sujet": "",
-   "fichiers": 11,
-   "caracteres": 522050
-  },
-  "note": "Ne propose pas ce changement : aucune mention dans son programme complet. Ce n'est pas une position déclarée.",
-  "statut": "valide"
- },
- {
-  "question": "q72",
   "candidat": "roussel",
   "score": -1,
   "citation": null,
@@ -11344,24 +11185,6 @@
    "sujet": "",
    "fichiers": 1,
    "caracteres": 243911
-  },
-  "note": "Ne propose pas ce changement : aucune mention dans son programme complet. Ce n'est pas une position déclarée.",
-  "statut": "valide"
- },
- {
-  "question": "q73",
-  "candidat": "attal",
-  "score": -1,
-  "citation": null,
-  "niveau": "silence",
-  "source": {
-   "url": "https://attalpresident.fr/programme",
-   "consulte": "2026-11-16"
-  },
-  "recherche": {
-   "sujet": "",
-   "fichiers": 121,
-   "caracteres": 238138
   },
   "note": "Ne propose pas ce changement : aucune mention dans son programme complet. Ce n'est pas une position déclarée.",
   "statut": "valide"
@@ -11427,8 +11250,8 @@
   "citation": null,
   "niveau": "silence",
   "source": {
-   "url": "https://republicains.fr/nos-propositions/",
-   "consulte": "2026-11-16"
+   "url": "https://www.avecretailleau.fr/projet",
+   "consulte": "2026-12-24"
   },
   "recherche": {
    "sujet": "",
@@ -11459,19 +11282,14 @@
  {
   "question": "q74",
   "candidat": "attal",
-  "score": -1,
-  "citation": null,
-  "niveau": "silence",
+  "score": 2,
+  "citation": "Gabriel Attal veut qu'il y ait une police municipale armée et formée dans chaque ville de plus de 10 000 habitants.",
+  "niveau": "programme",
   "source": {
-   "url": "https://attalpresident.fr/programme",
-   "consulte": "2026-11-16"
+   "url": "https://attalpresident.fr/programme/mesures/police-municipale-armee-villes-10-000-habitants",
+   "consulte": "2026-12-14"
   },
-  "recherche": {
-   "sujet": "",
-   "fichiers": 121,
-   "caracteres": 238138
-  },
-  "note": "Ne propose pas ce changement : aucune mention dans son programme complet. Ce n'est pas une position déclarée.",
+  "note": "",
   "statut": "valide"
  },
  {
@@ -11535,8 +11353,8 @@
   "citation": null,
   "niveau": "silence",
   "source": {
-   "url": "https://republicains.fr/nos-propositions/",
-   "consulte": "2026-11-16"
+   "url": "https://www.avecretailleau.fr/projet",
+   "consulte": "2026-12-24"
   },
   "recherche": {
    "sujet": "",
@@ -11679,8 +11497,8 @@
   "citation": null,
   "niveau": "silence",
   "source": {
-   "url": "https://republicains.fr/nos-propositions/",
-   "consulte": "2026-11-16"
+   "url": "https://www.avecretailleau.fr/projet",
+   "consulte": "2026-12-24"
   },
   "recherche": {
    "sujet": "",
@@ -11787,8 +11605,8 @@
   "citation": null,
   "niveau": "silence",
   "source": {
-   "url": "https://republicains.fr/nos-propositions/",
-   "consulte": "2026-11-16"
+   "url": "https://www.avecretailleau.fr/projet",
+   "consulte": "2026-12-24"
   },
   "recherche": {
    "sujet": "",
@@ -11913,8 +11731,8 @@
   "citation": null,
   "niveau": "silence",
   "source": {
-   "url": "https://republicains.fr/nos-propositions/",
-   "consulte": "2026-11-16"
+   "url": "https://www.avecretailleau.fr/projet",
+   "consulte": "2026-12-24"
   },
   "recherche": {
    "sujet": "",
@@ -12021,8 +11839,8 @@
   "citation": null,
   "niveau": "silence",
   "source": {
-   "url": "https://republicains.fr/nos-propositions/",
-   "consulte": "2026-11-16"
+   "url": "https://www.avecretailleau.fr/projet",
+   "consulte": "2026-12-24"
   },
   "recherche": {
    "sujet": "",
@@ -12147,8 +11965,8 @@
   "citation": null,
   "niveau": "silence",
   "source": {
-   "url": "https://republicains.fr/nos-propositions/",
-   "consulte": "2026-11-16"
+   "url": "https://www.avecretailleau.fr/projet",
+   "consulte": "2026-12-24"
   },
   "recherche": {
    "sujet": "",
@@ -12180,11 +11998,11 @@
   "question": "q81",
   "candidat": "attal",
   "score": 1,
-  "citation": "Gabriel Attal veut porter l'effort à 200 milliards d'euros, partagés à égalité entre financement public et privé.",
+  "citation": "Gabriel Attal veut porter l'effort à 200 milliards d'euros d'ici 2040, partagés à égalité entre financement public et privé.",
   "niveau": "programme",
   "source": {
    "url": "https://attalpresident.fr/programme/mesures/plan-france-2040",
-   "consulte": "2026-12-03"
+   "consulte": "2026-12-14"
   },
   "note": "Plan France 2040 pour l'intelligence artificielle : investissement public et privé dans un cadre planifié.",
   "statut": "valide"
@@ -12407,8 +12225,8 @@
   "citation": null,
   "niveau": "silence",
   "source": {
-   "url": "https://republicains.fr/nos-propositions/",
-   "consulte": "2026-11-16"
+   "url": "https://www.avecretailleau.fr/projet",
+   "consulte": "2026-12-24"
   },
   "recherche": {
    "sujet": "",
@@ -12798,8 +12616,8 @@
   "citation": null,
   "niveau": "silence",
   "source": {
-   "url": "https://republicains.fr/nos-propositions/",
-   "consulte": "2026-11-16"
+   "url": "https://www.avecretailleau.fr/projet",
+   "consulte": "2026-12-24"
   },
   "recherche": {
    "sujet": "",
@@ -12942,8 +12760,8 @@
   "citation": null,
   "niveau": "silence",
   "source": {
-   "url": "https://republicains.fr/nos-propositions/",
-   "consulte": "2026-11-16"
+   "url": "https://www.avecretailleau.fr/projet",
+   "consulte": "2026-12-24"
   },
   "recherche": {
    "sujet": "",
@@ -13185,19 +13003,14 @@
  {
   "question": "q94",
   "candidat": "retailleau",
-  "score": -1,
-  "citation": null,
-  "niveau": "silence",
+  "score": 2,
+  "citation": "mettre fin aux déclarations de plein droit, instaurer une procédure unique d'acquisition par décret sous l'autorité du seul ministre de l'Intérieur, et durcir les conditions (dix ans de vie en France, casier vierge, autonomie financière, assimilation vérifiée)",
+  "niveau": "programme",
   "source": {
-   "url": "https://republicains.fr/nos-propositions/",
-   "consulte": "2026-11-16"
+   "url": "https://www.avecretailleau.fr/projet/mesure/supprimer-le-droit-du-sol",
+   "consulte": "2026-12-21"
   },
-  "recherche": {
-   "sujet": "",
-   "fichiers": 11,
-   "caracteres": 522050
-  },
-  "note": "Ne propose pas ce changement : aucune mention dans son programme complet. Ce n'est pas une position déclarée.",
+  "note": "Projet de campagne, mesure 120 ; taxe de naturalisation portée à 1 000 euros (mesure 131).",
   "statut": "valide"
  },
  {
@@ -13333,8 +13146,8 @@
   "citation": null,
   "niveau": "silence",
   "source": {
-   "url": "https://republicains.fr/nos-propositions/",
-   "consulte": "2026-11-16"
+   "url": "https://www.avecretailleau.fr/projet",
+   "consulte": "2026-12-24"
   },
   "recherche": {
    "sujet": "",
@@ -13545,19 +13358,68 @@
  {
   "question": "q98",
   "candidat": "branco",
-  "score": -1,
-  "citation": null,
-  "niveau": "silence",
+  "score": 2,
+  "citation": "Refonte de la carte scolaire et absorption du parc scolaire privé",
+  "niveau": "programme",
   "source": {
    "url": "https://ruches.org/le-projet",
-   "consulte": "2026-11-16"
+   "consulte": "2026-12-28"
   },
-  "recherche": {
-   "sujet": "",
-   "fichiers": 2,
-   "caracteres": 280867
+  "note": "La Voie : intégration de l'enseignement privé au public, au-delà d'une baisse de son financement ; remplace une déduction du silence (la règle ne repérait pas « parc scolaire privé »).",
+  "statut": "valide"
+ },
+ {
+  "question": "q143",
+  "candidat": "lepen",
+  "score": -2,
+  "citation": "Nous déposerons ainsi deux amendements dès demain matin : rétablir totalement cet abattement et assurer qu'aucun retraité non imposable en 2026 ne le deviendra en 2027",
+  "niveau": "candidat",
+  "source": {
+   "url": "https://lcp.fr/actualites/budget-2027-abattement-fiscal-de-10-en-faveur-des-retraites-de-quoi-parle-t-on-446631",
+   "consulte": "2026-12-28",
+   "media": "LCP, 10 décembre 2026"
   },
-  "note": "Ne propose pas ce changement : aucune mention dans son programme complet. Ce n'est pas une position déclarée.",
+  "note": "Message sur X du 8 décembre 2026 rapporté par LCP ; elle qualifie la mesure de « racket fiscal ».",
+  "statut": "valide"
+ },
+ {
+  "question": "q143",
+  "candidat": "melenchon",
+  "score": 1,
+  "citation": "Il souhaite payer plus d'impôts tant que les plus petites retraites, elles, ne sont pas taxées.",
+  "niveau": "candidat",
+  "source": {
+   "url": "https://actu.orange.fr/politique/budget-2027-jean-luc-melenchon-revele-le-montant-de-sa-retraite-et-se-dit-pret-a-payer-plus-d-impots-l-express-via-6medias-CNT000002ufzMj.html",
+   "consulte": "2026-12-28",
+   "media": "L'Express (via Orange), 9 décembre 2026"
+  },
+  "note": "Message sur X du 9 décembre 2026 rapporté par L'Express : il dit toucher 4 000 euros de retraite ; pas de proposition chiffrée sur l'abattement.",
+  "statut": "valide"
+ },
+ {
+  "question": "q143",
+  "candidat": "branco",
+  "score": 2,
+  "citation": "Suppression de l’abattement fiscal de 10% pour les retraites",
+  "niveau": "programme",
+  "source": {
+   "url": "https://ruches.org/le-projet",
+   "consulte": "2026-12-28"
+  },
+  "note": "La Voie, partie retraites.",
+  "statut": "valide"
+ },
+ {
+  "question": "q143",
+  "candidat": "mikolajczak",
+  "score": 2,
+  "citation": "Nous proposons de supprimer l’abattement de 10% sur le revenu fiscal de référence.",
+  "niveau": "programme",
+  "source": {
+   "url": "https://parti-equinoxe.fr/contre-budget-2027/",
+   "consulte": "2026-12-28"
+  },
+  "note": "Contre-budget 2027 d'Équinoxe : seuls les retraités imposables sont concernés.",
   "statut": "valide"
  },
  {
@@ -13582,18 +13444,314 @@
   "question": "q98",
   "candidat": "philippe",
   "score": -1,
-  "citation": null,
-  "niveau": "silence",
+  "citation": "Pas de guerre scolaire : l'école privée fonctionne et la liberté scolaire doit être défendue.",
+  "niveau": "candidat",
   "source": {
-   "url": "https://www.edouardphilippe.fr/programme",
-   "consulte": "2026-11-16"
+   "url": "https://www.edouardphilippe.fr/questions-reponses/ecoles",
+   "consulte": "2026-12-24"
   },
-  "recherche": {
-   "sujet": "",
-   "fichiers": 18,
-   "caracteres": 147763
+  "note": "Questions-réponses école du site de campagne (décembre 2026).",
+  "statut": "valide"
+ },
+ {
+  "question": "q13",
+  "candidat": "nda",
+  "score": -2,
+  "citation": "Nous sommes opposés à la légalisation de l’euthanasie et du suicide assisté, qui sera abolie soit par le Parlement, soit par les Français.",
+  "niveau": "programme",
+  "source": {
+   "url": "https://www.debout-la-france.fr/projet/sante/",
+   "consulte": "2026-12-24"
   },
-  "note": "Ne propose pas ce changement : aucune mention dans son programme complet. Ce n'est pas une position déclarée.",
+  "note": "Chapitre santé (décembre 2026).",
+  "statut": "valide"
+ },
+ {
+  "question": "q111",
+  "candidat": "nda",
+  "score": 2,
+  "citation": "nous voulons sortir de la politique agricole commune en rétablissant une politique agricole nationale, à l’exemple de la Suisse et du Canada.",
+  "niveau": "programme",
+  "source": {
+   "url": "https://www.debout-la-france.fr/projet/agriculture/",
+   "consulte": "2026-12-24"
+  },
+  "note": "Chapitre agriculture, jusque-là absent du corpus.",
+  "statut": "valide"
+ },
+ {
+  "question": "q134",
+  "candidat": "nda",
+  "score": -2,
+  "citation": "Abandonner l’objectif de 50% de nucléaire dans la production électrique en 2035, maintenir le nucléaire à 70% de la production d’électricité minimum.",
+  "niveau": "programme",
+  "source": {
+   "url": "https://www.debout-la-france.fr/projet/environnement-energie/",
+   "consulte": "2026-12-24"
+  },
+  "note": "Chapitre environnement et énergie, jusque-là absent du corpus.",
+  "statut": "valide"
+ },
+ {
+  "question": "q63",
+  "candidat": "nda",
+  "score": 1,
+  "citation": "Renforcer le contrôle des installations existantes ainsi que la formation des personnels aux situations d’urgence afin de continuer à garantir un haut degré de sécurité dans leur exploitation.",
+  "niveau": "programme",
+  "source": {
+   "url": "https://www.debout-la-france.fr/projet/environnement-energie/",
+   "consulte": "2026-12-24"
+  },
+  "note": "Chapitre environnement et énergie : maintien du parc existant (70 % de la production) ; pas de mention explicite de la prolongation au-delà de 50 ans.",
+  "statut": "valide"
+ },
+ {
+  "question": "q12",
+  "candidat": "nda",
+  "score": 2,
+  "citation": "Créer 40 000 places de prison nouvelles et favoriser la dignité et la sécurité des conditions de détention",
+  "niveau": "programme",
+  "source": {
+   "url": "https://www.debout-la-france.fr/projet/securite/",
+   "consulte": "2026-12-24"
+  },
+  "note": "Chapitre sécurité ; repris dans le tableau de financement du chapitre économie.",
+  "statut": "valide"
+ },
+ {
+  "question": "q45",
+  "candidat": "nda",
+  "score": 2,
+  "citation": "Supprimer l’Aide Médicale d’État (AME) et mettre en place dans chaque département un dispensaire d’urgence pour les étrangers en situation irrégulière, avant leur expulsion.",
+  "niveau": "programme",
+  "source": {
+   "url": "https://www.debout-la-france.fr/projet/immigration-et-assimilation/",
+   "consulte": "2026-12-24"
+  },
+  "note": "Chapitre immigration et assimilation.",
+  "statut": "valide"
+ },
+ {
+  "question": "q77",
+  "candidat": "kazib",
+  "score": 1,
+  "citation": "Avortement, PMA, transitions libres et gratuits.",
+  "niveau": "programme",
+  "source": {
+   "url": "https://anasse2027.fr/programme",
+   "consulte": "2026-12-24"
+  },
+  "note": "Dépliant de campagne (PDF).",
+  "statut": "valide"
+ },
+ {
+  "question": "q11",
+  "candidat": "polony",
+  "score": 2,
+  "citation": "Des peines planchers de prison ferme, courtes, immédiates et incompressibles seront instaurées dès la première condamnation pour violence physique volontaire, infraction commise avec une arme ou narcotrafic, sans attendre la récidive.",
+  "niveau": "programme",
+  "source": {
+   "url": "https://natachapolony2027.fr/projet/mesures",
+   "consulte": "2026-12-24",
+   "media": "Site de campagne"
+  },
+  "note": "« 15 mesures pour changer la France », mesure 10 : dès la première condamnation, au-delà de la récidive.",
+  "statut": "valide"
+ },
+ {
+  "question": "q69",
+  "candidat": "polony",
+  "score": 2,
+  "citation": "ce grand plan reposera sur le conditionnement du regroupement familial à cinq années de résidence et à des revenus professionnels équivalents à 2 SMIC bruts",
+  "niveau": "programme",
+  "source": {
+   "url": "https://natachapolony2027.fr/projet/mesures",
+   "consulte": "2026-12-24",
+   "media": "Site de campagne"
+  },
+  "note": "« 15 mesures », mesure 11 (Grand Plan immigration).",
+  "statut": "valide"
+ },
+ {
+  "question": "q47",
+  "candidat": "polony",
+  "score": 2,
+  "citation": "l’externalisation des demandes d’asile ainsi que sur l’adaptation de l’immigration étudiante aux besoins économiques et stratégiques de la Nation",
+  "niveau": "programme",
+  "source": {
+   "url": "https://natachapolony2027.fr/projet/mesures",
+   "consulte": "2026-12-24",
+   "media": "Site de campagne"
+  },
+  "note": "« 15 mesures », mesure 11 : demandes d'asile externalisées.",
+  "statut": "valide"
+ },
+ {
+  "question": "q92",
+  "candidat": "polony",
+  "score": 2,
+  "citation": "Le délit de séjour irrégulier sera rétabli.",
+  "niveau": "programme",
+  "source": {
+   "url": "https://natachapolony2027.fr/projet/mesures",
+   "consulte": "2026-12-24",
+   "media": "Site de campagne"
+  },
+  "note": "« 15 mesures », mesure 11.",
+  "statut": "valide"
+ },
+ {
+  "question": "q09",
+  "candidat": "polony",
+  "score": 2,
+  "citation": "Déployer un Grand Plan immigration pour maîtriser les flux migratoires et réussir l’intégration",
+  "niveau": "programme",
+  "source": {
+   "url": "https://natachapolony2027.fr/projet",
+   "consulte": "2026-12-24",
+   "media": "Site de campagne"
+  },
+  "note": "« 15 mesures », mesure 11 : maîtrise des flux (regroupement familial, asile, immigration étudiante), sans objectif chiffré.",
+  "statut": "valide"
+ },
+ {
+  "question": "q60",
+  "candidat": "polony",
+  "score": 2,
+  "citation": "Les loyers nouvellement plafonnés seront gelés pendant cinq ans, sauf amélioration du logement.",
+  "niveau": "programme",
+  "source": {
+   "url": "https://natachapolony2027.fr/projet/mesures",
+   "consulte": "2026-12-24",
+   "media": "Site de campagne"
+  },
+  "note": "« 15 mesures », mesure 4 : loyer maximal fixé par un système national de points.",
+  "statut": "valide"
+ },
+ {
+  "question": "q36",
+  "candidat": "polony",
+  "score": 2,
+  "citation": "Un service territorial obligatoire de trois ans pour les nouveaux médecins des spécialités en tension permettra de déployer 10 000 généralistes et 10 000 spécialistes supplémentaires dans les territoires sous-dotés.",
+  "niveau": "programme",
+  "source": {
+   "url": "https://natachapolony2027.fr/projet/mesures",
+   "consulte": "2026-12-24",
+   "media": "Site de campagne"
+  },
+  "note": "« 15 mesures », mesure 12 : obligation d'exercer en zone sous-dotée plutôt que régulation des zones denses.",
+  "statut": "valide"
+ },
+ {
+  "question": "q58",
+  "candidat": "polony",
+  "score": 1,
+  "citation": "Une contribution sociale sur les gains issus de l’automatisation lorsqu’ils alimentent les dividendes permettra de faire bénéficier l’ensemble de la société de ces transformations.",
+  "niveau": "programme",
+  "source": {
+   "url": "https://natachapolony2027.fr/projet/mesures",
+   "consulte": "2026-12-24",
+   "media": "Site de campagne"
+  },
+  "note": "« 15 mesures », mesure 5 : taxe ciblée sur les dividendes issus de l'IA et de la robotisation.",
+  "statut": "valide"
+ },
+ {
+  "question": "q18",
+  "candidat": "polony",
+  "score": 1,
+  "citation": "5 milliards d’euros de recettes supplémentaires grâce à une réforme de la fiscalité des très hauts patrimoines et des héritages de plusieurs millions d’euros",
+  "niveau": "programme",
+  "source": {
+   "url": "https://natachapolony2027.fr/projet/mesures",
+   "consulte": "2026-12-24",
+   "media": "Site de campagne"
+  },
+  "note": "« 15 mesures », financement : hausse ciblée sur les très gros héritages.",
+  "statut": "valide"
+ },
+ {
+  "question": "q139",
+  "candidat": "polony",
+  "score": -1,
+  "citation": "Une désindexation des pensions de retraite supérieures à 2 500 euros par mois, afin de préserver le pouvoir d’achat des retraités les plus modestes.",
+  "niveau": "programme",
+  "source": {
+   "url": "https://natachapolony2027.fr/projet/mesures",
+   "consulte": "2026-12-24",
+   "media": "Site de campagne"
+  },
+  "note": "« 15 mesures », financement : pensions supérieures à 2 500 € par mois non revalorisées.",
+  "statut": "valide"
+ },
+ {
+  "question": "q57",
+  "candidat": "polony",
+  "score": 2,
+  "citation": "Pas un euro d’aide publique sans contrepartie productive",
+  "niveau": "candidat",
+  "source": {
+   "url": "https://natachapolony2027.fr/projet",
+   "consulte": "2026-12-24",
+   "media": "Site de campagne"
+  },
+  "note": "Proposition « Produire » (vidéo du 23 août 2026).",
+  "statut": "valide"
+ },
+ {
+  "question": "q66",
+  "candidat": "polony",
+  "score": -2,
+  "citation": "Il ne s’agit surtout pas de sortir de l’euro.",
+  "niveau": "candidat",
+  "source": {
+   "url": "https://natachapolony2027.fr/projet",
+   "consulte": "2026-12-24",
+   "media": "Site de campagne"
+  },
+  "note": "Proposition « Monnaie » (vidéo du 4 juillet 2026).",
+  "statut": "valide"
+ },
+ {
+  "question": "q89",
+  "candidat": "polony",
+  "score": 2,
+  "citation": "Nous instaurerons la réciprocité commerciale et une taxe carbone sur les importations extra-européennes dans les filières vitales, y compris sur les produits finis.",
+  "niveau": "candidat",
+  "source": {
+   "url": "https://natachapolony2027.fr/discours/premier-meeting",
+   "consulte": "2026-12-24",
+   "media": "Site de campagne"
+  },
+  "note": "Discours du premier meeting (12 décembre 2026).",
+  "statut": "valide"
+ },
+ {
+  "question": "q05",
+  "candidat": "polony",
+  "score": 2,
+  "citation": "je relancerai notre programme nucléaire, notamment les recherches sur les réacteurs de quatrième génération, ASTRID, le thorium et la fusion.",
+  "niveau": "candidat",
+  "source": {
+   "url": "https://natachapolony2027.fr/discours/premier-meeting",
+   "consulte": "2026-12-24",
+   "media": "Site de campagne"
+  },
+  "note": "Discours du premier meeting (12 décembre 2026) : relance centrée sur la recherche, sans nombre de réacteurs.",
+  "statut": "valide"
+ },
+ {
+  "question": "q134",
+  "candidat": "polony",
+  "score": -2,
+  "citation": "L’Allemagne a montré les conséquences de l’arrêt du nucléaire : rouvrir des dizaines de centrales à charbon et polluer, polluer, bien plus que la France.",
+  "niveau": "candidat",
+  "source": {
+   "url": "https://natachapolony2027.fr/discours/premier-meeting",
+   "consulte": "2026-12-24",
+   "media": "Site de campagne"
+  },
+  "note": "Discours du premier meeting (12 décembre 2026).",
   "statut": "valide"
  },
  {
@@ -13765,8 +13923,8 @@
   "citation": null,
   "niveau": "silence",
   "source": {
-   "url": "https://republicains.fr/nos-propositions/",
-   "consulte": "2026-11-16"
+   "url": "https://www.avecretailleau.fr/projet",
+   "consulte": "2026-12-24"
   },
   "recherche": {
    "sujet": "",
@@ -13837,8 +13995,8 @@
   "citation": null,
   "niveau": "silence",
   "source": {
-   "url": "https://republicains.fr/nos-propositions/",
-   "consulte": "2026-11-16"
+   "url": "https://www.avecretailleau.fr/projet",
+   "consulte": "2026-12-24"
   },
   "recherche": {
    "sujet": "",
@@ -13981,8 +14139,8 @@
   "citation": null,
   "niveau": "silence",
   "source": {
-   "url": "https://republicains.fr/nos-propositions/",
-   "consulte": "2026-11-16"
+   "url": "https://www.avecretailleau.fr/projet",
+   "consulte": "2026-12-24"
   },
   "recherche": {
    "sujet": "",
@@ -14197,8 +14355,8 @@
   "citation": null,
   "niveau": "silence",
   "source": {
-   "url": "https://republicains.fr/nos-propositions/",
-   "consulte": "2026-11-16"
+   "url": "https://www.avecretailleau.fr/projet",
+   "consulte": "2026-12-24"
   },
   "recherche": {
    "sujet": "",
@@ -14269,8 +14427,8 @@
   "citation": null,
   "niveau": "silence",
   "source": {
-   "url": "https://republicains.fr/nos-propositions/",
-   "consulte": "2026-11-16"
+   "url": "https://www.avecretailleau.fr/projet",
+   "consulte": "2026-12-24"
   },
   "recherche": {
    "sujet": "",
@@ -14413,8 +14571,8 @@
   "citation": null,
   "niveau": "silence",
   "source": {
-   "url": "https://republicains.fr/nos-propositions/",
-   "consulte": "2026-11-16"
+   "url": "https://www.avecretailleau.fr/projet",
+   "consulte": "2026-12-24"
   },
   "recherche": {
    "sujet": "",
@@ -14521,8 +14679,8 @@
   "citation": null,
   "niveau": "silence",
   "source": {
-   "url": "https://republicains.fr/nos-propositions/",
-   "consulte": "2026-11-16"
+   "url": "https://www.avecretailleau.fr/projet",
+   "consulte": "2026-12-24"
   },
   "recherche": {
    "sujet": "",
@@ -14589,19 +14747,40 @@
  {
   "question": "q112",
   "candidat": "melenchon",
-  "score": -1,
-  "citation": null,
-  "niveau": "silence",
+  "score": 2,
+  "citation": "Elle exigera d’ajouter à tout programme européen d’achat d’armement des conditions pour obliger l’achat de matériel souverain sous licence d’un des États membres de l’Union européenne.",
+  "niveau": "programme",
   "source": {
-   "url": "https://melenchon2027.fr/programme/livre/",
-   "consulte": "2026-11-25"
+   "url": "https://melenchon2027.fr/programme/les-accords-de-coalition/",
+   "consulte": "2026-12-17"
   },
-  "recherche": {
-   "sujet": "",
-   "fichiers": 33,
-   "caracteres": 374196
+  "note": "Accord de coalition LFI-Écologistes.",
+  "statut": "valide"
+ },
+ {
+  "question": "q63",
+  "candidat": "melenchon",
+  "score": -2,
+  "citation": "Nous planifierons la sortie du nucléaire, avec l’arrêt progressif du parc constitué de centrales vieillissantes",
+  "niveau": "programme",
+  "source": {
+   "url": "https://melenchon2027.fr/programme/les-accords-de-coalition/",
+   "consulte": "2026-12-17"
   },
-  "note": "Ne propose pas ce changement : aucune mention dans son programme complet. Ce n'est pas une position déclarée.",
+  "note": "Accord de coalition LFI-Écologistes : arrêt progressif, sans calendrier précisé.",
+  "statut": "valide"
+ },
+ {
+  "question": "q36",
+  "candidat": "melenchon",
+  "score": 2,
+  "citation": "la régulation de l’installation des médecins",
+  "niveau": "programme",
+  "source": {
+   "url": "https://melenchon2027.fr/programme/les-accords-de-coalition/",
+   "consulte": "2026-12-17"
+  },
+  "note": "Accord de coalition LFI-Écologistes.",
   "statut": "valide"
  },
  {
@@ -14642,24 +14821,6 @@
  },
  {
   "question": "q114",
-  "candidat": "attal",
-  "score": -1,
-  "citation": null,
-  "niveau": "silence",
-  "source": {
-   "url": "https://attalpresident.fr/programme",
-   "consulte": "2026-11-16"
-  },
-  "recherche": {
-   "sujet": "",
-   "fichiers": 121,
-   "caracteres": 238138
-  },
-  "note": "Ne propose pas ce changement : aucune mention dans son programme complet. Ce n'est pas une position déclarée.",
-  "statut": "valide"
- },
- {
-  "question": "q114",
   "candidat": "branco",
   "score": -1,
   "citation": null,
@@ -14791,8 +14952,8 @@
   "citation": null,
   "niveau": "silence",
   "source": {
-   "url": "https://republicains.fr/nos-propositions/",
-   "consulte": "2026-11-16"
+   "url": "https://www.avecretailleau.fr/projet",
+   "consulte": "2026-12-24"
   },
   "recherche": {
    "sujet": "",
@@ -14935,8 +15096,8 @@
   "citation": null,
   "niveau": "silence",
   "source": {
-   "url": "https://republicains.fr/nos-propositions/",
-   "consulte": "2026-11-16"
+   "url": "https://www.avecretailleau.fr/projet",
+   "consulte": "2026-12-24"
   },
   "recherche": {
    "sujet": "",
@@ -15097,8 +15258,8 @@
   "citation": null,
   "niveau": "silence",
   "source": {
-   "url": "https://republicains.fr/nos-propositions/",
-   "consulte": "2026-11-16"
+   "url": "https://www.avecretailleau.fr/projet",
+   "consulte": "2026-12-24"
   },
   "recherche": {
    "sujet": "",
@@ -15367,8 +15528,8 @@
   "citation": null,
   "niveau": "silence",
   "source": {
-   "url": "https://republicains.fr/nos-propositions/",
-   "consulte": "2026-11-16"
+   "url": "https://www.avecretailleau.fr/projet",
+   "consulte": "2026-12-24"
   },
   "recherche": {
    "sujet": "",
@@ -15475,8 +15636,8 @@
   "citation": null,
   "niveau": "silence",
   "source": {
-   "url": "https://republicains.fr/nos-propositions/",
-   "consulte": "2026-11-16"
+   "url": "https://www.avecretailleau.fr/projet",
+   "consulte": "2026-12-24"
   },
   "recherche": {
    "sujet": "",
@@ -15601,8 +15762,8 @@
   "citation": null,
   "niveau": "silence",
   "source": {
-   "url": "https://republicains.fr/nos-propositions/",
-   "consulte": "2026-11-16"
+   "url": "https://www.avecretailleau.fr/projet",
+   "consulte": "2026-12-24"
   },
   "recherche": {
    "sujet": "",
@@ -15776,24 +15937,6 @@
  },
  {
   "question": "q124",
-  "candidat": "attal",
-  "score": -1,
-  "citation": null,
-  "niveau": "silence",
-  "source": {
-   "url": "https://attalpresident.fr/programme",
-   "consulte": "2026-11-16"
-  },
-  "recherche": {
-   "sujet": "",
-   "fichiers": 121,
-   "caracteres": 238138
-  },
-  "note": "Ne propose pas ce changement : aucune mention dans son programme complet. Ce n'est pas une position déclarée.",
-  "statut": "valide"
- },
- {
-  "question": "q124",
   "candidat": "branco",
   "score": -1,
   "citation": null,
@@ -15889,8 +16032,8 @@
   "citation": null,
   "niveau": "silence",
   "source": {
-   "url": "https://republicains.fr/nos-propositions/",
-   "consulte": "2026-11-16"
+   "url": "https://www.avecretailleau.fr/projet",
+   "consulte": "2026-12-24"
   },
   "recherche": {
    "sujet": "",
@@ -16051,8 +16194,8 @@
   "citation": null,
   "niveau": "silence",
   "source": {
-   "url": "https://republicains.fr/nos-propositions/",
-   "consulte": "2026-11-16"
+   "url": "https://www.avecretailleau.fr/projet",
+   "consulte": "2026-12-24"
   },
   "recherche": {
    "sujet": "",
@@ -16082,103 +16225,13 @@
  },
  {
   "question": "q131",
-  "candidat": "branco",
-  "score": -1,
-  "citation": null,
-  "niveau": "silence",
-  "source": {
-   "url": "https://ruches.org/le-projet",
-   "consulte": "2026-11-16"
-  },
-  "recherche": {
-   "sujet": "",
-   "fichiers": 2,
-   "caracteres": 280867
-  },
-  "note": "Ne propose pas ce changement : aucune mention dans son programme complet. Ce n'est pas une position déclarée.",
-  "statut": "valide"
- },
- {
-  "question": "q131",
-  "candidat": "glucksmann",
-  "score": -1,
-  "citation": null,
-  "niveau": "silence",
-  "source": {
-   "url": "https://place-publique.eu/document/6J8wjk3EW8dBCLwKxa7J96/projet-placepublique-acte1.pdf",
-   "consulte": "2026-11-16"
-  },
-  "recherche": {
-   "sujet": "",
-   "fichiers": 3,
-   "caracteres": 124452
-  },
-  "note": "Ne propose pas ce changement : aucune mention dans son programme complet. Ce n'est pas une position déclarée.",
-  "statut": "valide"
- },
- {
-  "question": "q131",
-  "candidat": "lisnard",
-  "score": -1,
-  "citation": null,
-  "niveau": "silence",
-  "source": {
-   "url": "https://www.unenouvelleenergie.fr/notre-programme/",
-   "consulte": "2026-11-16"
-  },
-  "recherche": {
-   "sujet": "",
-   "fichiers": 14,
-   "caracteres": 239461
-  },
-  "note": "Ne propose pas ce changement : aucune mention dans son programme complet. Ce n'est pas une position déclarée.",
-  "statut": "valide"
- },
- {
-  "question": "q131",
-  "candidat": "melenchon",
-  "score": -1,
-  "citation": null,
-  "niveau": "silence",
-  "source": {
-   "url": "https://melenchon2027.fr/programme/livre/",
-   "consulte": "2026-11-25"
-  },
-  "recherche": {
-   "sujet": "",
-   "fichiers": 33,
-   "caracteres": 374196
-  },
-  "note": "Ne propose pas ce changement : aucune mention dans son programme complet. Ce n'est pas une position déclarée.",
-  "statut": "valide"
- },
- {
-  "question": "q131",
-  "candidat": "philippot",
-  "score": -1,
-  "citation": null,
-  "niveau": "silence",
-  "source": {
-   "url": "https://les-patriotes.fr/wp-content/uploads/2026/09/Projet-pour-la-France-2026-v2.pdf",
-   "consulte": "2026-11-16"
-  },
-  "recherche": {
-   "sujet": "",
-   "fichiers": 2,
-   "caracteres": 82460
-  },
-  "note": "Ne propose pas ce changement : aucune mention dans son programme complet. Ce n'est pas une position déclarée.",
-  "statut": "valide"
- },
- {
-  "question": "q131",
   "candidat": "retailleau",
-  "score": -1,
+  "score": 1,
   "citation": null,
   "niveau": "silence",
   "source": {
-   "url": "https://republicains.fr/nos-propositions/",
-   "consulte": "2026-11-16"
+   "url": "https://www.avecretailleau.fr/projet",
+   "consulte": "2026-12-24"
   },
   "recherche": {
    "sujet": "",
@@ -16189,183 +16242,120 @@
   "statut": "valide"
  },
  {
-  "question": "q131",
-  "candidat": "roussel",
-  "score": -1,
-  "citation": null,
-  "niveau": "silence",
-  "source": {
-   "url": "https://assets.nationbuilder.com/pcf/pages/42499/attachments/original/1784128307/document_1095_CommunisteS_40e_Congre%CC%80s.pdf",
-   "consulte": "2026-11-16"
-  },
-  "recherche": {
-   "sujet": "",
-   "fichiers": 1,
-   "caracteres": 243911
-  },
-  "note": "Ne propose pas ce changement : aucune mention dans son programme complet. Ce n'est pas une position déclarée.",
-  "statut": "valide"
- },
- {
   "question": "q134",
   "candidat": "attal",
-  "score": -1,
-  "citation": null,
-  "niveau": "silence",
+  "score": -2,
+  "citation": "Le nucléaire : confirmer la commande des 14 EPR 2 et accélérer leur production.",
+  "niveau": "programme",
   "source": {
-   "url": "https://attalpresident.fr/programme",
-   "consulte": "2026-11-16"
+   "url": "https://doc.attal.app/programme.pdf",
+   "consulte": "2026-12-31"
   },
-  "recherche": {
-   "sujet": "",
-   "fichiers": 121,
-   "caracteres": 238138
-  },
-  "note": "Ne propose pas ce changement : aucune mention dans son programme complet. Ce n'est pas une position déclarée.",
+  "note": "Livret programme de décembre 2026, plan Messmer II ; remplace une déduction du silence.",
   "statut": "valide"
  },
  {
   "question": "q134",
   "candidat": "branco",
-  "score": -1,
-  "citation": null,
-  "niveau": "silence",
+  "score": -2,
+  "citation": "Construction de 14 EPR 2, développement d’une filière intégrée RNR-NA.",
+  "niveau": "programme",
   "source": {
    "url": "https://ruches.org/le-projet",
-   "consulte": "2026-11-16"
+   "consulte": "2026-12-31"
   },
-  "recherche": {
-   "sujet": "",
-   "fichiers": 2,
-   "caracteres": 280867
-  },
-  "note": "Ne propose pas ce changement : aucune mention dans son programme complet. Ce n'est pas une position déclarée.",
+  "note": "La Voie, chapitre « L’Énergie, l’Écologie et les Logements » ; remplace une déduction du silence.",
   "statut": "valide"
  },
  {
   "question": "q134",
   "candidat": "glucksmann",
-  "score": -1,
-  "citation": null,
-  "niveau": "silence",
+  "score": -2,
+  "citation": "Conforter le rôle du nucléaire, énergie pilotable et décarbonée, en assurant la sûreté des centrales existantes et la construction à temps de nouvelles unités.",
+  "niveau": "programme",
   "source": {
    "url": "https://place-publique.eu/document/6J8wjk3EW8dBCLwKxa7J96/projet-placepublique-acte1.pdf",
-   "consulte": "2026-11-16"
+   "consulte": "2026-12-31"
   },
-  "recherche": {
-   "sujet": "",
-   "fichiers": 3,
-   "caracteres": 124452
-  },
-  "note": "Ne propose pas ce changement : aucune mention dans son programme complet. Ce n'est pas une position déclarée.",
+  "note": "Projet de Place publique, acte 1 ; remplace une déduction du silence.",
   "statut": "valide"
  },
  {
   "question": "q134",
   "candidat": "lisnard",
-  "score": -1,
-  "citation": null,
-  "niveau": "silence",
+  "score": -2,
+  "citation": "Il est plus que temps de sortir de l’ambiguïté et de l’hypocrisie sur le nucléaire et affirmer sa priorité.",
+  "niveau": "programme",
   "source": {
-   "url": "https://www.unenouvelleenergie.fr/notre-programme/",
-   "consulte": "2026-11-16"
+   "url": "https://www.unenouvelleenergie.fr/notre-programme/generer-un-renouveau-civique/",
+   "consulte": "2026-12-31"
   },
-  "recherche": {
-   "sujet": "",
-   "fichiers": 14,
-   "caracteres": 239461
-  },
-  "note": "Ne propose pas ce changement : aucune mention dans son programme complet. Ce n'est pas une position déclarée.",
+  "note": "Programme de Nouvelle Énergie : prolongation des réacteurs, nouveaux EPR, mini-réacteurs ; remplace une déduction du silence.",
   "statut": "valide"
  },
  {
   "question": "q134",
   "candidat": "philippe",
-  "score": -1,
-  "citation": null,
-  "niveau": "silence",
+  "score": -2,
+  "citation": "Édouard Philippe veut relancer le nucléaire, avec le lancement de 8 réacteurs EPR supplémentaires en plus des 6 déjà prévus.",
+  "niveau": "programme",
   "source": {
-   "url": "https://www.edouardphilippe.fr/programme",
-   "consulte": "2026-11-16"
+   "url": "https://www.edouardphilippe.fr/programme/energie",
+   "consulte": "2026-12-31"
   },
-  "recherche": {
-   "sujet": "",
-   "fichiers": 18,
-   "caracteres": 147763
-  },
-  "note": "Ne propose pas ce changement : aucune mention dans son programme complet. Ce n'est pas une position déclarée.",
+  "note": "Page Énergie du programme (réponse dépliable) ; remplace une déduction du silence.",
   "statut": "valide"
  },
  {
   "question": "q134",
   "candidat": "philippot",
-  "score": -1,
-  "citation": null,
-  "niveau": "silence",
+  "score": -2,
+  "citation": "Investir massivement dans le nucléaire et choisir notre mix énergétique.",
+  "niveau": "programme",
   "source": {
    "url": "https://les-patriotes.fr/wp-content/uploads/2026/09/Projet-pour-la-France-2026-v2.pdf",
-   "consulte": "2026-11-16"
+   "consulte": "2026-12-31"
   },
-  "recherche": {
-   "sujet": "",
-   "fichiers": 2,
-   "caracteres": 82460
-  },
-  "note": "Ne propose pas ce changement : aucune mention dans son programme complet. Ce n'est pas une position déclarée.",
+  "note": "Projet pour la France 2026 ; remplace une déduction du silence.",
   "statut": "valide"
  },
  {
   "question": "q134",
   "candidat": "retailleau",
-  "score": -1,
-  "citation": null,
-  "niveau": "silence",
+  "score": -2,
+  "citation": "La souveraineté énergétique passe d'abord par le nucléaire : relance des six EPR2, prolongation du parc existant, investissement dans les petits réacteurs modulaires.",
+  "niveau": "programme",
   "source": {
-   "url": "https://republicains.fr/nos-propositions/",
-   "consulte": "2026-11-16"
+   "url": "https://www.avecretailleau.fr/projet/faq",
+   "consulte": "2026-12-31"
   },
-  "recherche": {
-   "sujet": "",
-   "fichiers": 11,
-   "caracteres": 522050
-  },
-  "note": "Ne propose pas ce changement : aucune mention dans son programme complet. Ce n'est pas une position déclarée.",
+  "note": "Foire aux questions du projet ; remplace une déduction du silence.",
   "statut": "valide"
  },
  {
   "question": "q134",
   "candidat": "roussel",
-  "score": -1,
-  "citation": null,
-  "niveau": "silence",
+  "score": -2,
+  "citation": "Il est possible d’y parvenir par une production massive d’électricité grâce à un mix décarboné alliant nucléaire et renouvelables",
+  "niveau": "programme",
   "source": {
    "url": "https://assets.nationbuilder.com/pcf/pages/42499/attachments/original/1784128307/document_1095_CommunisteS_40e_Congre%CC%80s.pdf",
-   "consulte": "2026-11-16"
+   "consulte": "2026-12-31"
   },
-  "recherche": {
-   "sujet": "",
-   "fichiers": 1,
-   "caracteres": 243911
-  },
-  "note": "Ne propose pas ce changement : aucune mention dans son programme complet. Ce n'est pas une position déclarée.",
+  "note": "Texte du 40e congrès du PCF : mix nucléaire et renouvelables, doublement de la production d'ici 2050 ; remplace une déduction du silence.",
   "statut": "valide"
  },
  {
   "question": "q135",
   "candidat": "attal",
-  "score": -1,
-  "citation": null,
-  "niveau": "silence",
+  "score": 2,
+  "citation": "Sortir de la tarification à l’activité, revaloriser les métiers, désengorger les urgences grâce à des maisons médicales adossées aux hôpitaux partout en France.",
+  "niveau": "programme",
   "source": {
-   "url": "https://attalpresident.fr/programme",
-   "consulte": "2026-11-16"
+   "url": "https://doc.attal.app/programme.pdf",
+   "consulte": "2026-12-31"
   },
-  "recherche": {
-   "sujet": "",
-   "fichiers": 121,
-   "caracteres": 238138
-  },
-  "note": "Ne propose pas ce changement : aucune mention dans son programme complet. Ce n'est pas une position déclarée.",
+  "note": "Livret programme de décembre 2026 ; remplace une déduction du silence.",
   "statut": "valide"
  },
  {
@@ -16411,8 +16401,8 @@
   "citation": null,
   "niveau": "silence",
   "source": {
-   "url": "https://republicains.fr/nos-propositions/",
-   "consulte": "2026-11-16"
+   "url": "https://www.avecretailleau.fr/projet",
+   "consulte": "2026-12-24"
   },
   "recherche": {
    "sujet": "",
@@ -16479,19 +16469,40 @@
  {
   "question": "q137",
   "candidat": "melenchon",
-  "score": -1,
-  "citation": null,
-  "niveau": "silence",
+  "score": -2,
+  "citation": "notre priorité sera d’assurer son indépendance, et notamment celle du parquet vis-à-vis de l’exécutif",
+  "niveau": "programme",
   "source": {
-   "url": "https://melenchon2027.fr/programme/livre/",
-   "consulte": "2026-11-25"
+   "url": "https://melenchon2027.fr/programme/les-accords-de-coalition/",
+   "consulte": "2026-12-17"
   },
-  "recherche": {
-   "sujet": "",
-   "fichiers": 33,
-   "caracteres": 374196
+  "note": "Accord de coalition LFI-Écologistes.",
+  "statut": "valide"
+ },
+ {
+  "question": "q106",
+  "candidat": "melenchon",
+  "score": -2,
+  "citation": "Nous poursuivrons les sanctions contre la Russie ciblant en premier lieu les oligarques",
+  "niveau": "programme",
+  "source": {
+   "url": "https://melenchon2027.fr/programme/les-accords-de-coalition/",
+   "consulte": "2026-12-17"
   },
-  "note": "Ne propose pas ce changement : aucune mention dans son programme complet. Ce n'est pas une position déclarée.",
+  "note": "Accord de coalition LFI-Écologistes.",
+  "statut": "valide"
+ },
+ {
+  "question": "q53",
+  "candidat": "melenchon",
+  "score": 1,
+  "citation": "Les écorégions constitueront un big bang institutionnel, remplaçant les régions actuelles, avec des compétences renforcées, dont le droit à réglementation dans un cadre républicain bien défini par une clause de non-régression écologique et sociale, et le droit d’expérimentation.",
+  "niveau": "programme",
+  "source": {
+   "url": "https://melenchon2027.fr/programme/les-accords-de-coalition/",
+   "consulte": "2026-12-17"
+  },
+  "note": "Accord de coalition LFI-Écologistes : compétences renforcées pour les régions.",
   "statut": "valide"
  },
  {
@@ -16519,8 +16530,8 @@
   "citation": null,
   "niveau": "silence",
   "source": {
-   "url": "https://republicains.fr/nos-propositions/",
-   "consulte": "2026-11-16"
+   "url": "https://www.avecretailleau.fr/projet",
+   "consulte": "2026-12-24"
   },
   "recherche": {
    "sujet": "",
@@ -16573,8 +16584,8 @@
   "citation": null,
   "niveau": "silence",
   "source": {
-   "url": "https://republicains.fr/nos-propositions/",
-   "consulte": "2026-11-16"
+   "url": "https://www.avecretailleau.fr/projet",
+   "consulte": "2026-12-24"
   },
   "recherche": {
    "sujet": "",
@@ -16731,19 +16742,14 @@
  {
   "question": "q26",
   "candidat": "retailleau",
-  "score": -1,
-  "citation": null,
-  "niveau": "silence",
+  "score": 2,
+  "citation": "Supprimer le droit du sol sous toutes ses formes, préserver le droit du sang",
+  "niveau": "programme",
   "source": {
-   "url": "https://republicains.fr/nos-propositions/",
-   "consulte": "2026-11-16"
+   "url": "https://www.avecretailleau.fr/projet/mesure/supprimer-le-droit-du-sol",
+   "consulte": "2026-12-21"
   },
-  "recherche": {
-   "sujet": "la suppression ou la restriction du droit du sol",
-   "fichiers": 11,
-   "caracteres": 522050
-  },
-  "note": "Ne propose pas la suppression ou la restriction du droit du sol : aucune mention dans son programme complet. Ce n'est pas une position déclarée.",
+  "note": "Projet de campagne, mesures 5 et 120 : suppression inscrite dans la Constitution par une révision soumise au référendum.",
   "statut": "valide"
  },
  {
@@ -16987,31 +16993,13 @@
   "citation": null,
   "niveau": "silence",
   "source": {
-   "url": "https://republicains.fr/nos-propositions/",
-   "consulte": "2026-11-16"
+   "url": "https://www.avecretailleau.fr/projet",
+   "consulte": "2026-12-24"
   },
   "recherche": {
    "sujet": "",
    "fichiers": 11,
    "caracteres": 522050
-  },
-  "note": "Ne remet pas en cause le statu quo : aucune mention dans son programme complet. Ce n'est pas une position déclarée.",
-  "statut": "valide"
- },
- {
-  "question": "q37",
-  "candidat": "attal",
-  "score": 1,
-  "citation": null,
-  "niveau": "silence",
-  "source": {
-   "url": "https://attalpresident.fr/programme",
-   "consulte": "2026-11-16"
-  },
-  "recherche": {
-   "sujet": "",
-   "fichiers": 121,
-   "caracteres": 238138
   },
   "note": "Ne remet pas en cause le statu quo : aucune mention dans son programme complet. Ce n'est pas une position déclarée.",
   "statut": "valide"
@@ -17540,6 +17528,166 @@
   "statut": "valide"
  },
  {
+  "question": "q141",
+  "candidat": "retailleau",
+  "score": 2,
+  "citation": "Ce gain sera partagé à parts égales : 150 000 agents redéployés du back-office vers le contact, le soin, l'enquête et le contrôle, et 150 000 départs à la retraite non remplacés.",
+  "niveau": "programme",
+  "source": {
+   "url": "https://www.avecretailleau.fr/projet/mesure/simplifier-les-demarches-et-reduire-les-taches",
+   "consulte": "2026-12-21"
+  },
+  "note": "Projet de campagne, mesure 101 : l'IA doit rendre aux services publics l'équivalent de 300 000 emplois à temps plein d'ici 2032.",
+  "statut": "valide"
+ },
+ {
+  "question": "q141",
+  "candidat": "philippe",
+  "score": 2,
+  "citation": "jugé nécessaire d'améliorer la \"productivité\" des fonctionnaires afin de \"baisser un peu les effectifs dans la fonction publique\"",
+  "niveau": "candidat",
+  "source": {
+   "url": "https://lcp.fr/actualites/intelligence-artificielle-fonction-publique-modele-social-europe-ce-qu-il-faut-retenir",
+   "consulte": "2026-12-17",
+   "media": "LCP, 4 décembre 2026"
+  },
+  "note": "Débat BFMTV du 4 décembre 2026.",
+  "statut": "valide"
+ },
+ {
+  "question": "q141",
+  "candidat": "lepen",
+  "score": -1,
+  "citation": "Marine Le Pen a indiqué qu'elle ne souhaitait pas \"en profiter pour licencier obligatoirement des fonctionnaires\" mais pour les rendre \"beaucoup plus performants\"",
+  "niveau": "candidat",
+  "source": {
+   "url": "https://lcp.fr/actualites/intelligence-artificielle-fonction-publique-modele-social-europe-ce-qu-il-faut-retenir",
+   "consulte": "2026-12-17",
+   "media": "LCP, 4 décembre 2026"
+  },
+  "note": "Débat BFMTV du 4 décembre 2026 : l'IA doit rendre les fonctionnaires plus performants, sans licenciements obligatoires.",
+  "statut": "valide"
+ },
+ {
+  "question": "q141",
+  "candidat": "glucksmann",
+  "score": -2,
+  "citation": "Il ne faut pas s'emparer de l'IA pour supprimer des postes de fonctionnaires, mais pour faire en sorte de recréer du lien entre les Français",
+  "niveau": "candidat",
+  "source": {
+   "url": "https://lcp.fr/actualites/intelligence-artificielle-fonction-publique-modele-social-europe-ce-qu-il-faut-retenir",
+   "consulte": "2026-12-17",
+   "media": "LCP, 4 décembre 2026"
+  },
+  "note": "Débat BFMTV du 4 décembre 2026.",
+  "statut": "valide"
+ },
+ {
+  "question": "q142",
+  "candidat": "lepen",
+  "score": 2,
+  "citation": "appelant notamment à en finir avec \"le principe de précaution\", responsable selon elle de nombreux départs d'entreprises à l'étranger",
+  "niveau": "candidat",
+  "source": {
+   "url": "https://lcp.fr/actualites/intelligence-artificielle-fonction-publique-modele-social-europe-ce-qu-il-faut-retenir",
+   "consulte": "2026-12-17",
+   "media": "LCP, 4 décembre 2026"
+  },
+  "note": "Débat BFMTV du 4 décembre 2026.",
+  "statut": "valide"
+ },
+ {
+  "question": "q142",
+  "candidat": "retailleau",
+  "score": 2,
+  "citation": "en supprimant le principe de précaution de la Charte",
+  "niveau": "programme",
+  "source": {
+   "url": "https://republicains.fr/wp-content/uploads/2026/03/LR_Agriculture.pdf",
+   "consulte": "2026-12-17"
+  },
+  "note": "Livret Agriculture des Républicains : suppression du principe de précaution de la Charte de l'environnement ; promesse réitérée lors du débat BFMTV du 4 décembre 2026.",
+  "statut": "valide"
+ },
+ {
+  "question": "q142",
+  "candidat": "lisnard",
+  "score": 2,
+  "citation": "Le principe de précaution doit être supprimé de la constitution et remplacé par un principe de responsabilité.",
+  "niveau": "programme",
+  "source": {
+   "url": "https://nouvelle-energie-media-prod.s3.fr-par.scw.cloud/media/legacy/2026/06/AGRICULTURE.pdf",
+   "consulte": "2026-12-17"
+  },
+  "note": "Livret Agriculture de Nouvelle Énergie.",
+  "statut": "valide"
+ },
+ {
+  "question": "q142",
+  "candidat": "melenchon",
+  "score": -1,
+  "citation": "Appliquer un principe de précaution sanitaire, avec une liste d’interdiction des substances dangereuses avérées, suspectées et présumées",
+  "niveau": "programme",
+  "source": {
+   "url": "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre4",
+   "consulte": "2026-12-17"
+  },
+  "note": "Défend l'application d'un principe de précaution, sans se prononcer sur son inscription dans la Constitution.",
+  "statut": "valide"
+ },
+ {
+  "question": "q08",
+  "candidat": "melenchon",
+  "score": 2,
+  "citation": "Tant que cette guerre d’agression ne s’arrêtera pas, la France continuera de soutenir l’Ukraine. Ce soutien se matérialisera par une aide financière, et la livraison des armes et du matériel civil nécessaires à sa défense, sans que cela ne remette en cause la capacité d’action de nos armées.",
+  "niveau": "programme",
+  "source": {
+   "url": "https://melenchon2027.fr/programme/les-accords-de-coalition/",
+   "consulte": "2026-12-17"
+  },
+  "note": "Accord de coalition LFI-Écologistes : maintien du soutien, sans affaiblir les armées françaises.",
+  "statut": "valide"
+ },
+ {
+  "question": "q126",
+  "candidat": "melenchon",
+  "score": -2,
+  "citation": "Ce soutien se matérialisera par une aide financière, et la livraison des armes et du matériel civil nécessaires à sa défense",
+  "niveau": "programme",
+  "source": {
+   "url": "https://melenchon2027.fr/programme/les-accords-de-coalition/",
+   "consulte": "2026-12-17"
+  },
+  "note": "Accord de coalition LFI-Écologistes : l'aide financière à l'Ukraine continue.",
+  "statut": "valide"
+ },
+ {
+  "question": "q113",
+  "candidat": "melenchon",
+  "score": 2,
+  "citation": "la France et ses partenaires européens doivent penser leur sécurité par eux-mêmes",
+  "niveau": "programme",
+  "source": {
+   "url": "https://melenchon2027.fr/programme/les-accords-de-coalition/",
+   "consulte": "2026-12-17"
+  },
+  "note": "Accord de coalition LFI-Écologistes.",
+  "statut": "valide"
+ },
+ {
+  "question": "q24",
+  "candidat": "melenchon",
+  "score": 2,
+  "citation": "Pour construire cette autonomie européenne de sécurité et de défense, la France proposera à tous les États européens volontaires des coopérations renforcées.",
+  "niveau": "programme",
+  "source": {
+   "url": "https://melenchon2027.fr/programme/les-accords-de-coalition/",
+   "consulte": "2026-12-17"
+  },
+  "note": "Accord de coalition LFI-Écologistes : coopérations renforcées et partenariats industriels militaires avec les États volontaires.",
+  "statut": "valide"
+ },
+ {
   "question": "q01",
   "candidat": "villepin",
   "score": 2,
@@ -17563,7 +17711,7 @@
    "consulte": "2026-12-10"
   },
   "note": "Programme « Réussir à nouveau » (258 propositions, publié le 20 novembre 2026), proposition 9 : baisse pour les successions en ligne directe jusqu'à un million d'euros, hausse au-delà. Position mixte.",
-  "statut": "propose"
+  "statut": "valide"
  },
  {
   "question": "q05",
@@ -17628,7 +17776,7 @@
    "consulte": "2026-12-10"
   },
   "note": "Programme « Réussir à nouveau » (258 propositions, publié le 20 novembre 2026), proposition 237.",
-  "statut": "propose"
+  "statut": "valide"
  },
  {
   "question": "q02",
@@ -18096,7 +18244,7 @@
    "consulte": "2026-12-10"
   },
   "note": "Programme « Réussir à nouveau », chapitre 6 : pas de proposition sur le droit du sol, présenté comme fondateur.",
-  "statut": "propose"
+  "statut": "valide"
  },
  {
   "question": "q70",
@@ -18109,6 +18257,149 @@
    "consulte": "2026-12-10"
   },
   "note": "Programme « Réussir à nouveau » (258 propositions, publié le 20 novembre 2026), proposition 53 : expulsion prioritaire par des accords de réadmission, pas systématique.",
+  "statut": "valide"
+ },
+ {
+  "question": "q12",
+  "candidat": "attal",
+  "score": 2,
+  "citation": "Gabriel Attal veut faire voter une loi d'urgence pour construire des prisons et des centres de rétention.",
+  "niveau": "programme",
+  "source": {
+   "url": "https://attalpresident.fr/programme/mesures/prisons-operation-interet-national",
+   "consulte": "2026-12-14"
+  },
+  "note": "Fiche « Construire prisons et centres de rétention par une loi d'urgence ».",
+  "statut": "valide"
+ },
+ {
+  "question": "q49",
+  "candidat": "attal",
+  "score": 2,
+  "citation": "Gabriel Attal veut pérenniser cette vidéoprotection algorithmique, avec des règles claires pour protéger les libertés.",
+  "niveau": "programme",
+  "source": {
+   "url": "https://attalpresident.fr/programme/mesures/perenniser-videoprotection-algorithmique",
+   "consulte": "2026-12-14"
+  },
+  "note": "Vidéoprotection algorithmique testée pendant les Jeux olympiques de Paris.",
+  "statut": "valide"
+ },
+ {
+  "question": "q59",
+  "candidat": "attal",
+  "score": 2,
+  "citation": "Gabriel Attal veut inscrire une double règle d'or dans la Constitution.",
+  "niveau": "programme",
+  "source": {
+   "url": "https://attalpresident.fr/programme/mesures/regle-d-or-constitution",
+   "consulte": "2026-12-14"
+  },
+  "note": "Pas de déficit public hors crise ; dépenses de fonctionnement plafonnées par les dépenses d'investissement. Inscription par référendum.",
+  "statut": "valide"
+ },
+ {
+  "question": "q67",
+  "candidat": "attal",
+  "score": 2,
+  "citation": "Gabriel Attal veut que la France étende son parapluie atomique pour devenir l'assurance-vie du continent",
+  "niveau": "programme",
+  "source": {
+   "url": "https://attalpresident.fr/programme/mesures/bouclier-antimissile-parapluie-nucleaire",
+   "consulte": "2026-12-14"
+  },
+  "note": "La dissuasion « reste exclusivement française ».",
+  "statut": "valide"
+ },
+ {
+  "question": "q104",
+  "candidat": "attal",
+  "score": 2,
+  "citation": "Gabriel Attal veut porter l'effort de défense à 3 % de la richesse nationale d'ici 2032, puis à 3,5 % en 2035.",
+  "niveau": "programme",
+  "source": {
+   "url": "https://attalpresident.fr/programme/mesures/effort-de-defense-3-pour-cent-2032-3-5-pour-cent-2035",
+   "consulte": "2026-12-14"
+  },
+  "note": "",
+  "statut": "valide"
+ },
+ {
+  "question": "q08",
+  "candidat": "attal",
+  "score": 2,
+  "citation": "Gabriel Attal veut poursuivre le soutien à l'Ukraine, notamment en mobilisant les avoirs russes gelés en Europe",
+  "niveau": "programme",
+  "source": {
+   "url": "https://attalpresident.fr/programme/mesures/saisir-avoirs-russes-geles",
+   "consulte": "2026-12-14"
+  },
+  "note": "Financement par les avoirs russes gelés ; pas de détail sur l'aide militaire.",
+  "statut": "valide"
+ },
+ {
+  "question": "q70",
+  "candidat": "attal",
+  "score": 1,
+  "citation": "Gabriel Attal veut que tout délit commis par un étranger en situation irrégulière puisse entraîner une interdiction du territoire français.",
+  "niveau": "programme",
+  "source": {
+   "url": "https://attalpresident.fr/programme/mesures/interdiction-territoire-delit-etranger-irregulier",
+   "consulte": "2026-12-14"
+  },
+  "note": "Interdiction du territoire possible pour tout délit d'un étranger en situation irrégulière ; pas d'expulsion systématique des étrangers condamnés.",
+  "statut": "valide"
+ },
+ {
+  "question": "q87",
+  "candidat": "attal",
+  "score": 1,
+  "citation": "La part des énergies fossiles doit ensuite descendre à 40 % en 2030, puis à 30 % en 2035, avant la neutralité carbone en 2050.",
+  "niveau": "programme",
+  "source": {
+   "url": "https://attalpresident.fr/programme/mesures/plan-messmer-2",
+   "consulte": "2026-12-14"
+  },
+  "note": "Plan « Messmer II » : jalons chiffrés, sans sortie complète du pétrole et du gaz.",
+  "statut": "valide"
+ },
+ {
+  "question": "q117",
+  "candidat": "attal",
+  "score": 1,
+  "citation": "Gabriel Attal veut créer un délit d'entrisme.",
+  "niveau": "programme",
+  "source": {
+   "url": "https://attalpresident.fr/programme/mesures/delit-d-entrisme",
+   "consulte": "2026-12-14"
+  },
+  "note": "Présenté comme « une arme juridique contre l'islamisme qui avance masqué » ; dissolution accélérée des associations qui refusent les lois de la République. Pas d'interdiction nommée d'une organisation.",
+  "statut": "valide"
+ },
+ {
+  "question": "q103",
+  "candidat": "attal",
+  "score": 0,
+  "citation": "Ramener l'Assemblée à 350 députés et le Sénat à 200 sénateurs",
+  "niveau": "programme",
+  "source": {
+   "url": "https://attalpresident.fr/programme",
+   "consulte": "2026-12-31"
+  },
+  "note": "Sénat réduit, pas supprimé.",
+  "statut": "valide"
+ },
+ {
+  "question": "q56",
+  "candidat": "philippe",
+  "score": 2,
+  "citation": "Il veut aussi réécrire la loi d’interdiction des réseaux sociaux aux moins de 15 ans, en confiant ce travail à un groupe transpartisan de parlementaires et de juristes, pour faire adopter la loi et protéger les plus jeunes de l’exposition précoce aux écrans.",
+  "niveau": "programme",
+  "source": {
+   "url": "https://www.edouardphilippe.fr/programme/protection-de-l-enfance",
+   "consulte": "2026-12-14"
+  },
+  "note": "Veut réécrire la loi d'interdiction pour la faire adopter.",
   "statut": "valide"
  }
 ]

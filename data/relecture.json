@@ -1,6 +1,6 @@
 {
  "version": 1,
- "exporte_le": "2026-12-10",
+ "exporte_le": "2026-12-31",
  "questions": {
   "q01": {
    "question": "ok",
@@ -38,8 +38,7 @@
      "empreinte": "282072f4"
     },
     "tondelier": {
-     "statut": "valide",
-     "empreinte": "e83673da"
+     "statut": "valide"
     },
     "nda": {
      "statut": "valide",
@@ -118,10 +117,6 @@
      "statut": "valide",
      "empreinte": "91e92e21"
     },
-    "retailleau": {
-     "statut": "valide",
-     "empreinte": "b868d5df"
-    },
     "lisnard": {
      "statut": "valide",
      "empreinte": "abfe78c0"
@@ -154,8 +149,7 @@
      "empreinte": "0cd75450"
     },
     "tondelier": {
-     "statut": "valide",
-     "empreinte": "5b16db45"
+     "statut": "valide"
     },
     "nda": {
      "statut": "valide",
@@ -164,6 +158,14 @@
     "glucksmann": {
      "statut": "valide",
      "empreinte": "6a72bd38"
+    },
+    "retailleau": {
+     "statut": "valide",
+     "empreinte": "a6bca445"
+    },
+    "mikolajczak": {
+     "statut": "valide",
+     "empreinte": "41c4867c"
     }
    }
   },
@@ -199,8 +201,7 @@
      "empreinte": "ff0e5bee"
     },
     "tondelier": {
-     "statut": "valide",
-     "empreinte": "b827b39c"
+     "statut": "valide"
     },
     "nda": {
      "statut": "valide",
@@ -235,10 +236,6 @@
      "statut": "valide",
      "empreinte": "8baba341"
     },
-    "attal": {
-     "statut": "valide",
-     "empreinte": "c3334645"
-    },
     "melenchon": {
      "statut": "valide",
      "empreinte": "cb9b014a"
@@ -248,8 +245,7 @@
      "empreinte": "21e1c92d"
     },
     "tondelier": {
-     "statut": "valide",
-     "empreinte": "88772018"
+     "statut": "valide"
     },
     "nda": {
      "statut": "valide",
@@ -266,6 +262,15 @@
     "villepin": {
      "statut": "valide",
      "empreinte": "d9cf6098"
+    },
+    "attal": {
+     "statut": "valide",
+     "empreinte": "2c816d30"
+    },
+    "polony": {
+     "statut": "corrige",
+     "score": 2,
+     "empreinte": "7590a8e7"
     }
    }
   },
@@ -397,6 +402,15 @@
     "villepin": {
      "statut": "valide",
      "empreinte": "c4811d21"
+    },
+    "attal": {
+     "statut": "valide",
+     "empreinte": "69e88c7b"
+    },
+    "melenchon": {
+     "statut": "corrige",
+     "score": 2,
+     "empreinte": "507d9a78"
     }
    }
   },
@@ -452,6 +466,15 @@
     "labib": {
      "statut": "valide",
      "empreinte": "bd9b9272"
+    },
+    "retailleau": {
+     "statut": "valide",
+     "empreinte": "1deb32c9"
+    },
+    "polony": {
+     "statut": "corrige",
+     "score": 2,
+     "empreinte": "998ee9d0"
     }
    }
   },
@@ -485,6 +508,10 @@
     "villepin": {
      "statut": "rejete",
      "empreinte": "3d54ea49"
+    },
+    "retailleau": {
+     "statut": "valide",
+     "empreinte": "c7e909d1"
     }
    }
   },
@@ -492,10 +519,6 @@
    "question": "ok",
    "positions": {
     "mikolajczak": {
-     "statut": "rejete",
-     "empreinte": "baeebcd0"
-    },
-    "retailleau": {
      "statut": "rejete",
      "empreinte": "baeebcd0"
     },
@@ -519,10 +542,6 @@
      "statut": "valide",
      "empreinte": "72d5a48c"
     },
-    "attal": {
-     "statut": "valide",
-     "empreinte": "baeebcd0"
-    },
     "melenchon": {
      "statut": "valide",
      "empreinte": "baeebcd0"
@@ -542,6 +561,18 @@
     "glucksmann": {
      "statut": "valide",
      "empreinte": "baeebcd0"
+    },
+    "retailleau": {
+     "statut": "valide",
+     "empreinte": "dabb1e48"
+    },
+    "attal": {
+     "statut": "valide",
+     "empreinte": "8bb5e9d1"
+    },
+    "polony": {
+     "statut": "valide",
+     "empreinte": "f186b448"
     }
    }
   },
@@ -582,8 +613,7 @@
      "empreinte": "46226d0f"
     },
     "tondelier": {
-     "statut": "valide",
-     "empreinte": "378439ef"
+     "statut": "valide"
     },
     "glucksmann": {
      "statut": "valide",
@@ -593,6 +623,14 @@
      "statut": "corrige",
      "score": -1,
      "empreinte": "41928c24"
+    },
+    "attal": {
+     "statut": "valide",
+     "empreinte": "205e296f"
+    },
+    "nda": {
+     "statut": "valide",
+     "empreinte": "79a16fde"
     }
    }
   },
@@ -638,6 +676,10 @@
     "glucksmann": {
      "statut": "valide",
      "empreinte": "baeebcd0"
+    },
+    "nda": {
+     "statut": "valide",
+     "empreinte": "27133318"
     }
    }
   },
@@ -649,10 +691,6 @@
      "empreinte": "ebb3b367"
     },
     "mikolajczak": {
-     "statut": "valide",
-     "empreinte": "baeebcd0"
-    },
-    "retailleau": {
      "statut": "valide",
      "empreinte": "baeebcd0"
     },
@@ -691,6 +729,10 @@
     "glucksmann": {
      "statut": "valide",
      "empreinte": "baeebcd0"
+    },
+    "retailleau": {
+     "statut": "valide",
+     "empreinte": "7b399483"
     }
    }
   },
@@ -778,10 +820,6 @@
      "statut": "valide",
      "empreinte": "4868b4d4"
     },
-    "polony": {
-     "statut": "valide",
-     "empreinte": "6b89db2e"
-    },
     "nda": {
      "statut": "valide",
      "empreinte": "837db7be"
@@ -793,6 +831,10 @@
     "villepin": {
      "statut": "valide",
      "empreinte": "ccfa9015"
+    },
+    "polony": {
+     "statut": "valide",
+     "empreinte": "3e2c98db"
     }
    }
   },
@@ -842,6 +884,10 @@
     "mikolajczak": {
      "statut": "valide",
      "empreinte": "5adf00ee"
+    },
+    "villepin": {
+     "statut": "valide",
+     "empreinte": "fb836c36"
     }
    }
   },
@@ -883,16 +929,25 @@
     "mikolajczak": {
      "statut": "valide",
      "empreinte": "1a2cd890"
+    },
+    "villepin": {
+     "statut": "valide",
+     "empreinte": "1f8da5ca"
+    },
+    "retailleau": {
+     "statut": "valide",
+     "empreinte": "908addee"
+    },
+    "polony": {
+     "statut": "corrige",
+     "score": 1,
+     "empreinte": "db890a7c"
     }
    }
   },
   "q19": {
    "question": "ok",
    "positions": {
-    "mikolajczak": {
-     "statut": "valide",
-     "empreinte": "baeebcd0"
-    },
     "retailleau": {
      "statut": "valide",
      "empreinte": "a6498a23"
@@ -940,6 +995,11 @@
     "villepin": {
      "statut": "valide",
      "empreinte": "cb9286cc"
+    },
+    "mikolajczak": {
+     "statut": "corrige",
+     "score": 2,
+     "empreinte": "4222a93f"
     }
    }
   },
@@ -1089,10 +1149,6 @@
      "statut": "valide",
      "empreinte": "baeebcd0"
     },
-    "melenchon": {
-     "statut": "valide",
-     "empreinte": "80d5a6c5"
-    },
     "branco": {
      "statut": "valide",
      "empreinte": "a1ee8f07"
@@ -1104,6 +1160,11 @@
     "glucksmann": {
      "statut": "valide",
      "empreinte": "baeebcd0"
+    },
+    "melenchon": {
+     "statut": "corrige",
+     "score": 2,
+     "empreinte": "9f65be7c"
     }
    }
   },
@@ -1141,6 +1202,10 @@
     "villepin": {
      "statut": "valide",
      "empreinte": "dbc10beb"
+    },
+    "melenchon": {
+     "statut": "valide",
+     "empreinte": "cc3e9c0c"
     }
    }
   },
@@ -1199,16 +1264,16 @@
     "labib": {
      "statut": "valide",
      "empreinte": "bd9b9272"
+    },
+    "retailleau": {
+     "statut": "valide",
+     "empreinte": "000efc4e"
     }
    }
   },
   "q26": {
    "question": "ok",
    "positions": {
-    "retailleau": {
-     "statut": "valide",
-     "empreinte": "baeebcd0"
-    },
     "lisnard": {
      "statut": "valide",
      "empreinte": "4727fd63"
@@ -1244,6 +1309,14 @@
     "glucksmann": {
      "statut": "valide",
      "empreinte": "baeebcd0"
+    },
+    "villepin": {
+     "statut": "valide",
+     "empreinte": "f0780f99"
+    },
+    "retailleau": {
+     "statut": "valide",
+     "empreinte": "7f7aed21"
     }
    }
   },
@@ -1251,10 +1324,6 @@
    "question": "ok",
    "positions": {
     "mikolajczak": {
-     "statut": "valide",
-     "empreinte": "baeebcd0"
-    },
-    "retailleau": {
      "statut": "valide",
      "empreinte": "baeebcd0"
     },
@@ -1278,10 +1347,6 @@
      "statut": "valide",
      "empreinte": "21b36403"
     },
-    "attal": {
-     "statut": "valide",
-     "empreinte": "1aead1ad"
-    },
     "melenchon": {
      "statut": "valide",
      "empreinte": "baeebcd0"
@@ -1301,6 +1366,14 @@
     "glucksmann": {
      "statut": "valide",
      "empreinte": "baeebcd0"
+    },
+    "attal": {
+     "statut": "valide",
+     "empreinte": "91cf09d6"
+    },
+    "retailleau": {
+     "statut": "valide",
+     "empreinte": "dabb1e48"
     }
    }
   },
@@ -1651,7 +1724,8 @@
      "empreinte": "baeebcd0"
     },
     "lisnard": {
-     "statut": "valide",
+     "statut": "corrige",
+     "score": 1,
      "empreinte": "baeebcd0"
     },
     "philippe": {
@@ -1667,10 +1741,6 @@
      "empreinte": "baeebcd0"
     },
     "philippot": {
-     "statut": "valide",
-     "empreinte": "baeebcd0"
-    },
-    "attal": {
      "statut": "valide",
      "empreinte": "baeebcd0"
     },
@@ -1693,16 +1763,16 @@
     "villepin": {
      "statut": "valide",
      "empreinte": "fdb70ec0"
+    },
+    "attal": {
+     "statut": "valide",
+     "empreinte": "53554f11"
     }
    }
   },
   "q36": {
    "question": "ok",
    "positions": {
-    "retailleau": {
-     "statut": "valide",
-     "empreinte": "baeebcd0"
-    },
     "lisnard": {
      "statut": "valide",
      "empreinte": "ab2f2595"
@@ -1730,6 +1800,19 @@
     "mikolajczak": {
      "statut": "valide",
      "empreinte": "3583e362"
+    },
+    "melenchon": {
+     "statut": "valide",
+     "empreinte": "1e6df26c"
+    },
+    "retailleau": {
+     "statut": "valide",
+     "empreinte": "e1edc71c"
+    },
+    "polony": {
+     "statut": "corrige",
+     "score": 2,
+     "empreinte": "d7312adc"
     }
    }
   },
@@ -1854,10 +1937,6 @@
      "statut": "valide",
      "empreinte": "baeebcd0"
     },
-    "melenchon": {
-     "statut": "valide",
-     "empreinte": "122c8256"
-    },
     "branco": {
      "statut": "valide",
      "empreinte": "14a0b1a6"
@@ -1877,6 +1956,10 @@
     "villepin": {
      "statut": "valide",
      "empreinte": "3fbd6637"
+    },
+    "melenchon": {
+     "statut": "valide",
+     "empreinte": "927b9937"
     }
    }
   },
@@ -1926,6 +2009,10 @@
     "glucksmann": {
      "statut": "valide",
      "empreinte": "c4faab4e"
+    },
+    "retailleau": {
+     "statut": "valide",
+     "empreinte": "41425cf8"
     }
    }
   },
@@ -1961,10 +2048,6 @@
      "statut": "valide",
      "empreinte": "baeebcd0"
     },
-    "retailleau": {
-     "statut": "valide",
-     "empreinte": "baeebcd0"
-    },
     "lisnard": {
      "statut": "valide",
      "empreinte": "00e7df59"
@@ -1996,6 +2079,11 @@
     "glucksmann": {
      "statut": "valide",
      "empreinte": "baeebcd0"
+    },
+    "retailleau": {
+     "statut": "corrige",
+     "score": 2,
+     "empreinte": "2546ab0b"
     }
    }
   },
@@ -2003,10 +2091,6 @@
    "question": "ok",
    "positions": {
     "mikolajczak": {
-     "statut": "valide",
-     "empreinte": "baeebcd0"
-    },
-    "retailleau": {
      "statut": "valide",
      "empreinte": "baeebcd0"
     },
@@ -2053,6 +2137,10 @@
     "glucksmann": {
      "statut": "valide",
      "empreinte": "baeebcd0"
+    },
+    "retailleau": {
+     "statut": "valide",
+     "empreinte": "9a8f5e15"
     }
    }
   },
@@ -2100,10 +2188,6 @@
   "q45": {
    "question": "ok",
    "positions": {
-    "retailleau": {
-     "statut": "valide",
-     "empreinte": "baeebcd0"
-    },
     "lisnard": {
      "statut": "valide",
      "empreinte": "e3272862"
@@ -2147,6 +2231,14 @@
     "mikolajczak": {
      "statut": "valide",
      "empreinte": "d1fbce7f"
+    },
+    "retailleau": {
+     "statut": "valide",
+     "empreinte": "8c1d979a"
+    },
+    "nda": {
+     "statut": "valide",
+     "empreinte": "796291e6"
     }
    }
   },
@@ -2165,23 +2257,24 @@
      "statut": "valide",
      "empreinte": "73544461"
     },
-    "attal": {
-     "statut": "valide",
-     "empreinte": "baeebcd0"
-    },
     "melenchon": {
      "statut": "valide",
      "empreinte": "13f984d3"
+    },
+    "retailleau": {
+     "statut": "corrige",
+     "score": 2,
+     "empreinte": "aa5c717d"
+    },
+    "attal": {
+     "statut": "valide",
+     "empreinte": "7c25f2b5"
     }
    }
   },
   "q47": {
    "question": "ok",
    "positions": {
-    "retailleau": {
-     "statut": "valide",
-     "empreinte": "baeebcd0"
-    },
     "lisnard": {
      "statut": "valide",
      "empreinte": "be17dcd4"
@@ -2201,6 +2294,14 @@
     "glucksmann": {
      "statut": "valide",
      "empreinte": "fbb4733c"
+    },
+    "retailleau": {
+     "statut": "valide",
+     "empreinte": "93d87eb7"
+    },
+    "polony": {
+     "statut": "valide",
+     "empreinte": "68e337a5"
     }
    }
   },
@@ -2244,10 +2345,6 @@
   "q49": {
    "question": "ok",
    "positions": {
-    "retailleau": {
-     "statut": "valide",
-     "empreinte": "c4b6a0c7"
-    },
     "lisnard": {
      "statut": "valide",
      "empreinte": "dbfd2829"
@@ -2259,6 +2356,15 @@
     "melenchon": {
      "statut": "valide",
      "empreinte": "a98e3392"
+    },
+    "attal": {
+     "statut": "valide",
+     "empreinte": "4ee3c154"
+    },
+    "retailleau": {
+     "statut": "corrige",
+     "score": 1,
+     "empreinte": "b5bd7267"
     }
    }
   },
@@ -2395,6 +2501,18 @@
     "villepin": {
      "statut": "valide",
      "empreinte": "d3350d6e"
+    },
+    "melenchon": {
+     "statut": "valide",
+     "empreinte": "f4fe3632"
+    },
+    "retailleau": {
+     "statut": "valide",
+     "empreinte": "163b3b40"
+    },
+    "attal": {
+     "statut": "valide",
+     "empreinte": "9a84db1f"
     }
    }
   },
@@ -2409,10 +2527,6 @@
      "statut": "valide",
      "empreinte": "0ba15988"
     },
-    "attal": {
-     "statut": "valide",
-     "empreinte": "6f88c792"
-    },
     "melenchon": {
      "statut": "valide",
      "empreinte": "6f5eaf7d"
@@ -2424,6 +2538,10 @@
     "lepen": {
      "statut": "valide",
      "empreinte": "0a239827"
+    },
+    "attal": {
+     "statut": "valide",
+     "empreinte": "5d52a043"
     }
    }
   },
@@ -2478,6 +2596,10 @@
     "glucksmann": {
      "statut": "valide",
      "empreinte": "f6cca5fc"
+    },
+    "philippe": {
+     "statut": "valide",
+     "empreinte": "131510ab"
     }
    }
   },
@@ -2520,6 +2642,10 @@
     "villepin": {
      "statut": "valide",
      "empreinte": "ead5a880"
+    },
+    "polony": {
+     "statut": "valide",
+     "empreinte": "152d18d8"
     }
    }
   },
@@ -2550,6 +2676,10 @@
      "statut": "corrige",
      "score": 2,
      "empreinte": "9dd2e6e9"
+    },
+    "polony": {
+     "statut": "valide",
+     "empreinte": "114dc959"
     }
    }
   },
@@ -2563,6 +2693,14 @@
     "villepin": {
      "statut": "valide",
      "empreinte": "2c32d3f6"
+    },
+    "attal": {
+     "statut": "valide",
+     "empreinte": "6c8007ac"
+    },
+    "retailleau": {
+     "statut": "valide",
+     "empreinte": "15458772"
     }
    }
   },
@@ -2588,6 +2726,10 @@
     "melenchon": {
      "statut": "valide",
      "empreinte": "d8addcd0"
+    },
+    "polony": {
+     "statut": "valide",
+     "empreinte": "5724d28b"
     }
    }
   },
@@ -2643,10 +2785,6 @@
      "statut": "valide",
      "empreinte": "baeebcd0"
     },
-    "philippe": {
-     "statut": "valide",
-     "empreinte": "baeebcd0"
-    },
     "roussel": {
      "statut": "valide",
      "empreinte": "baeebcd0"
@@ -2674,6 +2812,10 @@
     "glucksmann": {
      "statut": "valide",
      "empreinte": "baeebcd0"
+    },
+    "philippe": {
+     "statut": "valide",
+     "empreinte": "02cf8234"
     }
    }
   },
@@ -2701,8 +2843,17 @@
      "empreinte": "baeebcd0"
     },
     "glucksmann": {
-     "statut": "valide",
+     "statut": "rejete",
      "empreinte": "baeebcd0"
+    },
+    "melenchon": {
+     "statut": "corrige",
+     "score": -2,
+     "empreinte": "5b85c3f8"
+    },
+    "nda": {
+     "statut": "valide",
+     "empreinte": "62151187"
     }
    }
   },
@@ -2774,10 +2925,6 @@
      "statut": "valide",
      "empreinte": "baeebcd0"
     },
-    "attal": {
-     "statut": "valide",
-     "empreinte": "a2d8f310"
-    },
     "melenchon": {
      "statut": "valide",
      "empreinte": "29fce787"
@@ -2789,6 +2936,10 @@
     "glucksmann": {
      "statut": "valide",
      "empreinte": "642519d5"
+    },
+    "attal": {
+     "statut": "valide",
+     "empreinte": "62213adf"
     }
    }
   },
@@ -2822,6 +2973,10 @@
     "glucksmann": {
      "statut": "valide",
      "empreinte": "baeebcd0"
+    },
+    "polony": {
+     "statut": "valide",
+     "empreinte": "1990d599"
     }
    }
   },
@@ -2851,6 +3006,10 @@
     "glucksmann": {
      "statut": "valide",
      "empreinte": "2474d1a1"
+    },
+    "attal": {
+     "statut": "valide",
+     "empreinte": "1a5a2bc9"
     }
    }
   },
@@ -2898,10 +3057,6 @@
   "q69": {
    "question": "ok",
    "positions": {
-    "retailleau": {
-     "statut": "valide",
-     "empreinte": "baeebcd0"
-    },
     "lisnard": {
      "statut": "valide",
      "empreinte": "186431d5"
@@ -2913,10 +3068,6 @@
     "roussel": {
      "statut": "valide",
      "empreinte": "baeebcd0"
-    },
-    "attal": {
-     "statut": "valide",
-     "empreinte": "a2d6bddd"
     },
     "melenchon": {
      "statut": "valide",
@@ -2937,6 +3088,19 @@
     "glucksmann": {
      "statut": "valide",
      "empreinte": "baeebcd0"
+    },
+    "attal": {
+     "statut": "corrige",
+     "score": 2,
+     "empreinte": "caa43828"
+    },
+    "retailleau": {
+     "statut": "valide",
+     "empreinte": "f06bcc33"
+    },
+    "polony": {
+     "statut": "valide",
+     "empreinte": "4c0941e9"
     }
    }
   },
@@ -2970,16 +3134,20 @@
     "villepin": {
      "statut": "valide",
      "empreinte": "728197ee"
+    },
+    "attal": {
+     "statut": "valide",
+     "empreinte": "39fe80c4"
+    },
+    "retailleau": {
+     "statut": "valide",
+     "empreinte": "603d4fca"
     }
    }
   },
   "q71": {
    "question": "ok",
    "positions": {
-    "retailleau": {
-     "statut": "valide",
-     "empreinte": "baeebcd0"
-    },
     "lisnard": {
      "statut": "valide",
      "empreinte": "9284f388"
@@ -3003,6 +3171,10 @@
     "glucksmann": {
      "statut": "valide",
      "empreinte": "baeebcd0"
+    },
+    "retailleau": {
+     "statut": "valide",
+     "empreinte": "9514cb1a"
     }
    }
   },
@@ -3131,10 +3303,6 @@
      "statut": "valide",
      "empreinte": "baeebcd0"
     },
-    "attal": {
-     "statut": "valide",
-     "empreinte": "baeebcd0"
-    },
     "branco": {
      "statut": "valide",
      "empreinte": "baeebcd0"
@@ -3151,6 +3319,10 @@
      "statut": "corrige",
      "score": 2,
      "empreinte": "7c409667"
+    },
+    "attal": {
+     "statut": "valide",
+     "empreinte": "21499b20"
     }
    }
   },
@@ -3266,6 +3438,10 @@
     "glucksmann": {
      "statut": "valide",
      "empreinte": "59fc5d9b"
+    },
+    "kazib": {
+     "statut": "valide",
+     "empreinte": "bcb64f4b"
     }
    }
   },
@@ -3443,10 +3619,6 @@
      "statut": "valide",
      "empreinte": "edebcfa5"
     },
-    "attal": {
-     "statut": "valide",
-     "empreinte": "cacb5db6"
-    },
     "melenchon": {
      "statut": "valide",
      "empreinte": "b761775e"
@@ -3463,6 +3635,10 @@
     "villepin": {
      "statut": "valide",
      "empreinte": "8a200c05"
+    },
+    "attal": {
+     "statut": "valide",
+     "empreinte": "482e80d2"
     }
    }
   },
@@ -3552,10 +3728,6 @@
   "q84": {
    "question": "ok",
    "positions": {
-    "mikolajczak": {
-     "statut": "valide",
-     "empreinte": "baeebcd0"
-    },
     "retailleau": {
      "statut": "valide",
      "empreinte": "baeebcd0"
@@ -3587,6 +3759,10 @@
     "glucksmann": {
      "statut": "valide",
      "empreinte": "baeebcd0"
+    },
+    "mikolajczak": {
+     "statut": "valide",
+     "empreinte": "f1d48c8e"
     }
    }
   },
@@ -3641,6 +3817,10 @@
     "glucksmann": {
      "statut": "valide",
      "empreinte": "baeebcd0"
+    },
+    "retailleau": {
+     "statut": "valide",
+     "empreinte": "135db764"
     }
    }
   },
@@ -3679,6 +3859,10 @@
      "statut": "corrige",
      "score": 2,
      "empreinte": "8c334822"
+    },
+    "attal": {
+     "statut": "valide",
+     "empreinte": "69adcd20"
     }
    }
   },
@@ -3750,6 +3934,10 @@
     "villepin": {
      "statut": "valide",
      "empreinte": "710ce9c0"
+    },
+    "polony": {
+     "statut": "valide",
+     "empreinte": "8f6e622f"
     }
    }
   },
@@ -3871,6 +4059,10 @@
     "glucksmann": {
      "statut": "valide",
      "empreinte": "baeebcd0"
+    },
+    "polony": {
+     "statut": "valide",
+     "empreinte": "e7fa093f"
     }
    }
   },
@@ -3912,16 +4104,16 @@
     "glucksmann": {
      "statut": "valide",
      "empreinte": "4ee11ff4"
+    },
+    "retailleau": {
+     "statut": "valide",
+     "empreinte": "1480df38"
     }
    }
   },
   "q94": {
    "question": "ok",
    "positions": {
-    "retailleau": {
-     "statut": "valide",
-     "empreinte": "baeebcd0"
-    },
     "lisnard": {
      "statut": "valide",
      "empreinte": "baeebcd0"
@@ -3957,6 +4149,10 @@
     "glucksmann": {
      "statut": "valide",
      "empreinte": "baeebcd0"
+    },
+    "retailleau": {
+     "statut": "valide",
+     "empreinte": "f85671f6"
     }
    }
   },
@@ -4086,10 +4282,6 @@
      "statut": "valide",
      "empreinte": "69b40efd"
     },
-    "philippe": {
-     "statut": "valide",
-     "empreinte": "baeebcd0"
-    },
     "roussel": {
      "statut": "valide",
      "empreinte": "634433d1"
@@ -4106,10 +4298,6 @@
      "statut": "valide",
      "empreinte": "9b2f5b6d"
     },
-    "branco": {
-     "statut": "valide",
-     "empreinte": "baeebcd0"
-    },
     "nda": {
      "statut": "valide",
      "empreinte": "baeebcd0"
@@ -4122,6 +4310,18 @@
     "villepin": {
      "statut": "valide",
      "empreinte": "8f403193"
+    },
+    "retailleau": {
+     "statut": "valide",
+     "empreinte": "51d7e0e8"
+    },
+    "branco": {
+     "statut": "valide",
+     "empreinte": "976d77c1"
+    },
+    "philippe": {
+     "statut": "valide",
+     "empreinte": "37eab8fa"
     }
    }
   },
@@ -4331,6 +4531,11 @@
     "mikolajczak": {
      "statut": "valide",
      "empreinte": "ac96c102"
+    },
+    "attal": {
+     "statut": "corrige",
+     "score": 0,
+     "empreinte": "71287203"
     }
    }
   },
@@ -4380,6 +4585,10 @@
     "villepin": {
      "statut": "valide",
      "empreinte": "48d6981c"
+    },
+    "attal": {
+     "statut": "valide",
+     "empreinte": "531821fb"
     }
    }
   },
@@ -4466,6 +4675,10 @@
     "glucksmann": {
      "statut": "valide",
      "empreinte": "ed0606e7"
+    },
+    "melenchon": {
+     "statut": "valide",
+     "empreinte": "8ac8b0a3"
     }
    }
   },
@@ -4647,6 +4860,10 @@
     "glucksmann": {
      "statut": "valide",
      "empreinte": "1f0d20d4"
+    },
+    "nda": {
+     "statut": "valide",
+     "empreinte": "9e5c0a88"
     }
    }
   },
@@ -4669,10 +4886,6 @@
      "statut": "valide",
      "empreinte": "53ee57f7"
     },
-    "melenchon": {
-     "statut": "valide",
-     "empreinte": "baeebcd0"
-    },
     "branco": {
      "statut": "valide",
      "empreinte": "baeebcd0"
@@ -4692,6 +4905,15 @@
     "mikolajczak": {
      "statut": "valide",
      "empreinte": "d5c2f328"
+    },
+    "melenchon": {
+     "statut": "valide",
+     "empreinte": "05399583"
+    },
+    "retailleau": {
+     "statut": "corrige",
+     "score": 2,
+     "empreinte": "ac4acc74"
     }
    }
   },
@@ -4710,6 +4932,10 @@
      "statut": "corrige",
      "score": 2,
      "empreinte": "c18879f9"
+    },
+    "melenchon": {
+     "statut": "valide",
+     "empreinte": "b0952ec3"
     }
    }
   },
@@ -4782,10 +5008,6 @@
      "statut": "valide",
      "empreinte": "baeebcd0"
     },
-    "melenchon": {
-     "statut": "valide",
-     "empreinte": "9dbb3118"
-    },
     "branco": {
      "statut": "valide",
      "empreinte": "debdd905"
@@ -4797,6 +5019,10 @@
     "glucksmann": {
      "statut": "valide",
      "empreinte": "f1d258ea"
+    },
+    "melenchon": {
+     "statut": "valide",
+     "empreinte": "41c8a3e4"
     }
    }
   },
@@ -4891,6 +5117,10 @@
     "glucksmann": {
      "statut": "valide",
      "empreinte": "baeebcd0"
+    },
+    "attal": {
+     "statut": "valide",
+     "empreinte": "ebf9b6a3"
     }
    }
   },
@@ -4989,6 +5219,11 @@
     "glucksmann": {
      "statut": "valide",
      "empreinte": "baeebcd0"
+    },
+    "retailleau": {
+     "statut": "corrige",
+     "score": 2,
+     "empreinte": "07b698b2"
     }
    }
   },
@@ -5263,6 +5498,10 @@
     "mikolajczak": {
      "statut": "valide",
      "empreinte": "a30549e7"
+    },
+    "polony": {
+     "statut": "valide",
+     "empreinte": "16c852bc"
     }
    }
   },
@@ -5296,6 +5535,10 @@
     "villepin": {
      "statut": "valide",
      "empreinte": "c4811d21"
+    },
+    "melenchon": {
+     "statut": "valide",
+     "empreinte": "519bd28a"
     }
    }
   },
@@ -5365,36 +5608,18 @@
      "statut": "valide",
      "empreinte": "baeebcd0"
     },
-    "retailleau": {
-     "statut": "valide",
-     "empreinte": "baeebcd0"
-    },
     "egger": {
-     "statut": "valide",
+     "statut": "corrige",
+     "score": 1,
      "empreinte": "93e796c5"
-    },
-    "lisnard": {
-     "statut": "valide",
-     "empreinte": "baeebcd0"
-    },
-    "philippe": {
-     "statut": "valide",
-     "empreinte": "baeebcd0"
-    },
-    "roussel": {
-     "statut": "valide",
-     "empreinte": "baeebcd0"
     },
     "philippot": {
      "statut": "valide",
      "empreinte": "25e29cfe"
     },
-    "attal": {
-     "statut": "valide",
-     "empreinte": "baeebcd0"
-    },
     "melenchon": {
-     "statut": "valide",
+     "statut": "corrige",
+     "score": 1,
      "empreinte": "baeebcd0"
     },
     "branco": {
@@ -5405,9 +5630,29 @@
      "statut": "valide",
      "empreinte": "70f9819b"
     },
+    "retailleau": {
+     "statut": "valide",
+     "empreinte": "22c47155"
+    },
+    "attal": {
+     "statut": "valide",
+     "empreinte": "1b89bfe6"
+    },
     "glucksmann": {
      "statut": "valide",
-     "empreinte": "baeebcd0"
+     "empreinte": "f29841f7"
+    },
+    "lisnard": {
+     "statut": "valide",
+     "empreinte": "f8636ce5"
+    },
+    "philippe": {
+     "statut": "valide",
+     "empreinte": "1e51c43b"
+    },
+    "roussel": {
+     "statut": "valide",
+     "empreinte": "207aea47"
     }
    }
   },
@@ -5468,31 +5713,28 @@
      "empreinte": "baeebcd0"
     },
     "retailleau": {
-     "statut": "valide",
+     "statut": "corrige",
+     "score": 1,
      "empreinte": "baeebcd0"
     },
     "lisnard": {
-     "statut": "valide",
+     "statut": "rejete",
      "empreinte": "baeebcd0"
     },
     "roussel": {
-     "statut": "valide",
+     "statut": "rejete",
      "empreinte": "baeebcd0"
     },
     "philippot": {
-     "statut": "valide",
+     "statut": "rejete",
      "empreinte": "baeebcd0"
     },
-    "attal": {
-     "statut": "valide",
-     "empreinte": "ccd7cd91"
-    },
     "melenchon": {
-     "statut": "valide",
+     "statut": "rejete",
      "empreinte": "baeebcd0"
     },
     "branco": {
-     "statut": "valide",
+     "statut": "rejete",
      "empreinte": "baeebcd0"
     },
     "nda": {
@@ -5500,8 +5742,13 @@
      "empreinte": "c290a5c1"
     },
     "glucksmann": {
-     "statut": "valide",
+     "statut": "rejete",
      "empreinte": "baeebcd0"
+    },
+    "attal": {
+     "statut": "corrige",
+     "score": 2,
+     "empreinte": "f0dd716d"
     }
    }
   },
@@ -5530,45 +5777,9 @@
   "q134": {
    "question": "ok",
    "positions": {
-    "retailleau": {
-     "statut": "valide",
-     "empreinte": "baeebcd0"
-    },
-    "lisnard": {
-     "statut": "valide",
-     "empreinte": "baeebcd0"
-    },
-    "philippe": {
-     "statut": "valide",
-     "empreinte": "baeebcd0"
-    },
-    "roussel": {
-     "statut": "valide",
-     "empreinte": "baeebcd0"
-    },
-    "philippot": {
-     "statut": "valide",
-     "empreinte": "baeebcd0"
-    },
-    "attal": {
-     "statut": "valide",
-     "empreinte": "baeebcd0"
-    },
-    "melenchon": {
-     "statut": "valide",
-     "empreinte": "cb9b014a"
-    },
-    "branco": {
-     "statut": "valide",
-     "empreinte": "baeebcd0"
-    },
     "tondelier": {
      "statut": "valide",
      "empreinte": "a40cfb4e"
-    },
-    "glucksmann": {
-     "statut": "valide",
-     "empreinte": "baeebcd0"
     },
     "mikolajczak": {
      "statut": "valide",
@@ -5577,6 +5788,50 @@
     "villepin": {
      "statut": "valide",
      "empreinte": "e8f91fa9"
+    },
+    "melenchon": {
+     "statut": "valide",
+     "empreinte": "1268e7ae"
+    },
+    "nda": {
+     "statut": "valide",
+     "empreinte": "75e7a595"
+    },
+    "polony": {
+     "statut": "valide",
+     "empreinte": "a6b18f2e"
+    },
+    "attal": {
+     "statut": "valide",
+     "empreinte": "4ba3998d"
+    },
+    "branco": {
+     "statut": "valide",
+     "empreinte": "610b831e"
+    },
+    "glucksmann": {
+     "statut": "valide",
+     "empreinte": "baeecd31"
+    },
+    "lisnard": {
+     "statut": "valide",
+     "empreinte": "3940be0f"
+    },
+    "philippe": {
+     "statut": "valide",
+     "empreinte": "3d847c2f"
+    },
+    "philippot": {
+     "statut": "valide",
+     "empreinte": "8baba341"
+    },
+    "retailleau": {
+     "statut": "valide",
+     "empreinte": "f86c5ead"
+    },
+    "roussel": {
+     "statut": "valide",
+     "empreinte": "0becf9fb"
     }
    }
   },
@@ -5607,10 +5862,6 @@
      "statut": "valide",
      "empreinte": "baeebcd0"
     },
-    "attal": {
-     "statut": "valide",
-     "empreinte": "baeebcd0"
-    },
     "melenchon": {
      "statut": "valide",
      "empreinte": "40b87cf2"
@@ -5619,13 +5870,17 @@
      "statut": "valide",
      "empreinte": "04779d6c"
     },
-    "nda": {
-     "statut": "valide",
-     "empreinte": "cfdd4c03"
-    },
     "glucksmann": {
      "statut": "valide",
      "empreinte": "f3e3f793"
+    },
+    "attal": {
+     "statut": "valide",
+     "empreinte": "e36ad16d"
+    },
+    "nda": {
+     "statut": "valide",
+     "empreinte": "788a96ef"
     }
    }
   },
@@ -5669,10 +5924,6 @@
      "statut": "valide",
      "empreinte": "baeebcd0"
     },
-    "melenchon": {
-     "statut": "valide",
-     "empreinte": "baeebcd0"
-    },
     "branco": {
      "statut": "valide",
      "empreinte": "a636495e"
@@ -5688,6 +5939,10 @@
     "villepin": {
      "statut": "valide",
      "empreinte": "da2a163c"
+    },
+    "melenchon": {
+     "statut": "valide",
+     "empreinte": "51f99c27"
     }
    }
   },
@@ -5734,6 +5989,10 @@
     "mikolajczak": {
      "statut": "valide",
      "empreinte": "7f5574d3"
+    },
+    "polony": {
+     "statut": "valide",
+     "empreinte": "ae95ea5e"
     }
    }
   },
@@ -5755,6 +6014,70 @@
     "retailleau": {
      "statut": "valide",
      "empreinte": "7cf06a49"
+    }
+   }
+  },
+  "q141": {
+   "question": "ok",
+   "positions": {
+    "glucksmann": {
+     "statut": "valide",
+     "empreinte": "adfee9d1"
+    },
+    "lepen": {
+     "statut": "valide",
+     "empreinte": "25523733"
+    },
+    "philippe": {
+     "statut": "corrige",
+     "score": 2,
+     "empreinte": "56bdcae6"
+    },
+    "retailleau": {
+     "statut": "valide",
+     "empreinte": "ade269b8"
+    }
+   }
+  },
+  "q142": {
+   "question": "ok",
+   "positions": {
+    "lepen": {
+     "statut": "valide",
+     "empreinte": "0edb80e3"
+    },
+    "lisnard": {
+     "statut": "valide",
+     "empreinte": "3f316810"
+    },
+    "melenchon": {
+     "statut": "valide",
+     "empreinte": "52eb1f4d"
+    },
+    "retailleau": {
+     "statut": "valide",
+     "empreinte": "e8ea6123"
+    }
+   }
+  },
+  "q143": {
+   "question": "ok",
+   "positions": {
+    "branco": {
+     "statut": "valide",
+     "empreinte": "3f1b66d7"
+    },
+    "lepen": {
+     "statut": "valide",
+     "empreinte": "69621f73"
+    },
+    "melenchon": {
+     "statut": "valide",
+     "empreinte": "bc590d98"
+    },
+    "mikolajczak": {
+     "statut": "valide",
+     "empreinte": "d1c7c196"
     }
    }
   }

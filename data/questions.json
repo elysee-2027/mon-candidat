@@ -1373,6 +1373,63 @@
   "serie": 18
  },
  {
+  "id": "q141",
+  "axe": null,
+  "sens": 1,
+  "enonce": "L'intelligence artificielle doit permettre de réduire le nombre de fonctionnaires.",
+  "contexte": "Lors du débat télévisé du 4 décembre 2026 consacré à l'intelligence artificielle, les candidats ont débattu de l'usage des gains de productivité de l'IA dans les administrations et de leurs effets sur les effectifs de la fonction publique.",
+  "actualite": {
+   "depuis": "2026-12-04",
+   "jusqu_au": "2027-01-29",
+   "evenement": "Débat sur l'intelligence artificielle entre cinq candidats : désaccords sur la réduction du nombre de fonctionnaires.",
+   "source": {
+    "titre": "LCP, « Intelligence artificielle : fonction publique, modèle social, Europe… Ce qu'il faut retenir du débat présidentiel sur l'IA »",
+    "url": "https://lcp.fr/actualites/intelligence-artificielle-fonction-publique-modele-social-europe-ce-qu-il-faut-retenir"
+   }
+  },
+  "nature": "actuel",
+  "theme": "Actualité",
+  "serie": 18
+ },
+ {
+  "id": "q142",
+  "axe": null,
+  "sens": 1,
+  "enonce": "Le principe de précaution doit être retiré de la Constitution.",
+  "contexte": "Inscrit en 2005 dans la Charte de l'environnement, qui a valeur constitutionnelle, il impose aux autorités publiques, face à un risque de dommage grave et irréversible pour l'environnement, d'évaluer ce risque et de prendre des mesures provisoires et proportionnées, même sans certitude scientifique.",
+  "actualite": {
+   "depuis": "2026-12-04",
+   "jusqu_au": "2027-01-29",
+   "evenement": "Débat sur l'intelligence artificielle : Marine Le Pen et Bruno Retailleau proposent de supprimer le principe de précaution.",
+   "source": {
+    "titre": "LCP, « Intelligence artificielle : fonction publique, modèle social, Europe… Ce qu'il faut retenir du débat présidentiel sur l'IA »",
+    "url": "https://lcp.fr/actualites/intelligence-artificielle-fonction-publique-modele-social-europe-ce-qu-il-faut-retenir"
+   }
+  },
+  "nature": "actuel",
+  "theme": "Actualité",
+  "serie": 18
+ },
+ {
+  "id": "q143",
+  "axe": null,
+  "sens": 1,
+  "enonce": "L'abattement fiscal de 10 % dont bénéficient les retraités doit être réduit ou supprimé.",
+  "contexte": "Cet abattement réduit de 10 % le montant des pensions pris en compte dans l'impôt sur le revenu. Le budget 2027 abaisse son plafond de 4 439 à 1 000 euros par foyer pour les retraités déjà imposables.",
+  "actualite": {
+   "depuis": "2026-12-08",
+   "jusqu_au": "2027-02-01",
+   "evenement": "Budget 2027 : le plafond de l'abattement fiscal des retraités ramené à 1 000 euros ; Marine Le Pen promet de le rétablir, d'autres candidats proposent de le supprimer.",
+   "source": {
+    "titre": "LCP, « Budget 2027 : abattement fiscal de 10 % en faveur des retraités, de quoi parle-t-on ? »",
+    "url": "https://lcp.fr/actualites/budget-2027-abattement-fiscal-de-10-en-faveur-des-retraites-de-quoi-parle-t-on-446631"
+   }
+  },
+  "nature": "actuel",
+  "theme": "Actualité",
+  "serie": 18
+ },
+ {
   "id": "q129",
   "axe": "europe",
   "sens": 1,

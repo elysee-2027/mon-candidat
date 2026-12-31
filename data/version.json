@@ -1,8 +1,63 @@
 {
- "version": "1.68",
- "date": "2026-12-10",
- "statut": "Positions relues par l'éditeur le 10 décembre 2026, sauf 3 positions de Dominique de Villepin, en attente de relecture",
+ "version": "1.79",
+ "date": "2026-12-31",
+ "statut": "Positions relues par l'éditeur le 31 décembre 2026",
  "historique": [
+  {
+   "version": "1.79",
+   "date": "2026-12-31",
+   "resume": "Relecture des 13 citations de la version 1.78 : toutes validées au score proposé (q134 : Attal, Branco, Glucksmann, Lisnard, Philippe, Philippot, Retailleau et Roussel à −2 ; q129 : Attal, Glucksmann, Lisnard et Philippe à −2, Roussel à −1). 143 questions, 1 232 positions, toutes validées."
+  },
+  {
+   "version": "1.78",
+   "date": "2026-12-31",
+   "resume": "13 déductions du silence corrigées par l'éditeur le 31 décembre sont remplacées par des citations, à relire. Sortie du nucléaire (q134) : Attal, Branco, Glucksmann, Lisnard, Philippe, Philippot, Retailleau et Roussel, tous à −2 d'après leur programme. Sortie de l'Union européenne (q129) : Attal et Glucksmann (programme), Lisnard et Philippe (déclarations) à −2, Roussel à −1 (texte du congrès du PCF, qui renvoie son positionnement sur l'UE à un débat d'ici 2028). Sans citation trouvée, inchangés : Mélenchon q129, Lisnard q35, Retailleau q131. 143 questions, 1 232 positions."
+  },
+  {
+   "version": "1.77",
+   "date": "2026-12-31",
+   "resume": "Relecture du 31 décembre 2026. Les 45 positions en attente (versions 1.74 à 1.76) sont relues : 38 validées, 7 corrigées (Polony q05, q09 et q36 à +2, q18 à +1 ; Mikolajczak q19 à +2 ; Attal q131 à +2 et q103 à 0). L'éditeur a aussi revu des positions déjà validées : 6 déductions du silence sur la perpétuité réelle (q131) rejetées (Branco, Glucksmann, Lisnard, Mélenchon, Philippot, Roussel) ; scores corrigés sur la sortie de l'Union européenne (q129 : Attal, Glucksmann, Lisnard, Philippe et Roussel à −2, Mélenchon et Egger à +1), la sortie du nucléaire (q134 : Attal, Branco, Glucksmann, Lisnard, Philippe, Philippot, Retailleau et Roussel à −2), l'audiovisuel public (q35 : Lisnard à +1) et la perpétuité réelle (q131 : Retailleau à +1). Énoncé de q143 validé. 143 questions, 1 232 positions, toutes validées."
+  },
+  {
+   "version": "1.76",
+   "date": "2026-12-31",
+   "resume": "Veille du 31 décembre 2026. Liste des candidats inchangée : franceinfo compte toujours 37 candidats au 18 décembre, soit les 35 de ce site plus Jean Lassalle et Serge Tinland, toujours en attente ; pas de déclaration formelle de Xavier Bertrand. Programmes : le livret programme de Gabriel Attal (PDF de 72 pages du 10 décembre 2026, lié depuis son site) n'avait jamais été intégré. Il donne 4 positions nouvelles : q135 (tarification à l'activité, +2), q35 (audiovisuel public, −2) et q11 (peines planchers, +1), qui remplacent des déductions du silence, et q53 (compétences des collectivités, +2). Son site, réécrit dans la nuit du 31 décembre, garde les citations de q54, q65 et q131 sur d'autres pages ; celle de q103 est remplacée, score inchangé. Le site de Jean-Luc Mélenchon est protégé par une vérification anti-robot depuis cette veille : ses 90 citations tirées du programme n'ont pas pu être revérifiées, elles restent telles que vérifiées le 28 décembre. Pas de nouvelle question d'actualité : les frappes américaines sur Cuba du 28 décembre ont été condamnées par tous les candidats qui ont réagi, et une question sur ce sujet ne les départagerait pas. q125 et q126 échoient ce jour ; 5 questions d'actualité restent actives. q46 (Attal, centres de rétention) retrouve le score de +2 fixé en relecture le 21 décembre, perdu lors de la réécriture de sa citation en 1.75. 9 positions nouvelles ou modifiées, toutes à relire. 143 questions, 1 238 positions."
+  },
+  {
+   "version": "1.75",
+   "date": "2026-12-28",
+   "resume": "Veille du 28 décembre 2026. Philippe Petit (Union des démocrates et écologistes de Martinique) ajouté : franceinfo le compte parmi les candidats déclarés dans sa liste du 18 décembre, que les veilles des 21 et 24 décembre avaient mal relue ; Ouest-France et La 1ère le présentent aussi comme candidat. Pas de retrait ; Xavier Bertrand et Jean Lassalle toujours en attente. Programmes : le site de Gabriel Attal, restructuré le 23 décembre, a réécrit plusieurs mesures, d'où 5 citations remplacées sans changement de score (q46, q54, q65, q103, q131). Juan Branco : q98 (financement de l'enseignement privé) passe d'une déduction du silence à +2, son programme prévoyant l'absorption du parc scolaire privé. Nouvelle question d'actualité q143 sur l'abattement fiscal de 10 % des retraités, dont le budget 2027 abaisse le plafond (4 positions : Le Pen, Mélenchon, Branco, Mikolajczak). 10 positions nouvelles ou modifiées, toutes à relire. 143 questions, 1 237 positions."
+  },
+  {
+   "version": "1.74",
+   "date": "2026-12-24",
+   "resume": "Veille du 24 décembre 2026. Aucune candidature nouvelle ni retrait dans la liste ; Bernard Cazeneuve, qui n'y figurait pas, s'est retiré le 18 décembre au profit de Raphaël Glucksmann. L'Élysée a fixé le scrutin au 11 et au 25 avril 2027. Corpus complétés : 14 chapitres du programme de Nicolas Dupont-Aignan jusque-là absents (agriculture, énergie, outre-mer, etc.) ; les « 15 mesures pour changer la France », les livres et les propositions de Natacha Polony, dont le corpus se limitait à une page ; la page retraites d'Équinoxe (Mikolajczak) ; les questions-réponses santé et école d'Édouard Philippe ; le dépliant d'Anasse Kazib. 31 positions nouvelles ou modifiées, toutes à relire : Natacha Polony 17 (dont q16, le RIC, relevée à +2), Nicolas Dupont-Aignan 7 (q135 réécrite à +1 après la refonte de son chapitre santé), Mikolajczak 3, Édouard Philippe 2 (q62 et q98, à la place des déductions du silence), Bruno Retailleau 1 (q129, une citation remplace la déduction du silence), Anasse Kazib 1. Changements de source sans changement de position : Kazib q38 et q108 (dépliant), les 49 déductions du silence de Bruno Retailleau, désormais rattachées à son site de campagne. Aucune question ajoutée ni modifiée. 1 233 positions."
+  },
+  {
+   "version": "1.73",
+   "date": "2026-12-21",
+   "resume": "Relecture du 21 décembre 2026 : les 67 positions en attente sont relues, 57 validées et 10 corrigées. Bruno Retailleau : q42 (jurisprudences européennes), q46 (rétention), q112 (armements européens) et q119 (histoire de France) relevées à +2. Gabriel Attal : q46 et q69 relevées à +2. Jean-Luc Mélenchon : q08 et q23 relevées à +2, q63 abaissée à −2. Édouard Philippe : q141 relevée à +2. Raphaël Glucksmann : sa position déduite du silence sur la prolongation des réacteurs nucléaires (q63) est retirée. 1 207 positions, toutes relues."
+  },
+  {
+   "version": "1.72",
+   "date": "2026-12-21",
+   "resume": "Veille du 21 décembre 2026. Candidats inchangés (34). Bruno Retailleau : son projet de campagne « Mon projet pour la France » (avecretailleau.fr/projet, 150 mesures en 14 thèmes, en ligne depuis septembre 2026) n'avait pas été intégré au corpus, limité jusqu'ici aux livrets thématiques des Républicains ; il devient sa source de programme. 29 positions sont ajoutées ou modifiées (droit du sol, nationalité, asile, regroupement familial, aide médicale d'État, contrôles aux frontières, jurisprudences européennes, quotas migratoires, prestations sociales des étrangers, règle d'or, allocations dès le premier enfant, passoires thermiques, enseignement privé, peines plancher…), dont 11 remplacent une déduction du silence contredite par ce projet et 3 une position déjà citée (âge de départ à la retraite, vidéoprotection assistée par intelligence artificielle, réduction du nombre de fonctionnaires grâce à l'IA). La déduction du silence sur la comparution immédiate des mineurs (q72) est retirée. Programmes de Gabriel Attal, Jean-Luc Mélenchon, David Lisnard, Dominique de Villepin et Édouard Philippe re-téléchargés : pas de changement de fond. Aucune question d'actualité ajoutée ; six restent actives. Ces 29 positions sont en attente de relecture."
+  },
+  {
+   "version": "1.71",
+   "date": "2026-12-17",
+   "resume": "Veille du 17 décembre 2026. Candidats inchangés (34). Marine Le Pen : la Cour de cassation a rejeté le 16 décembre ses questions prioritaires de constitutionnalité ; son pourvoi sera examiné le 4 mars 2027. Jean-Luc Mélenchon : l'accord de coalition entre La France insoumise et Les Écologistes, publié sur la page programme de son site, est ajouté à ses sources ; 14 positions sont ajoutées ou modifiées (aide à l'Ukraine, sanctions contre la Russie, défense européenne, sortie graduelle de l'OTAN, sortie du nucléaire, cannabis, pesticides, installation des médecins, indépendance du parquet…), dont 2 remplacent une déduction du silence et 4 une position déjà citée. Deux questions d'actualité ajoutées, issues du débat télévisé du 4 décembre sur l'intelligence artificielle : réduire le nombre de fonctionnaires grâce à l'IA (q141) et retirer le principe de précaution de la Constitution (q142), avec 4 positions chacune. Les questions d'actualité q127 et q128 sont arrivées à échéance le 15 décembre. Ces 22 positions sont en attente de relecture."
+  },
+  {
+   "version": "1.70",
+   "date": "2026-12-14",
+   "resume": "Veille du 14 décembre 2026. Marine Tondelier retirée de la liste : le 13 décembre, les adhérents des Écologistes ont approuvé à 67 % l'accord de coalition avec La France insoumise, qui prévoit qu'elle renonce et que son parti soutienne Jean-Luc Mélenchon ; ses 18 positions sont retirées. 34 candidats. Gabriel Attal : son programme en ligne compte désormais 224 fiches mesures ; 12 positions citées sont ajoutées ou remplacent une déduction du silence (prisons et centres de rétention, vidéoprotection algorithmique, règle d'or, dissuasion nucléaire européenne, effort de défense, Ukraine, police municipale armée, nombre de parlementaires…), 4 citations sont mises à jour sur des mesures réécrites le 12 décembre (EPR 2, regroupement familial, excuse de minorité, financement de la transition écologique) et 6 déductions du silence sont retirées, le sujet étant désormais abordé dans son programme. Édouard Philippe : 1 position ajoutée (interdiction des réseaux sociaux avant 15 ans). Ces 17 positions sont en attente de relecture. Questions inchangées."
+  },
+  {
+   "version": "1.69",
+   "date": "2026-12-10",
+   "resume": "Les 3 dernières positions de Dominique de Villepin en attente (impôts de production, droits de succession, droit du sol) sont relues et validées, sans changement de score. Toutes les positions publiées sont désormais relues."
+  },
   {
    "version": "1.68",
    "date": "2026-12-10",
